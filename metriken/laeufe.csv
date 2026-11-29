@@ -185,3 +185,21 @@ datum,lauf,agent,modell,input,output,cache_write,cache_read,kosten_usd,turns,dau
 2026-11-20,Weekly upkeep,claude-abo,claude-sonnet-5-5,28,4100,33686,500942,0.2380,16,69,44771307030,https://github.com/Doebele/agents/actions/runs/44771307030
 2026-11-21,Inhaltsrotation,claude-abo,claude-sonnet-5-5,30,8109,42871,637661,0.3278,28,80,44909235619,https://github.com/Doebele/agents/actions/runs/44909235619
 2026-11-21,Weekly upkeep (Z.AI),zai,,,,,,,,149,44919226997,https://github.com/Doebele/agents/actions/runs/44919226997
+2026-11-22,Weekly upkeep (Kimi),kimi,,,,,,,,306,45038446028,https://github.com/Doebele/agents/actions/runs/45038446028
+2026-11-23,AA-Modelle (Top 10),zai,,,,,,,,688,45269705134,https://github.com/Doebele/agents/actions/runs/45269705134
+2026-11-23,Kreuzpruefung (Preise),claude-abo,claude-sonnet-5-5,22,4550,35955,403669,0.2343,14,52,45211351790,https://github.com/Doebele/agents/actions/runs/45211351790
+2026-11-23,Kreuzpruefung (Preise),kimi,,,,,,,,4,45211351790,https://github.com/Doebele/agents/actions/runs/45211351790
+2026-11-23,Kreuzpruefung (Preise),zai,,,,,,,,2240,45211351790,https://github.com/Doebele/agents/actions/runs/45211351790
+2026-11-23,Weekly upkeep,claude-abo,claude-sonnet-5-5,14,2260,29673,197579,0.1616,7,42,45247870138,https://github.com/Doebele/agents/actions/runs/45247870138
+2026-11-24,Inhaltsrotation,claude-abo,claude-sonnet-5-5,22,4823,36530,400295,0.2347,11,54,45431594637,https://github.com/Doebele/agents/actions/runs/45431594637
+2026-11-24,Weekly upkeep (Z.AI),zai,,,,,,,,1702,45465092216,https://github.com/Doebele/agents/actions/runs/45465092216
+2026-11-25,Weekly upkeep (Kimi),kimi,,,,,,,,205,45670913939,https://github.com/Doebele/agents/actions/runs/45670913939
+2026-11-26,AA-Modelle (Top 10),claude-abo,claude-sonnet-5-5,18,4997,30319,279622,0.2086,13,48,45880242633,https://github.com/Doebele/agents/actions/runs/45880242633
+2026-11-26,AA-Modelle (Top 10),kimi,,,,,,,,1410,45880242633,https://github.com/Doebele/agents/actions/runs/45880242633
+2026-11-26,Kreuzpruefung (Preise),claude-abo,claude-sonnet-5-5,8,1693,48042,131112,0.2225,5,17,45849251512,https://github.com/Doebele/agents/actions/runs/45849251512
+2026-11-26,Kreuzpruefung (Preise),kimi,,,,,,,,1499,45849251512,https://github.com/Doebele/agents/actions/runs/45849251512
+2026-11-26,Kreuzpruefung (Preise),zai,,,,,,,,1195,45849251512,https://github.com/Doebele/agents/actions/runs/45849251512
+2026-11-26,Weekly upkeep,claude-abo,claude-sonnet-5-5,10,1638,24501,154351,0.1302,5,43,45870636387,https://github.com/Doebele/agents/actions/runs/45870636387
+2026-11-27,Weekly upkeep (Z.AI),zai,,,,,,,,702,46042558290,https://github.com/Doebele/agents/actions/runs/46042558290
+2026-11-28,Inhaltsrotation,claude-abo,claude-sonnet-5-5,30,7131,45636,648271,0.3284,22,78,46153876257,https://github.com/Doebele/agents/actions/runs/46153876257
+2026-11-28,Weekly upkeep (Kimi),kimi,,,,,,,,203,46164245070,https://github.com/Doebele/agents/actions/runs/46164245070

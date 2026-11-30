@@ -1024,7 +1024,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-27"
  },
  "LangChain": {
@@ -1059,7 +1059,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-27"
  },
  "CrewAI": {
@@ -1367,7 +1367,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-13"
  },
  "Llama 4": {
@@ -1449,7 +1449,7 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-27",
   "icon": "lmstudio"
  },
@@ -2327,7 +2327,7 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-11-10"
  },
  "GPT-6.2 Astra / 6.2 Sol": {
@@ -2378,8 +2378,8 @@
    "checked": "2026-11-26"
   },
   "plans": {
-   "de": "API je 1M Token, Stufe Standard: Astra 10 $/50 $ · 6.1 Sol 2 $/10 $ · 6 Luna 0,10 $/0,50 $ · ab 272k Token im Prompt Astra 20 $/75 $, Sol 4 $/15 $, Luna 0,20 $/0,75 $ · gecachte Eingabe ein Zehntel des Eingabepreises · Flex halbiert den Satz, Fast verdoppelt ihn, Ultrafast (nur Astra und Sol, nicht Luna) versechsfacht ihn · im ChatGPT-Abo ab Plus ohne Aufpreis in den Kontingenten enthalten (Plus 20 $/Mo., Pro 100 $/Mo.), GPT-6 Astra Pro zusätzlich in Pro, Business und Enterprise",
-   "en": "API per 1M tokens, Standard tier: Astra $10/$50 · 6.1 Sol $2/$10 · 6 Luna $0.10/$0.50 · past 272k tokens in the prompt Astra $20/$75, Sol $4/$15, Luna $0.20/$0.75 · cached input a tenth of the input price · Flex halves the rate, Fast doubles it, Ultrafast (Astra and Sol only, not Luna) multiplies it by six · included in the ChatGPT quotas from Plus upwards at no extra cost (Plus $20/mo, Pro $100/mo), with GPT-6 Astra Pro on Pro, Business and Enterprise on top"
+   "de": "API je 1M Token, Stufe Standard: Astra 8 $/40 $ · Sol 2 $/10 $ · 6 Luna 0,10 $/0,50 $ · Zuschläge ab 272k Token im Prompt (Stand Oktober, nicht neu gelesen) · gecachte Eingabe Astra 0,40 $, Sol 0,10 $ · Flex halbiert den Satz, Fast verdoppelt ihn, Ultrafast (nur Astra und Sol, nicht Luna) versechsfacht ihn · im ChatGPT-Abo ab Plus ohne Aufpreis in den Kontingenten enthalten (Plus 20 $/Mo., Pro 100 $/Mo.), GPT-6 Astra Pro zusätzlich in Pro, Business und Enterprise",
+   "en": "API per 1M tokens, Standard tier: Astra $8/$40 · Sol $2/$10 · 6 Luna $0.10/$0.50 · surcharges past 272k tokens in the prompt (October figures, not re-read) · cached input Astra $0.40, Sol $0.10 · Flex halves the rate, Fast doubles it, Ultrafast (Astra and Sol only, not Luna) multiplies it by six · included in the ChatGPT quotas from Plus upwards at no extra cost (Plus $20/mo, Pro $100/mo), with GPT-6 Astra Pro on Pro, Business and Enterprise on top"
   },
   "billing": [
    "abo",
@@ -2443,7 +2443,7 @@
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-06"
  },
  "Gemini 3.1 Pro / 3.8 Flash": {
@@ -2565,7 +2565,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-13"
  },
  "Qwen3.8-Max": {
@@ -4493,8 +4493,8 @@
    "en": "Sensible when you want domain, email and storage from one place. For a site an agent builds, a Git-based host is usually more convenient."
   },
   "plans": {
-   "de": "Webhosting Premium 2,49 $ · Unlimited 3,49 $ · Cloud Startup 7,99 $/Mo., aber nur bei 48 Monaten Vorauszahlung; Verlängerung 10,99/16,99/25,99 $ · Agency Startup 29 $/Mo. (24 Monate, Verlängerung 49 $) · keine Gratisstufe, nur 30 Tage Geld-zurück",
-   "en": "Web hosting Premium $2.49 · Unlimited $3.49 · Cloud Startup $7.99/mo, but only when you pay 48 months upfront; renewal $10.99/$16.99/$25.99 · Agency Startup $29/mo (24 months, renewal $49) · no free tier, only a 30-day money-back guarantee"
+   "de": "Webhosting Premium 1,99 $ (Cyber-Week-Aktion) · Unlimited 2,79 $ · Cloud Startup 7,99 $/Mo., aber nur bei 48 Monaten Vorauszahlung; Verlängerung 10,99/16,99/25,99 $ · Agency Startup 29 $/Mo. (24 Monate, Verlängerung 49 $) · keine Gratisstufe, nur 30 Tage Geld-zurück",
+   "en": "Web hosting Premium $1.99 (Cyber Week sale) · Unlimited $2.79 · Cloud Startup $7.99/mo, but only when you pay 48 months upfront; renewal $10.99/$16.99/$25.99 · Agency Startup $29/mo (24 months, renewal $49) · no free tier, only a 30-day money-back guarantee"
   },
   "billing": [
    "abo"
@@ -4502,7 +4502,7 @@
   "links": {
    "home": "https://www.hostinger.com"
   },
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-24",
   "icon": "hostinger"
  },
@@ -4907,8 +4907,8 @@
    "en": "When a model should run for a while — fine-tuning, continuous duty — dedicated cards are calmer than a marketplace. Billed per GPU hour."
   },
   "plans": {
-   "de": "Je GPU-Stunde, on demand: V100 0,79 $ · A100 SXM 80 GB 2,79 $ · H100 SXM ab 3,99 $ · B200 SXM6 ab 6,69 $ (je nach Konfiguration etwas mehr) · 1-Click-Cluster ab 16 GPUs, 2 Wochen bis 1 Jahr Laufzeit: H100 6,16 $, B200 9,86 $ je GPU-Stunde, bei 256 GPUs 5,54 $ bzw. 8,87 $ · keine Gratisstufe",
-   "en": "Per GPU hour, on demand: V100 $0.79 · A100 SXM 80 GB $2.79 · H100 SXM from $3.99 · B200 SXM6 from $6.69 (slightly more depending on configuration) · 1-Click Clusters from 16 GPUs, 2 weeks to 1 year: H100 $6.16, B200 $9.86 per GPU hour, at 256 GPUs $5.54 and $8.87 · no free tier"
+   "de": "Je GPU-Stunde, on demand: V100 0,79 $ · A100 SXM 80 GB 3,19 $ · H100 SXM ab 4,59 $ · B200 SXM6 ab 7,69 $ (je nach Konfiguration etwas mehr) · 1-Click-Cluster ab 16 GPUs, 2 Wochen bis 1 Jahr Laufzeit: H100 6,16 $, B200 9,86 $ je GPU-Stunde, bei 256 GPUs 5,54 $ bzw. 8,87 $ · keine Gratisstufe",
+   "en": "Per GPU hour, on demand: V100 $0.79 · A100 SXM 80 GB $3.19 · H100 SXM from $4.59 · B200 SXM6 from $7.69 (slightly more depending on configuration) · 1-Click Clusters from 16 GPUs, 2 weeks to 1 year: H100 $6.16, B200 $9.86 per GPU hour, at 256 GPUs $5.54 and $8.87 · no free tier"
   },
   "billing": [
    "api"
@@ -4916,7 +4916,7 @@
   "links": {
    "home": "https://lambda.com"
   },
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-17"
  },
  "Vast.ai": {
@@ -4969,8 +4969,8 @@
    "en": "The price breaker for everything around the model — interfaces, databases, web services. Monthly or hourly price, no token billing."
   },
   "plans": {
-   "de": "Cloud-Server ab (ohne USt.): Cost-Optimized 5,99 €/Mo., Regular Performance 6,49 €/Mo., General Purpose mit dedizierten vCPUs 43,49 €/Mo. · stundengenau abgerechnet, je Instanz gedeckelt auf den Monatspreis — nie mehr als der Monatspreis, auch bei durchgehendem Betrieb · bei den Cost-Optimized-Servern zeigt die Seite derzeit den Hinweis «Currently not available»",
-   "en": "Cloud servers from (excl. VAT): Cost-Optimized €5.99/mo, Regular Performance €6.49/mo, General Purpose with dedicated vCPUs €43.49/mo · billed by the hour, capped per instance at the monthly price — never more than the monthly price, even running around the clock · the page currently shows a «Currently not available» badge at the Cost-Optimized servers"
+   "de": "Cloud-Server ab (ohne USt.): Cost-Optimized 5,99 €/Mo., Regular Performance 5,49 €/Mo., General Purpose mit dedizierten vCPUs 36,99 €/Mo. · stundengenau abgerechnet, je Instanz gedeckelt auf den Monatspreis — nie mehr als der Monatspreis, auch bei durchgehendem Betrieb · bei den Cost-Optimized-Servern zeigt die Seite derzeit den Hinweis «Currently not available»",
+   "en": "Cloud servers from (excl. VAT): Cost-Optimized €5.99/mo, Regular Performance €5.49/mo, General Purpose with dedicated vCPUs €36.99/mo · billed by the hour, capped per instance at the monthly price — never more than the monthly price, even running around the clock · the page currently shows a «Currently not available» badge at the Cost-Optimized servers"
   },
   "billing": [
    "api"
@@ -4979,7 +4979,7 @@
   "links": {
    "home": "https://www.hetzner.com"
   },
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-24"
  },
  "Modal": {
@@ -5012,7 +5012,7 @@
   "links": {
    "home": "https://modal.com"
   },
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-17"
  },
  "Replicate": {

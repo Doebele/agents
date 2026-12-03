@@ -472,6 +472,14 @@
       "k": "skills.sh"
      },
      {
+      "n": "find-skills",
+      "v": {
+       "de": "Agent sucht lassen",
+       "en": "let the agent search"
+      },
+      "k": "find-skills"
+     },
+     {
       "n": "Impeccable",
       "v": {
        "de": "Design",

@@ -891,6 +891,7 @@
   "contentChecked": "2026-11-10"
  },
  "Hermes Agent": {
+  "contentChecked": "2026-12-01",
   "name": "Hermes Agent",
   "vendor": "Nous Research",
   "cat": {
@@ -3645,6 +3646,7 @@
   "contentChecked": "2026-11-10"
  },
  "v0": {
+  "contentChecked": "2026-12-01",
   "name": "v0",
   "vendor": "Vercel",
   "cat": {
@@ -3694,6 +3696,7 @@
   "contentChecked": "2026-10-03"
  },
  "Bolt.new": {
+  "contentChecked": "2026-12-01",
   "name": "Bolt",
   "vendor": "StackBlitz",
   "cat": {

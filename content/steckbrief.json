@@ -3108,6 +3108,37 @@
   },
   "contentChecked": "2026-10-31"
  },
+ "find-skills": {
+  "name": "find-skills",
+  "vendor": "Vercel",
+  "cat": {
+   "de": "Skill · Baustein 03",
+   "en": "Skill · Block 03"
+  },
+  "accent": "var(--lime)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "Ein Skill, der den Agenten erst suchen lässt, bevor er selbst anfängt: Du schreibst „finde mir einen Skill für X“, und er schaut zuerst auf die Rangliste von skills.sh, sucht dann mit npx skills find, vergleicht Installationen, Herkunft und Sterne der Quelle und zeigt dir ein paar Treffer samt Befehl zum Installieren. Findet er nichts, sagt er das, bietet an, die Aufgabe direkt zu übernehmen, und rät zu einem eigenen Skill. Gedacht für den Moment, in dem du nicht weißt, ob es für deine Aufgabe schon eine fertige Anleitung gibt.",
+   "en": "A skill that has the agent look first before it starts on its own: you type “find me a skill for X”, and it checks the skills.sh leaderboard first, then searches with npx skills find, compares installs, source and stars, and shows you a few hits along with the command to install them. If it finds nothing it says so, offers to do the task directly, and suggests a skill of your own. Made for the moment when you don't know whether a ready-made instruction already exists for your task."
+  },
+  "tip": {
+   "de": "skills.sh im Katalog ist der Marktplatz, den du selbst durchsuchst; find-skills überlässt das Suchen dem Agenten. Der Haken: Beliebt ist für ihn dasselbe wie gut — die Anleitung sagt ihm, Skills ab 1.000 Installationen zu bevorzugen, unter 100 vorsichtig zu sein und auf bekannte Quellen wie Vercel, Anthropic oder Microsoft zu achten; ein Nischenproblem geht leer aus. Willst du einen Treffer haben, installiert er ihn mit npx skills add … -g -y: global und ohne die Rückfragen der CLI — die Datei selbst hast du dann noch nicht gelesen, also vorher hineinschauen. Die Suche läuft über die Skills-CLI, die Node.js 22.20 oder neuer verlangt.",
+   "en": "skills.sh in this catalogue is the marketplace you browse yourself; find-skills leaves the searching to the agent. The catch: to it popular means the same as good — the instruction tells it to prefer skills with 1,000 installs or more, be careful under 100, and trust known sources such as Vercel, Anthropic or Microsoft; a niche problem comes away empty-handed. When you want a hit it installs it with npx skills add … -g -y: globally and without the CLI's prompts — you still won't have read the file itself, so look inside first. The search runs through the Skills CLI, which requires Node.js 22.20 or later."
+  },
+  "plans": {
+   "de": "Kostenlos, Textdatei (MIT) · Suche und Installation laufen über die Skills-CLI (Node.js 22.20 oder neuer)",
+   "en": "Free, a text file (MIT) · search and install go through the Skills CLI (Node.js 22.20 or later)"
+  },
+  "billing": ["abo", "api"],
+  "links": {
+   "home": "https://www.skills.sh/vercel-labs/skills/find-skills",
+   "code": "https://github.com/vercel-labs/skills/tree/main/skills/find-skills"
+  },
+  "plansChecked": "2026-12-03",
+  "contentChecked": "2026-12-03"
+ }
+,
  "Model Context Protocol": {
   "name": "Model Context Protocol",
   "vendor": "Linux Foundation",

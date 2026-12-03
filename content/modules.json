@@ -376,6 +376,14 @@
        "en": "personal agent"
       },
       "k": "OpenClaw"
+     },
+     {
+      "n": "Nod",
+      "v": {
+       "de": "n8n · persönlicher Agent",
+       "en": "n8n · personal agent"
+      },
+      "k": "Nod"
      }
     ]
    },

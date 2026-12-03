@@ -7347,5 +7347,39 @@
   },
   "plansChecked": "2026-10-26",
   "contentChecked": "2026-10-06"
+ },
+ "Nod": {
+  "name": "Nod",
+  "vendor": "n8n",
+  "cat": {
+   "de": "Agent Harness · Baustein 02",
+   "en": "Agent harness · Block 02"
+  },
+  "accent": "var(--ember)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "Ein persönlicher Agent mit eigenem Rechner, aus den n8n Labs — und trotzdem ein eigenständiges Programm, nicht der n8n AI Assistant, und n8n selbst braucht man dazu nicht. Nod läuft als Desktop-App auf dem eigenen Rechner oder auf einem Server für eine Person, hält jeden Morgen ein Briefing, entwirft Antworten auf Nachrichten und fragt nach, bevor etwas abgeht, prüft Webseiten in wiederkehrenden Abständen und erledigt Besorgungen: Rechnungen nachjagen, Erstattungen und Kündigungen, Kundenwünsche nach Linear, Wochenberichte, Unterlagen zum Monatsabschluss, Buchungen. Ein sichtbares Gedächtnis sammelt jede Notiz. Das Modell kommt von über 30 Anbietern per API, über ein bestehendes ChatGPT-Plus- oder Pro-Abo oder lokal über Ollama, LM Studio, vLLM oder llama.cpp. Aktuell eine Research-Preview: macOS ab Version 14 ohne Zusatz, Windows 11 und Linux nur als Vorschau; eine gehostete Fassung steht erst auf der Roadmap.",
+   "en": "A personal agent with a computer of its own, out of the n8n Labs — and still a program in its own right, not the n8n AI Assistant, and you do not need n8n to run it. Nod sits on your own machine or on a server for one person, briefs you each morning, drafts replies to messages and asks before anything goes out, checks web pages on a recurring schedule and runs errands: chasing invoices, refunds and cancellations, client requests into Linear, weekly reports, month-end paperwork, bookings. A visible memory collects every note. The model comes from more than 30 providers by API, from an existing ChatGPT Plus or Pro plan, or locally through Ollama, LM Studio, vLLM or llama.cpp. A research preview for now: macOS 14 and later without a caveat, Windows 11 and Linux only as previews; a hosted version is on the roadmap, not here yet."
+  },
+  "tip": {
+   "de": "Unser Vorschlag für alle, die einen Assistenten für Mail, Kalender und Wiederkehrendes wollen und bereit sind, dafür den Rechner laufen zu lassen — eine Meinung, kein Messwert. Die Haken stehen in der eigenen FAQ: Nod ist ein Experiment aus den n8n Labs, von denen die meisten Projekte wieder eingemottet werden, und seine Sicherheitsprüfung ist das Urteil eines Modells. App-Aktionen werden zwar am eigenen Server gegen Auftrag und Regeln geprüft, was die nicht decken, wartet auf ein Ja — aber wer Vault Passwörter eingeben lässt, gibt einem Experiment Zugriff auf Konten. n8n erhält Nutzungsdaten, die lassen sich in den Einstellungen abschalten.",
+   "en": "Our suggestion for anyone who wants an assistant for mail, calendar and recurring chores and is willing to leave the computer running for it — an opinion, not a measurement. The catches sit in its own FAQ: Nod is an experiment from the n8n Labs, where most projects get shelved, and its safety check is a model's judgement. App actions are checked on your own server against your request and your rules, and anything they do not cover waits for a yes — but whoever lets Vault type passwords is handing account access to an experiment. n8n receives usage data, which can be switched off in Settings."
+  },
+  "links": {
+   "home": "https://nod.n8n.io/",
+   "docs": "https://nod.n8n.io/docs/",
+   "code": "https://github.com/n8n-io/nod"
+  },
+  "plans": {
+   "de": "Kostenlos, Open Source (Apache 2.0) · kein eigener Tarif; bezahlt wird nur das Modell beim Anbieter deiner Wahl, per API oder über ein unterstütztes Abo wie ChatGPT Plus oder Pro",
+   "en": "Free, open source (Apache 2.0) · no tier of its own; the only thing you pay for is the model at the provider of your choice, by API or through a supported plan such as ChatGPT Plus or Pro"
+  },
+  "billing": [
+   "abo",
+   "api"
+  ],
+  "plansChecked": "2026-11-30",
+  "contentChecked": "2026-11-30"
  }
 }

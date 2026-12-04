@@ -536,8 +536,8 @@
   },
   "free": true,
   "plans": {
-   "de": "Free 0 $ · Go 8 $/Mo. (US-Preis, in einigen Märkten lokalisiert) · Plus 20 $/Mo. · Pro 100 $/Mo. (5× Plus-Kontingent) oder 200 $/Mo. (20×; dafür seit dem 10.09.2026 keine neuen Anmeldungen mehr) · Business und Enterprise: Preise auf der OpenAI-Preisseite · Free und Go nutzen GPT-5.6 Luna (kein Sol) · Sol und Terra ab Plus (Terra in Codex auch für Free/Go) · Astra ist ab Plus im bestehenden Kontingent dabei, Astra Pro auf Pro, Business und Enterprise",
-   "en": "Free $0 · Go $8/mo (US price, localized in some markets) · Plus $20/mo · Pro $100/mo (5× the Plus quota) or $200/mo (20×; new sign-ups for it paused since Sep 10, 2026) · Business and Enterprise: prices on the OpenAI pricing page · Free and Go run GPT-5.6 Luna (no Sol) · Sol and Terra from Plus up (Terra in Codex also on Free/Go) · Astra is included from Plus within the existing quota, Astra Pro on Pro, Business and Enterprise"
+   "de": "Free 0 $ · Go 8 $/Mo. (US-Preis, in einigen Märkten lokalisiert) · Plus 20 $/Mo. · Pro 100 $/Mo. (5× Plus-Kontingent), 200 $/Mo. (20×; wieder für Neuanmeldungen offen) oder 500 $/Mo. (höchstes Kontingent, inkl. Ultrafast); Pro nur monatlich · Business und Enterprise: Preise auf der OpenAI-Preisseite · Free und Go nutzen GPT-5.6 Luna (kein Sol) · Sol und Terra ab Plus (Terra in Codex auch für Free/Go) · Astra ist ab Plus im bestehenden Kontingent dabei, Astra Pro auf Pro, Business und Enterprise",
+   "en": "Free $0 · Go $8/mo (US price, localized in some markets) · Plus $20/mo · Pro $100/mo (5× the Plus quota), $200/mo (20×; open to new sign-ups again) or $500/mo (highest quota, incl. Ultrafast); Pro is monthly only · Business and Enterprise: prices on the OpenAI pricing page · Free and Go run GPT-5.6 Luna (no Sol) · Sol and Terra from Plus up (Terra in Codex also on Free/Go) · Astra is included from Plus within the existing quota, Astra Pro on Pro, Business and Enterprise"
   },
   "billing": [
    "abo"
@@ -2379,14 +2379,14 @@
    "checked": "2026-11-30"
   },
   "plans": {
-   "de": "API je 1M Token, Stufe Standard: Astra 8 $/40 $ · Sol 2 $/10 $ · 6 Luna 0,10 $/0,50 $ · Zuschläge ab 272k Token im Prompt (Stand Oktober, nicht neu gelesen) · gecachte Eingabe Astra 0,40 $, Sol 0,10 $ · Flex halbiert den Satz, Fast verdoppelt ihn, Ultrafast (nur Astra und Sol, nicht Luna) versechsfacht ihn · im ChatGPT-Abo ab Plus ohne Aufpreis in den Kontingenten enthalten (Plus 20 $/Mo., Pro 100 $/Mo.), GPT-6 Astra Pro zusätzlich in Pro, Business und Enterprise",
-   "en": "API per 1M tokens, Standard tier: Astra $8/$40 · Sol $2/$10 · 6 Luna $0.10/$0.50 · surcharges past 272k tokens in the prompt (October figures, not re-read) · cached input Astra $0.40, Sol $0.10 · Flex halves the rate, Fast doubles it, Ultrafast (Astra and Sol only, not Luna) multiplies it by six · included in the ChatGPT quotas from Plus upwards at no extra cost (Plus $20/mo, Pro $100/mo), with GPT-6 Astra Pro on Pro, Business and Enterprise on top"
+   "de": "API je 1M Token, Stufe Standard: Astra 8 $/40 $ · Sol 2 $/10 $ · 6 Luna 0,10 $/0,50 $ · ab 272k Token im Prompt doppelte Eingabe, 1,5× Ausgabe · gecachte Eingabe Astra 0,40 $, Sol 0,10 $ · Batch halbiert den Satz, Fast verdoppelt ihn, Ultrafast (nur Astra und Sol, nicht Luna) kostet bis 28.2.2027 das Dreifache, ab 1.3.2027 das Sechsfache · im ChatGPT-Abo ab Plus ohne Aufpreis in den Kontingenten enthalten (Plus 20 $/Mo., Pro 100 $/Mo.), GPT-6 Astra Pro zusätzlich in Pro, Business und Enterprise",
+   "en": "API per 1M tokens, Standard tier: Astra $8/$40 · Sol $2/$10 · 6 Luna $0.10/$0.50 · past 272k tokens in the prompt input costs double, output 1.5× · cached input Astra $0.40, Sol $0.10 · Batch halves the rate, Fast doubles it, Ultrafast (Astra and Sol only, not Luna) is 3× through 28 Feb 2027, 6× from 1 Mar 2027 · included in the ChatGPT quotas from Plus upwards at no extra cost (Plus $20/mo, Pro $100/mo), with GPT-6 Astra Pro on Pro, Business and Enterprise on top"
   },
   "billing": [
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-04",
   "contentChecked": "2026-10-06"
  },
  "Claude Opus 5.5 / Sonnet 5.5": {
@@ -2496,8 +2496,8 @@
    "checked": "2026-11-30"
   },
   "plans": {
-   "de": "API je 1M Token: 3.1 Pro 2 $/12 $, ab 200k Token im Prompt 4 $/18 $ · 3.8 Flash 0,75 $/3,75 $ bis 31.12.2026, ab 1.1.2027 1,50 $/7,50 $ · Kontext-Cache 0,20 $ (Pro) bzw. 0,075 $ (Flash), Speicherung 4,50 $ je 1M Token und Stunde · Gratisstufe für 3.8 Flash, für 3.1 Pro nicht · Google AI Pro 19,99 $/Mo.",
-   "en": "API per 1M tokens: 3.1 Pro $2/$12, past 200k tokens in the prompt $4/$18 · 3.8 Flash $0.75/$3.75 until 31 Dec 2026, $1.50/$7.50 from 1 Jan 2027 · context cache $0.20 (Pro) and $0.075 (Flash), storage $4.50 per 1M tokens per hour · free tier for 3.8 Flash, none for 3.1 Pro · Google AI Pro $19.99/mo"
+   "de": "API je 1M Token: 3.1 Pro 2 $/12 $, ab 200k Token im Prompt 4 $/18 $ · 3.8 Flash 0,75 $/3,75 $ bis 31.12.2026, ab 1.1.2027 1,50 $/7,50 $ · Kontext-Cache 0,20 $ (Pro) bzw. 0,075 $ (Flash), Speicherung 4,50 $ (Pro) bzw. 0,50 $ (Flash, ab 1.1.2027 1 $) je 1M Token und Stunde · Gratisstufe für 3.8 Flash, für 3.1 Pro nicht · Google AI Pro 19,99 $/Mo.",
+   "en": "API per 1M tokens: 3.1 Pro $2/$12, past 200k tokens in the prompt $4/$18 · 3.8 Flash $0.75/$3.75 until 31 Dec 2026, $1.50/$7.50 from 1 Jan 2027 · context cache $0.20 (Pro) and $0.075 (Flash), storage $4.50 (Pro) and $0.50 (Flash, $1 from 1 Jan 2027) per 1M tokens per hour · free tier for 3.8 Flash, none for 3.1 Pro · Google AI Pro $19.99/mo"
   },
   "plansJahr": {
    "de": "API pro 1M Token 2 $/12 $, ab 200k Token im Prompt 4 $/18 $ (nach Verbrauch, keine Jahreszahlung) · Google AI Pro 16,67 $/Mo. (199,99 $ im Voraus)",
@@ -2856,7 +2856,7 @@
    "api",
    "abo"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-04",
   "contentChecked": "2026-11-10"
  },
  "MiMo-V2.6-Pro": {
@@ -4731,7 +4731,7 @@
   "links": {
    "home": "https://render.com"
   },
-  "plansChecked": "2026-10-08",
+  "plansChecked": "2026-12-04",
   "icon": "render",
   "contentChecked": "2026-10-13"
  },
@@ -4880,13 +4880,13 @@
    "en": "Impressive for demos and the chat feel; for model choice, look at Together or Fireworks. Billed per million tokens. The free key also powers tools whose dictation runs on Groq — FreeFlow, for one, uses it as its default provider."
   },
   "plans": {
-   "de": "Abrechnung je 1M Tokens (GPT-OSS-120B z. B. 0,15 $/0,60 $, GPT-OSS-20B 0,075 $/0,30 $) · Gratisstufe mit engen Ratengrenzen, darüber der Developer-Plan · die Beträge stehen in der Dokumentation der Konsole, groq.com/pricing führt keine mehr",
-   "en": "Billed per 1M tokens (GPT-OSS-120B e.g. $0.15/$0.60, GPT-OSS-20B $0.075/$0.30) · a free tier with tight rate limits, the Developer plan above it · the amounts live in the console documentation; groq.com/pricing no longer carries any"
+   "de": "Abrechnung je 1M Tokens (GPT-OSS-120B z. B. 0,33 $/0,71 $, GPT-OSS-20B 0,17 $/0,36 $) · Gratisstufe mit engen Ratengrenzen, darüber der Developer-Plan · die Beträge stehen in der Dokumentation der Konsole, groq.com/pricing führt keine mehr",
+   "en": "Billed per 1M tokens (GPT-OSS-120B e.g. $0.33/$0.71, GPT-OSS-20B $0.17/$0.36) · a free tier with tight rate limits, the Developer plan above it · the amounts live in the console documentation; groq.com/pricing no longer carries any"
   },
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-12-04",
   "links": {
    "home": "https://groq.com"
   },
@@ -5571,7 +5571,7 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-04",
   "contentChecked": "2026-11-03"
  },
  "Berd": {
@@ -7302,8 +7302,8 @@
    "docs": "https://docs.devin.ai/cli/fusion"
   },
   "plans": {
-   "de": "Free 0 $ (kleines Kontingent, nur ein Teil der Modelle, kein Fusion) · Pro 20 $/Mo. · Max 200 $/Mo. · Teams 80 $/Mo. für das Team plus 40 $/Mo. je Entwicklersitz, bis 200 Nutzer · Enterprise auf Anfrage · Mehrverbrauch zu API-Preisen · SWE-2 in den Selbstbedienungstarifen bis 15.10.2026 gratis, danach je 1M Token 3 $ Eingabe / 15 $ Ausgabe, gecachte Eingabe 0,30 $",
-   "en": "Free $0 (light quota, part of the models, no Fusion) · Pro $20/mo · Max $200/mo · Teams $80/mo for the team plus $40/mo per full dev seat, up to 200 users · Enterprise on request · extra usage at API prices · SWE-2 free on self-serve plans through 15 Oct 2026, then $3 input / $15 output per 1M tokens, cached input $0.30"
+   "de": "Free 0 $ (kleines Kontingent, nur ein Teil der Modelle, kein Fusion) · Pro 20 $/Mo. · Max 200 $/Mo. · Teams 80 $/Mo. pauschal für das Team (kein Sitzpreis), bis 100 Mitglieder · Enterprise auf Anfrage · Mehrverbrauch zu API-Preisen · SWE-2 in den Selbstbedienungstarifen bis 15.10.2026 gratis, danach je 1M Token 3 $ Eingabe / 15 $ Ausgabe, gecachte Eingabe 0,30 $",
+   "en": "Free $0 (light quota, part of the models, no Fusion) · Pro $20/mo · Max $200/mo · Teams $80/mo flat for the team (no per-seat charge), up to 100 members · Enterprise on request · extra usage at API prices · SWE-2 free on self-serve plans through 15 Oct 2026, then $3 input / $15 output per 1M tokens, cached input $0.30"
   },
   "billing": [
    "abo",
@@ -7345,7 +7345,7 @@
     }
    ]
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-04",
   "contentChecked": "2026-10-06"
  },
  "Nod": {

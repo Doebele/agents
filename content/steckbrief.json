@@ -1583,6 +1583,36 @@
   "plansChecked": "2026-10-29",
   "contentChecked": "2026-10-13"
  },
+ "Open WebUI": {
+  "name": "Open WebUI",
+  "vendor": "Open WebUI",
+  "cat": {
+   "de": "Lokale Laufzeit · Baustein 01",
+   "en": "Local runtime · Block 01"
+  },
+  "accent": "var(--cyan)",
+  "open": true,
+  "blurb": {
+   "de": "Die fehlende Oberfläche über den lokalen Laufzeiten: Wo Ollama und llama.cpp das Modell im Hintergrund starten, bringt Open WebUI das Chatfenster mit — eine selbst gehostete Arbeitsfläche im Browser, die sich an Ollama oder an jede OpenAI-kompatible Schnittstelle hängt, lokal oder in der Cloud. Es läuft ganz offline auf deinem Rechner oder auf dem eigenen Server; Gespräche und Dokumente bleiben dort. Sprache, Bilder, Dokumentensuche und Erweiterungen in Python kommen mit.",
+   "en": "The missing interface on top of the local runtimes: where Ollama and llama.cpp start the model in the background, Open WebUI brings the chat window — a self-hosted workspace in the browser that hooks onto Ollama or any OpenAI-compatible endpoint, local or cloud. It runs entirely offline on your machine or your own server; conversations and documents stay there. Voice, vision, document search and Python extensions come along."
+  },
+  "tip": {
+   "de": "Der natürliche nächste Schritt nach Ollama, wenn du nicht in der Kommandozeile chatten willst: einmal per pip oder Docker installiert, findet es den lokalen Ollama-Server von selbst. Der Haken ist die Lizenz — der Code ist öffentlich, aber die eigene Open-WebUI-Lizenz verlangt, dass die Marke sichtbar bleibt; für den eigenen Gebrauch unproblematisch, für ein umbenanntes Produkt vorher lesen.",
+   "en": "The natural next step after Ollama when you do not want to chat in a command line: installed once via pip or Docker, it finds the local Ollama server by itself. The catch is the licence — the code is public, but its own Open WebUI licence requires the branding to stay visible; fine for your own use, read it first before rebranding it as a product."
+  },
+  "links": {
+   "home": "https://openwebui.com",
+   "docs": "https://docs.openwebui.com",
+   "code": "https://github.com/open-webui/open-webui"
+  },
+  "free": true,
+  "plans": {
+   "de": "Kostenlos, selbst gehostet (eigene Open-WebUI-Lizenz, Code öffentlich); Modelle lokal über Ollama oder per eigenem API-Schlüssel",
+   "en": "Free, self-hosted (its own Open WebUI licence, code public); models local through Ollama or via your own API key"
+  },
+  "plansChecked": "2026-12-04",
+  "contentChecked": "2026-12-04"
+ },
  "GPT Image 2": {
   "name": "GPT Image 2",
   "vendor": "OpenAI",

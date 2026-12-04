@@ -164,6 +164,14 @@
       "n": "SGLang",
       "v": "Serving",
       "k": "SGLang"
+     },
+     {
+      "n": "Open WebUI",
+      "v": {
+       "de": "Oberfläche",
+       "en": "Interface"
+      },
+      "k": "Open WebUI"
      }
     ]
    },

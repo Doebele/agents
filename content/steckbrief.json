@@ -891,7 +891,7 @@
   "contentChecked": "2026-11-10"
  },
  "Hermes Agent": {
-  "contentChecked": "2026-12-01",
+  "contentChecked": "2026-12-05",
   "name": "Hermes Agent",
   "vendor": "Nous Research",
   "cat": {
@@ -923,7 +923,7 @@
    "api"
   ],
   "plansChecked": "2026-11-09",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-05"
  },
  "Odysseus": {
   "name": "Odysseus",
@@ -2010,7 +2010,7 @@
    "de": "Plus 25 $/Mo. (300 $/Jahr) · Pro 75 $/Mo. (900 $/Jahr) · Ultra 250 $/Mo. (3.000 $/Jahr)",
    "en": "Plus $25/mo ($300/yr) · Pro $75/mo ($900/yr) · Ultra $250/mo ($3,000/yr)"
   },
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-05"
  },
  "Higgsfield": {
   "name": "Higgsfield",
@@ -3676,7 +3676,7 @@
   "contentChecked": "2026-11-10"
  },
  "v0": {
-  "contentChecked": "2026-12-01",
+  "contentChecked": "2026-12-05",
   "name": "v0",
   "vendor": "Vercel",
   "cat": {
@@ -3699,7 +3699,7 @@
    "code": null
   },
   "icon": "v0",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-12-05"
  },
  "Lovable": {
   "name": "Lovable",
@@ -3726,7 +3726,7 @@
   "contentChecked": "2026-10-03"
  },
  "Bolt.new": {
-  "contentChecked": "2026-12-01",
+  "contentChecked": "2026-12-05",
   "name": "Bolt",
   "vendor": "StackBlitz",
   "cat": {
@@ -3748,7 +3748,7 @@
    "docs": "https://support.bolt.new/",
    "code": "https://github.com/stackblitz-labs/bolt.diy"
   },
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-05"
  },
  "Onlook": {
   "name": "Onlook",
@@ -3940,7 +3940,7 @@
    "de": "Das erste Werkzeug, das fast jede Aufgabe braucht. Achte darauf, ob die Antwort eine Fundstelle nennt: Ohne Quelle ist auch ein gesuchtes Ergebnis nur eine Behauptung.",
    "en": "The first tool almost every task needs. Check whether the answer names a source: without one, even a searched result is just an assertion."
   },
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-12-05"
  },
  "tool-code": {
   "name": {
@@ -3964,7 +3964,7 @@
    "de": "Unverzichtbar für alles mit Zahlen, Tabellen und Umrechnungen. Frag nach, wo der Code läuft — auf deinem Rechner oder in einer abgeschotteten Kapsel.",
    "en": "Indispensable for anything with numbers, tables and conversions. Ask where the code runs — on your machine or inside a sealed sandbox."
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-05"
  },
  "tool-dateien": {
   "name": {
@@ -3988,7 +3988,7 @@
    "de": "Immer den engsten Ordner freigeben, mit dem die Aufgabe noch geht. Und vorher eine Sicherung: Ein Agent löscht schneller, als du zurücknehmen kannst.",
    "en": "Always expose the narrowest folder the task still works in. And make a backup first: an agent deletes faster than you can undo."
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-05"
  },
  "tool-browser": {
   "name": {
@@ -4012,7 +4012,7 @@
    "de": "Im Browser handelt der Agent unter deinem Namen und mit deinen Rechten. Bei allem, was abschickt, bezahlt oder verschickt, den letzten Klick selbst machen.",
    "en": "In the browser the agent acts under your name and with your rights. For anything that submits, pays or sends, make the final click yourself."
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-05"
  },
  "tool-datenbank": {
   "name": {
@@ -4036,7 +4036,7 @@
    "de": "Für Auswertungen einen schreibgeschützten Zugang einrichten. Dann richtet auch eine falsch verstandene Frage keinen Schaden an.",
    "en": "Set up read-only access for analysis. Then even a misunderstood question does no damage."
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-05"
  },
  "tool-kommunikation": {
   "name": {
@@ -4060,7 +4060,7 @@
    "de": "Das Werkzeug mit den grössten Folgen bei Fehlern. Erst nur Lesen erlauben — Senden später, und mit einer Rückfrage vor jedem Versand.",
    "en": "The tool with the biggest consequences when it goes wrong. Allow reading only at first — sending later, and with a confirmation before every send."
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-05"
  },
  "tool-medien": {
   "name": {
@@ -4084,7 +4084,7 @@
    "de": "Erzeugte Medien kosten je Stück. Bei Video kann eine unbeaufsichtigte Schleife schnell teuer werden — setz eine Obergrenze.",
    "en": "Generated media costs per piece. With video an unattended loop gets expensive fast — set an upper limit."
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-05"
  },
  "E2B": {
   "name": "E2B",
@@ -5465,7 +5465,7 @@
    "code": "https://github.com/coreyhaines31/marketingskills"
   },
   "plansChecked": "2026-11-16",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-12-05"
  },
  "premortem": {
   "name": "premortem",
@@ -6565,7 +6565,7 @@
    "docs": "https://de.wikipedia.org/wiki/Wikipedia:Anzeichen_f%C3%BCr_KI-generierte_Inhalte"
   },
   "plansChecked": "2026-11-19",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-12-05"
  },
  "scroll-craft": {
   "name": "scroll-craft",
@@ -6596,7 +6596,7 @@
    "home": "https://github.com/nateherkai/scroll-craft"
   },
   "plansChecked": "2026-11-19",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-12-05"
  },
  "security-audit": {
   "name": "security-audit",
@@ -6629,7 +6629,7 @@
    "guide": "https://blog.cloudflare.com/build-your-own-vulnerability-harness"
   },
   "plansChecked": "2026-11-19",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-12-05"
  },
  "kie.ai": {
   "name": "kie.ai",
@@ -6694,7 +6694,7 @@
    "code": "https://github.com/mattpocock/skills"
   },
   "plansChecked": "2026-11-19",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-12-05"
  },
  "grill-me": {
   "name": "grill-me",
@@ -6727,7 +6727,7 @@
    "code": "https://github.com/mattpocock/skills"
   },
   "plansChecked": "2026-11-16",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-12-05"
  },
  "watch": {
   "name": "watch",
@@ -6758,7 +6758,7 @@
    "home": "https://github.com/bradautomates/claude-video"
   },
   "plansChecked": "2026-10-26",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-12-05"
  },
  "meeting-notes": {
   "name": "meeting-notes",

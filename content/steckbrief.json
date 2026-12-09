@@ -923,7 +923,7 @@
    "api"
   ],
   "plansChecked": "2026-11-09",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-08"
  },
  "Odysseus": {
   "name": "Odysseus",
@@ -2010,7 +2010,7 @@
    "de": "Plus 25 $/Mo. (300 $/Jahr) · Pro 75 $/Mo. (900 $/Jahr) · Ultra 250 $/Mo. (3.000 $/Jahr)",
    "en": "Plus $25/mo ($300/yr) · Pro $75/mo ($900/yr) · Ultra $250/mo ($3,000/yr)"
   },
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-08"
  },
  "Higgsfield": {
   "name": "Higgsfield",
@@ -2542,7 +2542,7 @@
  },
  "Grok 4.7": {
   "name": "Grok 4.7",
-  "vendor": "SpaceXAI",
+  "vendor": "SpaceX Super Intelligence",
   "cat": {
    "de": "Frontier-Modell · Baustein 01",
    "en": "Frontier model · Block 01"
@@ -2550,8 +2550,8 @@
   "accent": "var(--cyan)",
   "open": false,
   "blurb": {
-   "de": "SpaceXAIs (vormals xAI) Spitzenmodell mit Schwerpunkt auf langlebigen Agentenaufgaben und anspruchsvoller interaktiver und visueller Arbeit. Es ist direkt in X eingebunden, was es für alles interessant macht, was mit dem Geschehen auf dieser Plattform zu tun hat.",
-   "en": "SpaceXAI's (formerly xAI) flagship, focused on long-running agent tasks and ambitious interactive and visual work. It is wired directly into X, which makes it interesting for anything tied to what happens on that platform."
+   "de": "Das Spitzenmodell von SpaceX Super Intelligence (SpaceXSI, vormals xAI) mit Schwerpunkt auf langlebigen Agentenaufgaben und anspruchsvoller interaktiver und visueller Arbeit. Es ist direkt in X eingebunden, was es für alles interessant macht, was mit dem Geschehen auf dieser Plattform zu tun hat.",
+   "en": "The flagship of SpaceX Super Intelligence (SpaceXSI, formerly xAI), focused on long-running agent tasks and ambitious interactive and visual work. It is wired directly into X, which makes it interesting for anything tied to what happens on that platform."
   },
   "tip": {
    "de": "Am ehesten relevant, wenn du ohnehin auf X arbeitest oder von dort Daten brauchst.",
@@ -2597,7 +2597,7 @@
    "api"
   ],
   "plansChecked": "2026-11-30",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-08"
  },
  "Qwen3.8-Max": {
   "name": "Qwen3.8-Max",
@@ -3699,7 +3699,7 @@
    "code": null
   },
   "icon": "v0",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-12-08"
  },
  "Lovable": {
   "name": "Lovable",

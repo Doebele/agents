@@ -752,14 +752,14 @@
   },
   "free": false,
   "plans": {
-   "de": "GLM-Coding-Abo: Lite 18 $ · Pro 80 $ · Max 168 $/Mo. · GLM-5.3 verzehrt in Spitzenlast 3× so viel Kontingent wie GLM-4.7 (Mo–Fr 14–18 Uhr UTC+8)",
-   "en": "GLM Coding Plan: Lite $18 · Pro $80 · Max $168/mo · at peak (Mon–Fri 2–6 pm UTC+8) GLM-5.3 burns 3× the quota of GLM-4.7"
+   "de": "GLM-Coding-Abo: Lite 12,60 $ · Pro 56 $ · Max 117,60 $/Mo. (daneben durchgestrichen die Listenpreise 18 / 80 / 168 $) · GLM-5.3 verzehrt in Spitzenlast 3× so viel Kontingent wie GLM-4.7 (Mo–Fr 14–18 Uhr UTC+8)",
+   "en": "GLM Coding Plan: Lite $12.60 · Pro $56 · Max $117.60/mo (struck-through list prices $18 / $80 / $168 shown beside them) · at peak (Mon–Fri 2–6 pm UTC+8) GLM-5.3 burns 3× the quota of GLM-4.7"
   },
   "billing": [
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-15",
+  "plansChecked": "2026-11-12",
   "plansJahr": {
    "de": "GLM-Coding-Abo: Lite 151,20 $/Jahr · Pro 672 $/Jahr · Max 1.411,20 $/Jahr · GLM-5.3 verzehrt in Spitzenlast 3× so viel Kontingent wie GLM-4.7 (Mo–Fr 14–18 Uhr UTC+8)",
    "en": "GLM Coding plan: Lite $151.20/yr · Pro $672/yr · Max $1,411.20/yr · at peak (Mon–Fri 2–6 pm UTC+8) GLM-5.3 burns 3× the quota of GLM-4.7"

@@ -166,6 +166,14 @@
       "k": "SGLang"
      },
      {
+      "n": "AnythingLLM",
+      "v": {
+       "de": "Dokumente · lokal",
+       "en": "Documents · local"
+      },
+      "k": "AnythingLLM"
+     },
+     {
       "n": "Open WebUI",
       "v": {
        "de": "Oberfläche",
@@ -392,6 +400,14 @@
        "en": "n8n · personal agent"
       },
       "k": "Nod"
+     },
+     {
+      "n": "Manus",
+      "v": {
+       "de": "Cloud · eigenständig",
+       "en": "cloud · autonomous"
+      },
+      "k": "Manus"
      }
     ]
    },

@@ -74,7 +74,7 @@
    "home": "https://github.com/lucasgpinheiro-rgb/bauhaus-digital",
    "code": "https://github.com/lucasgpinheiro-rgb/bauhaus-digital"
   },
-  "plansChecked": "2026-10-24",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-24"
  },
  "unslop": {
@@ -854,7 +854,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-13"
  },
  "Cursor": {
@@ -923,7 +923,7 @@
    "api"
   ],
   "plansChecked": "2026-11-09",
-  "contentChecked": "2026-12-05"
+  "contentChecked": "2026-12-08"
  },
  "Odysseus": {
   "name": "Odysseus",
@@ -956,7 +956,7 @@
    "de": "Kostenlos (Open Source, AGPL-3.0), selbst gehostet",
    "en": "Free (open source, AGPL-3.0), self-hosted"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-27"
  },
  "Bionic": {
@@ -1128,7 +1128,7 @@
    "de": "Kostenlos, Open Source (MIT), selbst betrieben",
    "en": "Free, open source (MIT), self-hosted"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-31"
  },
  "MS Agent Framework": {
@@ -1417,7 +1417,7 @@
    "de": "Kostenlos (Open-Weight, Llama-4-Community-Lizenz), selbst gehostet · ab 700 Mio. monatlich aktiven Nutzern verlangt Meta eine eigene Lizenz",
    "en": "Free (open-weight, Llama 4 Community License), self-hosted · above 700 million monthly active users Meta requires a separate licence"
   },
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-13"
  },
  "LM Studio": {
@@ -1580,8 +1580,33 @@
    "de": "Kostenlos, Open Source (Apache 2.0)",
    "en": "Free, open source (Apache 2.0)"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-13"
+ },
+ "AnythingLLM": {
+  "name": "AnythingLLM",
+  "vendor": "Mintplex Labs",
+  "cat": {
+   "de": "Dokumenten-Chat · Baustein 01",
+   "en": "Document chat · Block 01"
+  },
+  "accent": "var(--cyan)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "Ein Programm für den eigenen Rechner, das Dokumente und ein Sprachmodell zusammenbringt. Du lädst PDFs oder Textdateien in einen Arbeitsbereich und stellst Fragen dazu; die Antworten nennen ihre Quellen. Das Modell kann lokal laufen oder von einem Anbieter kommen. Die Desktop-Version ist für eine Person gedacht, die ihre Dokumente und Gespräche auf dem eigenen Gerät behalten will.",
+   "en": "A program for your own computer that brings documents and a language model together. You load PDFs or text files into a workspace and ask questions about them; the answers cite their sources. The model can run locally or come from a provider. The desktop version is designed for one person who wants to keep documents and conversations on their own device."
+  },
+  "tip": {
+   "de": "Der Haken: Nicht jede Auswahl bleibt automatisch auf dem Rechner. Wer ein Cloud-Modell oder einen externen Dienst zur Dokumentaufbereitung wählt, schickt die benötigten Inhalte an dessen Anbieter. Für mehrere Nutzer ist die Desktop-Version nicht gedacht; dafür braucht es die Server- beziehungsweise Docker-Version.",
+   "en": "The catch: not every choice stays on your computer automatically. Choose a cloud model or an external document-processing service and the required content goes to that provider. The desktop version is not meant for several users; that takes the server or Docker version."
+  },
+  "links": {
+   "home": "https://anythingllm.com",
+   "docs": "https://docs.anythingllm.com/installation-desktop/overview",
+   "code": "https://github.com/Mintplex-Labs/anything-llm"
+  },
+  "contentChecked": "2026-12-06"
  },
  "Open WebUI": {
   "name": "Open WebUI",
@@ -2010,7 +2035,7 @@
    "de": "Plus 25 $/Mo. (300 $/Jahr) · Pro 75 $/Mo. (900 $/Jahr) · Ultra 250 $/Mo. (3.000 $/Jahr)",
    "en": "Plus $25/mo ($300/yr) · Pro $75/mo ($900/yr) · Ultra $250/mo ($3,000/yr)"
   },
-  "contentChecked": "2026-12-05"
+  "contentChecked": "2026-12-08"
  },
  "Higgsfield": {
   "name": "Higgsfield",
@@ -2388,25 +2413,25 @@
    "url": "https://artificialanalysis.ai/models/gpt-6-2-astra",
    "intel": {
     "v": "62",
-    "rank": "#3/98",
+    "rank": "#3/101",
     "u": 4
    },
    "speed": {
-    "v": "18.4",
-    "rank": "#68/96",
+    "v": "17.3",
+    "rank": "#72/100",
     "u": 3
    },
    "cost": {
     "v": "$4.00",
-    "rank": "#67/97",
+    "rank": "#70/100",
     "u": 3
    },
    "verb": {
     "v": "65.8M",
-    "rank": "#48/97",
+    "rank": "#50/100",
     "u": 2
    },
-   "checked": "2026-12-04"
+   "checked": "2026-12-07"
   },
   "plans": {
    "de": "API je 1M Token, Stufe Standard: Astra 8 $/40 $ · Sol 2 $/10 $ · 6 Luna 0,10 $/0,50 $ · ab 272k Token im Prompt doppelte Eingabe, 1,5× Ausgabe · gecachte Eingabe Astra 0,40 $, Sol 0,10 $ · Batch halbiert den Satz, Fast verdoppelt ihn, Ultrafast (nur Astra und Sol, nicht Luna) kostet bis 28.2.2027 das Dreifache, ab 1.3.2027 das Sechsfache · im ChatGPT-Abo ab Plus ohne Aufpreis in den Kontingenten enthalten (Plus 20 $/Mo., Pro 100 $/Mo.), GPT-6 Astra Pro zusätzlich in Pro, Business und Enterprise",
@@ -2447,25 +2472,25 @@
    "url": "https://artificialanalysis.ai/models/claude-opus-5-5",
    "intel": {
     "v": "59",
-    "rank": "#10/98",
+    "rank": "#10/101",
     "u": 4
    },
    "speed": {
-    "v": "25.4",
-    "rank": "#83/96",
+    "v": "24.8",
+    "rank": "#88/100",
     "u": 4
    },
    "cost": {
     "v": "$10.04",
-    "rank": "#92/97",
+    "rank": "#95/100",
     "u": 4
    },
    "verb": {
     "v": "218M",
-    "rank": "#93/97",
+    "rank": "#96/100",
     "u": 4
    },
-   "checked": "2026-12-04"
+   "checked": "2026-12-07"
   },
   "plans": {
    "de": "API je 1M Token: Opus 5.5 4 $/20 $ · Sonnet 5.5 2 $/10 $ · Haiku 4.5 1 $/5 $ · gecachte Eingabe 0,20 $ bei Opus, 0,10 $ bei Sonnet und Haiku · in den Cache schreiben 5 $ (Opus) bzw. 2,50 $ (Sonnet) für fünf Minuten, 8 $ bzw. 4 $ für eine Stunde · die Vorgänger Opus 5 (5 $/25 $) und Sonnet 5 (2 $/10 $) bleiben in der Preisliste",
@@ -2505,25 +2530,25 @@
    "url": "https://artificialanalysis.ai/models/gemini-4-carbon",
    "intel": {
     "v": "60",
-    "rank": "#8/98",
+    "rank": "#8/101",
     "u": 4
    },
    "speed": {
-    "v": "39.2",
-    "rank": "#94/96",
+    "v": "35.2",
+    "rank": "#97/100",
     "u": 4
    },
    "cost": {
     "v": "$7.76",
-    "rank": "#86/97",
+    "rank": "#89/100",
     "u": 4
    },
    "verb": {
     "v": "205M",
-    "rank": "#92/97",
+    "rank": "#95/100",
     "u": 4
    },
-   "checked": "2026-12-04"
+   "checked": "2026-12-07"
   },
   "plans": {
    "de": "API je 1M Token: 3.1 Pro 2 $/12 $, ab 200k Token im Prompt 4 $/18 $ · 3.8 Flash 0,75 $/3,75 $ bis 31.12.2026, ab 1.1.2027 1,50 $/7,50 $ · Kontext-Cache 0,20 $ (Pro) bzw. 0,075 $ (Flash), Speicherung 4,50 $ (Pro) bzw. 0,50 $ (Flash, ab 1.1.2027 1 $) je 1M Token und Stunde · Gratisstufe für 3.8 Flash, für 3.1 Pro nicht · Google AI Pro 19,99 $/Mo.",
@@ -2542,7 +2567,7 @@
  },
  "Grok 4.7": {
   "name": "Grok 4.7",
-  "vendor": "SpaceXAI",
+  "vendor": "SpaceX Super Intelligence",
   "cat": {
    "de": "Frontier-Modell · Baustein 01",
    "en": "Frontier model · Block 01"
@@ -2550,8 +2575,8 @@
   "accent": "var(--cyan)",
   "open": false,
   "blurb": {
-   "de": "SpaceXAIs (vormals xAI) Spitzenmodell mit Schwerpunkt auf langlebigen Agentenaufgaben und anspruchsvoller interaktiver und visueller Arbeit. Es ist direkt in X eingebunden, was es für alles interessant macht, was mit dem Geschehen auf dieser Plattform zu tun hat.",
-   "en": "SpaceXAI's (formerly xAI) flagship, focused on long-running agent tasks and ambitious interactive and visual work. It is wired directly into X, which makes it interesting for anything tied to what happens on that platform."
+   "de": "Das Spitzenmodell von SpaceX Super Intelligence (SpaceXSI, vormals xAI) mit Schwerpunkt auf langlebigen Agentenaufgaben und anspruchsvoller interaktiver und visueller Arbeit. Es ist direkt in X eingebunden, was es für alles interessant macht, was mit dem Geschehen auf dieser Plattform zu tun hat.",
+   "en": "The flagship of SpaceX Super Intelligence (SpaceXSI, formerly xAI), focused on long-running agent tasks and ambitious interactive and visual work. It is wired directly into X, which makes it interesting for anything tied to what happens on that platform."
   },
   "tip": {
    "de": "Am ehesten relevant, wenn du ohnehin auf X arbeitest oder von dort Daten brauchst.",
@@ -2597,7 +2622,7 @@
    "api"
   ],
   "plansChecked": "2026-11-30",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-08"
  },
  "Qwen3.8-Max": {
   "name": "Qwen3.8-Max",
@@ -3699,7 +3724,7 @@
    "code": null
   },
   "icon": "v0",
-  "contentChecked": "2026-12-05"
+  "contentChecked": "2026-12-08"
  },
  "Lovable": {
   "name": "Lovable",
@@ -4147,7 +4172,7 @@
    "de": "Kostenlos, Open Source (überwiegend LGPL, einzelne Teile GPL)",
    "en": "Free, open source (mostly LGPL, some parts GPL)"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-11-10"
  },
  "MarkItDown": {
@@ -4209,7 +4234,7 @@
    "de": "Kostenlos, Open Source (GPL, Version 2 oder neuer)",
    "en": "Free, open source (GPL, version 2 or greater)"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-11-17"
  },
  "SearXNG": {
@@ -4697,7 +4722,7 @@
   "links": {
    "home": "https://vercel.com"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "icon": "vercel",
   "contentChecked": "2026-10-13"
  },
@@ -4941,8 +4966,8 @@
    "en": "The step between “finished API” and “own server”: your own model, but rented hardware. Billed per GPU hour or second."
   },
   "plans": {
-   "de": "Abrechnung je Sekunde, ausgewiesen je GPU-Stunde · zwei Stufen für gemietete Pods, Community Cloud günstiger als Secure Cloud: RTX 4090 0,34/0,89 $ · A100 80 GB (PCIe) 1,19/1,79 $ · H100 SXM 2,69/3,99 $ · H200 3,59/5,29 $ · B200 5,98/7,99 $ · daneben Serverless-Worker nach Nutzung, z. B. RTX 4090 1,10 $/Std. · A100 2,72 $/Std. · H100 4,79 $/Std. · keine Gratisstufe",
-   "en": "Billed per second, quoted per GPU hour · two tiers for rented Pods, Community Cloud cheaper than Secure Cloud: RTX 4090 $0.34/$0.89 · A100 80 GB (PCIe) $1.19/$1.79 · H100 SXM $2.69/$3.99 · H200 $3.59/$5.29 · B200 $5.98/$7.99 · plus Serverless workers billed by use, e.g. RTX 4090 $1.10/hr · A100 $2.72/hr · H100 $4.79/hr · no free tier"
+   "de": "Abrechnung je Sekunde, ausgewiesen je GPU-Stunde · zwei Stufen für gemietete Pods, Community Cloud günstiger als Secure Cloud: RTX 4090 0,34/0,89 $ · A100 80 GB (PCIe) 1,19/2,09 $ · H100 SXM 2,69/4,39 $ · H200 3,59/5,29 $ · B200 5,98/8,99 $ · daneben Serverless-Worker nach Nutzung, z. B. RTX 4090 1,34 $/Std. · A100 2,99 $/Std. · H100 5,89 $/Std. · keine Gratisstufe",
+   "en": "Billed per second, quoted per GPU hour · two tiers for rented Pods, Community Cloud cheaper than Secure Cloud: RTX 4090 $0.34/$0.89 · A100 80 GB (PCIe) $1.19/$2.09 · H100 SXM $2.69/$4.39 · H200 $3.59/$5.29 · B200 $5.98/$8.99 · plus Serverless workers billed by use, e.g. RTX 4090 $1.34/hr · A100 $2.99/hr · H100 $5.89/hr · no free tier"
   },
   "billing": [
    "api"
@@ -4950,7 +4975,7 @@
   "links": {
    "home": "https://www.runpod.io"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-20"
  },
  "Lambda": {
@@ -5098,8 +5123,8 @@
    "en": "The quickest way to try a specific open model without hosting it yourself. Billed per second or per output."
   },
   "plans": {
-   "de": "Abrechnung je Sekunde nach Hardware oder je Ergebnis · Hardware je Stunde: CPU 0,09–0,36 $ · Nvidia T4 0,81 $ · L40S 3,51 $ · A100 80 GB 5,04 $ · H100 5,49 $ · manche Modelle kosten je Ausgabe (etwa 0,04 $ je Bild) · keine Gratisstufe",
-   "en": "Billed per second of hardware time or per output · hardware per hour: CPU $0.09–0.36 · Nvidia T4 $0.81 · L40S $3.51 · A100 80 GB $5.04 · H100 $5.49 · some models charge per output (around $0.04 an image) · no free tier"
+   "de": "Abrechnung je Sekunde nach Hardware oder je Ergebnis · Hardware je Stunde: CPU 0,36 $ · Nvidia T4 0,81 $ · L40S 3,51 $ · A100 80 GB 5,04 $ · H100 5,49 $ · manche Modelle kosten je Ausgabe (etwa 0,04 $ je Bild) · keine Gratisstufe",
+   "en": "Billed per second of hardware time or per output · hardware per hour: CPU $0.36 · Nvidia T4 $0.81 · L40S $3.51 · A100 80 GB $5.04 · H100 $5.49 · some models charge per output (around $0.04 an image) · no free tier"
   },
   "billing": [
    "api"
@@ -5108,7 +5133,7 @@
   "links": {
    "home": "https://replicate.com"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-17"
  },
  "OpenRouter": {
@@ -5268,7 +5293,7 @@
    "api"
   ],
   "contentChecked": "2026-10-27",
-  "plansChecked": "2026-10-22"
+  "plansChecked": "2026-12-07"
  },
  "OpenViking": {
   "name": "OpenViking",
@@ -5300,7 +5325,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-20"
  },
  "OpenPencil": {
@@ -5333,7 +5358,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-20"
  },
  "customer-research": {
@@ -5703,7 +5728,7 @@
    "de": "Kostenlos, Open Source (MIT) · Modelle über eigenes Abo oder eigenen API-Schlüssel beim Anbieter",
    "en": "Free, open source (MIT) · models via your own subscription or API key at the provider"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-11-03"
  },
  "Aider": {
@@ -6100,7 +6125,7 @@
    "de": "Kostenlos (Open-Weight, MIT), selbst gehostet",
    "en": "Free (open-weight, MIT), self-hosted"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-31"
  },
  "Jev": {
@@ -6757,8 +6782,8 @@
   "links": {
    "home": "https://github.com/bradautomates/claude-video"
   },
-  "plansChecked": "2026-10-26",
-  "contentChecked": "2026-12-05"
+  "plansChecked": "2026-12-07",
+  "contentChecked": "2026-10-10"
  },
  "meeting-notes": {
   "name": "meeting-notes",
@@ -7111,25 +7136,25 @@
    "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
    "intel": {
     "v": "65",
-    "rank": "#1/98",
+    "rank": "#1/101",
     "u": 4
    },
    "speed": {
-    "v": "42.0",
-    "rank": "#95/96",
+    "v": "41.3",
+    "rank": "#99/100",
     "u": 4
    },
    "cost": {
     "v": "$26.54",
-    "rank": "#97/97",
+    "rank": "#100/100",
     "u": 4
    },
    "verb": {
     "v": "275M",
-    "rank": "#94/97",
+    "rank": "#97/100",
     "u": 4
    },
-   "checked": "2026-12-04"
+   "checked": "2026-12-07"
   },
   "plansChecked": "2026-11-09",
   "contentChecked": "2026-10-24"
@@ -7411,5 +7436,29 @@
   ],
   "plansChecked": "2026-11-30",
   "contentChecked": "2026-11-30"
+ },
+ "Manus": {
+  "name": "Manus",
+  "vendor": "Manus AI",
+  "cat": {
+   "de": "Agent Harness · Baustein 02",
+   "en": "Agent harness · Block 02"
+  },
+  "accent": "var(--ember)",
+  "open": false,
+  "blurb": {
+   "de": "Der Agent, der nicht antwortet, sondern abliefert: Manus bekommt eine Aufgabe und arbeitet sie in einem eigenen Rechner in der Cloud zu Ende — mit Internetzugang, einem dauerhaften Dateisystem und der Möglichkeit, Programme zu installieren. Die eigene Dokumentation nennt es einen virtuellen Kollegen mit eigenem Computer: Er recherchiert im Netz, baut Web-Apps und Spiele, erstellt Videos, Folien und Designs und erledigt wiederkehrende Arbeiten, ohne dass du jeden Schritt begleitest. Über Verbindungen zu Gmail, Slack, Notion, GitHub und dutzenden weiteren Diensten — darunter MCP und Zapier — arbeitet er in den Werkzeugen, die du schon benutzt.",
+   "en": "The agent that does not answer but delivers: Manus takes a task and works it through to the end on a computer of its own in the cloud — with internet access, a persistent file system and the ability to install software. Its own documentation calls it a virtual colleague with its own computer: it researches the web, builds web apps and games, creates videos, slides and designs, and takes care of recurring work without you watching every step. Through connections to Gmail, Slack, Notion, GitHub and dozens of other services — including MCP and Zapier — it works in the tools you already use."
+  },
+  "tip": {
+   "de": "Das Gegenstück zu den lokalen Agenten in diesem Baustein: Hier läuft nichts auf dem eigenen Rechner, sondern auf den Servern von Manus — Aufgaben, Dateien und verbundene Konten liegen dort. Gib abgegrenzte Aufgaben und verbinde nur die Konten, die der Auftrag wirklich braucht. Was es kostet, steht auf der Preisseite; wir konnten sie beim letzten Besuch nicht auslesen.",
+   "en": "The counterpart to the local agents in this block: nothing runs on your own machine here — it runs on Manus's servers, and your tasks, files and connected accounts sit there. Give it bounded tasks and connect only the accounts the job actually needs. What it costs is on the pricing page; we could not read it on our last visit."
+  },
+  "links": {
+   "home": "https://manus.im/",
+   "docs": "https://manus.im/docs",
+   "code": null
+  },
+  "contentChecked": "2026-12-07"
  }
 }

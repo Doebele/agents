@@ -512,6 +512,14 @@
       "k": "find-skills"
      },
      {
+      "n": "Agents CLI",
+      "v": {
+       "de": "Google-Agenten bauen",
+       "en": "build Google agents"
+      },
+      "k": "Agents CLI"
+     },
+     {
       "n": "Impeccable",
       "v": {
        "de": "Design",

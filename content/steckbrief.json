@@ -7460,5 +7460,29 @@
    "code": null
   },
   "contentChecked": "2026-12-07"
+ },
+ "Agents CLI": {
+  "name": "Agents CLI",
+  "vendor": "Google",
+  "cat": {
+   "de": "Skill · Baustein 03",
+   "en": "Skill · Block 03"
+  },
+  "accent": "var(--lime)",
+  "open": true,
+  "blurb": {
+   "de": "Googles Befehlszeile und Skill-Sammlung für Agenten auf Google Cloud. Du richtest sie in dem Coding-Agenten ein, den du schon benutzt – etwa Claude Code, Codex oder Antigravity CLI – und lässt dort ein Agentenprojekt anlegen, auswerten oder ausrollen. Erstellen, Ausführen und Auswerten geht auch lokal mit einem Gemini-API-Schlüssel aus AI Studio; Deployments und Cloud-Funktionen brauchen ein Google-Cloud-Projekt. Greif dazu, wenn du bereits mit einem Coding-Agenten arbeitest und Googles Weg für Agenten gehen möchtest.",
+   "en": "Google's command-line tool and skill collection for agents on Google Cloud. Set it up in the coding assistant you already use — such as Claude Code, Codex or Antigravity CLI — and ask that assistant to create, evaluate or deploy an agent project. Creating, running and evaluating can also happen locally with a Gemini API key from AI Studio; deployment and cloud features need a Google Cloud project. Reach for it when you already work in a coding agent and want Google's route for building agents."
+  },
+  "tip": {
+   "de": "Agents CLI ist weder ein neuer Coding-Agent noch ein Ersatz für das Agent Development Kit: Es setzt auf ADK auf und bringt dem Coding-Agenten die Befehle für Gerüst, Bewertung und Deployment bei. Der Einstieg verlangt Python 3.11, uv und Node.js. Standardmäßig schreibt jeder Befehl ein Nutzungssignal ins Cloud Logging und meldet Metadaten an Google; Dateiinhalte, Argumente und Eingaben zeichnet es nicht auf. AGENTS_CLI_TELEMETRY=0 oder DO_NOT_TRACK=1 schaltet die Erfassung ab. Beim Deployment erstellst du Ressourcen in deinem eigenen Google-Cloud-Projekt und bist für sie verantwortlich.",
+   "en": "Agents CLI is neither a new coding agent nor a replacement for the Agent Development Kit: it builds on ADK and teaches your coding agent the commands for scaffolding, evaluation and deployment. Getting started requires Python 3.11, uv and Node.js. By default every command writes a usage signal to Cloud Logging and sends metadata to Google; it does not record file contents, arguments or inputs. AGENTS_CLI_TELEMETRY=0 or DO_NOT_TRACK=1 switches collection off. Deployment creates resources in your own Google Cloud project, for which you are responsible."
+  },
+  "links": {
+   "home": "https://github.com/google/agents-cli",
+   "code": "https://github.com/google/agents-cli"
+  },
+  "icon": "google",
+  "contentChecked": "2026-12-09"
  }
 }

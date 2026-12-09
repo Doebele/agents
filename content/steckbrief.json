@@ -74,7 +74,7 @@
    "home": "https://github.com/lucasgpinheiro-rgb/bauhaus-digital",
    "code": "https://github.com/lucasgpinheiro-rgb/bauhaus-digital"
   },
-  "plansChecked": "2026-10-24",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-24"
  },
  "unslop": {
@@ -854,7 +854,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-13"
  },
  "Cursor": {
@@ -956,7 +956,7 @@
    "de": "Kostenlos (Open Source, AGPL-3.0), selbst gehostet",
    "en": "Free (open source, AGPL-3.0), self-hosted"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-27"
  },
  "Bionic": {
@@ -1128,7 +1128,7 @@
    "de": "Kostenlos, Open Source (MIT), selbst betrieben",
    "en": "Free, open source (MIT), self-hosted"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-31"
  },
  "MS Agent Framework": {
@@ -1417,7 +1417,7 @@
    "de": "Kostenlos (Open-Weight, Llama-4-Community-Lizenz), selbst gehostet · ab 700 Mio. monatlich aktiven Nutzern verlangt Meta eine eigene Lizenz",
    "en": "Free (open-weight, Llama 4 Community License), self-hosted · above 700 million monthly active users Meta requires a separate licence"
   },
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-13"
  },
  "LM Studio": {
@@ -1580,7 +1580,7 @@
    "de": "Kostenlos, Open Source (Apache 2.0)",
    "en": "Free, open source (Apache 2.0)"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-13"
  },
  "Open WebUI": {
@@ -4147,7 +4147,7 @@
    "de": "Kostenlos, Open Source (überwiegend LGPL, einzelne Teile GPL)",
    "en": "Free, open source (mostly LGPL, some parts GPL)"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-11-10"
  },
  "MarkItDown": {
@@ -4209,7 +4209,7 @@
    "de": "Kostenlos, Open Source (GPL, Version 2 oder neuer)",
    "en": "Free, open source (GPL, version 2 or greater)"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-11-17"
  },
  "SearXNG": {
@@ -4697,7 +4697,7 @@
   "links": {
    "home": "https://vercel.com"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "icon": "vercel",
   "contentChecked": "2026-10-13"
  },
@@ -4941,8 +4941,8 @@
    "en": "The step between “finished API” and “own server”: your own model, but rented hardware. Billed per GPU hour or second."
   },
   "plans": {
-   "de": "Abrechnung je Sekunde, ausgewiesen je GPU-Stunde · zwei Stufen für gemietete Pods, Community Cloud günstiger als Secure Cloud: RTX 4090 0,34/0,89 $ · A100 80 GB (PCIe) 1,19/1,79 $ · H100 SXM 2,69/3,99 $ · H200 3,59/5,29 $ · B200 5,98/7,99 $ · daneben Serverless-Worker nach Nutzung, z. B. RTX 4090 1,10 $/Std. · A100 2,72 $/Std. · H100 4,79 $/Std. · keine Gratisstufe",
-   "en": "Billed per second, quoted per GPU hour · two tiers for rented Pods, Community Cloud cheaper than Secure Cloud: RTX 4090 $0.34/$0.89 · A100 80 GB (PCIe) $1.19/$1.79 · H100 SXM $2.69/$3.99 · H200 $3.59/$5.29 · B200 $5.98/$7.99 · plus Serverless workers billed by use, e.g. RTX 4090 $1.10/hr · A100 $2.72/hr · H100 $4.79/hr · no free tier"
+   "de": "Abrechnung je Sekunde, ausgewiesen je GPU-Stunde · zwei Stufen für gemietete Pods, Community Cloud günstiger als Secure Cloud: RTX 4090 0,34/0,89 $ · A100 80 GB (PCIe) 1,19/2,09 $ · H100 SXM 2,69/4,39 $ · H200 3,59/5,29 $ · B200 5,98/8,99 $ · daneben Serverless-Worker nach Nutzung, z. B. RTX 4090 1,34 $/Std. · A100 2,99 $/Std. · H100 5,89 $/Std. · keine Gratisstufe",
+   "en": "Billed per second, quoted per GPU hour · two tiers for rented Pods, Community Cloud cheaper than Secure Cloud: RTX 4090 $0.34/$0.89 · A100 80 GB (PCIe) $1.19/$2.09 · H100 SXM $2.69/$4.39 · H200 $3.59/$5.29 · B200 $5.98/$8.99 · plus Serverless workers billed by use, e.g. RTX 4090 $1.34/hr · A100 $2.99/hr · H100 $5.89/hr · no free tier"
   },
   "billing": [
    "api"
@@ -4950,7 +4950,7 @@
   "links": {
    "home": "https://www.runpod.io"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-20"
  },
  "Lambda": {
@@ -5098,8 +5098,8 @@
    "en": "The quickest way to try a specific open model without hosting it yourself. Billed per second or per output."
   },
   "plans": {
-   "de": "Abrechnung je Sekunde nach Hardware oder je Ergebnis · Hardware je Stunde: CPU 0,09–0,36 $ · Nvidia T4 0,81 $ · L40S 3,51 $ · A100 80 GB 5,04 $ · H100 5,49 $ · manche Modelle kosten je Ausgabe (etwa 0,04 $ je Bild) · keine Gratisstufe",
-   "en": "Billed per second of hardware time or per output · hardware per hour: CPU $0.09–0.36 · Nvidia T4 $0.81 · L40S $3.51 · A100 80 GB $5.04 · H100 $5.49 · some models charge per output (around $0.04 an image) · no free tier"
+   "de": "Abrechnung je Sekunde nach Hardware oder je Ergebnis · Hardware je Stunde: CPU 0,36 $ · Nvidia T4 0,81 $ · L40S 3,51 $ · A100 80 GB 5,04 $ · H100 5,49 $ · manche Modelle kosten je Ausgabe (etwa 0,04 $ je Bild) · keine Gratisstufe",
+   "en": "Billed per second of hardware time or per output · hardware per hour: CPU $0.36 · Nvidia T4 $0.81 · L40S $3.51 · A100 80 GB $5.04 · H100 $5.49 · some models charge per output (around $0.04 an image) · no free tier"
   },
   "billing": [
    "api"
@@ -5108,7 +5108,7 @@
   "links": {
    "home": "https://replicate.com"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-17"
  },
  "OpenRouter": {
@@ -5268,7 +5268,7 @@
    "api"
   ],
   "contentChecked": "2026-10-27",
-  "plansChecked": "2026-10-22"
+  "plansChecked": "2026-12-07"
  },
  "OpenViking": {
   "name": "OpenViking",
@@ -5300,7 +5300,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-20"
  },
  "OpenPencil": {
@@ -5333,7 +5333,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-20"
  },
  "customer-research": {
@@ -5703,7 +5703,7 @@
    "de": "Kostenlos, Open Source (MIT) · Modelle über eigenes Abo oder eigenen API-Schlüssel beim Anbieter",
    "en": "Free, open source (MIT) · models via your own subscription or API key at the provider"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-11-03"
  },
  "Aider": {
@@ -6100,7 +6100,7 @@
    "de": "Kostenlos (Open-Weight, MIT), selbst gehostet",
    "en": "Free (open-weight, MIT), self-hosted"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-31"
  },
  "Jev": {
@@ -6757,7 +6757,7 @@
   "links": {
    "home": "https://github.com/bradautomates/claude-video"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-10"
  },
  "meeting-notes": {

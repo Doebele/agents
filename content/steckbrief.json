@@ -1583,6 +1583,31 @@
   "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-13"
  },
+ "AnythingLLM": {
+  "name": "AnythingLLM",
+  "vendor": "Mintplex Labs",
+  "cat": {
+   "de": "Dokumenten-Chat · Baustein 01",
+   "en": "Document chat · Block 01"
+  },
+  "accent": "var(--cyan)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "Ein Programm für den eigenen Rechner, das Dokumente und ein Sprachmodell zusammenbringt. Du lädst PDFs oder Textdateien in einen Arbeitsbereich und stellst Fragen dazu; die Antworten nennen ihre Quellen. Das Modell kann lokal laufen oder von einem Anbieter kommen. Die Desktop-Version ist für eine Person gedacht, die ihre Dokumente und Gespräche auf dem eigenen Gerät behalten will.",
+   "en": "A program for your own computer that brings documents and a language model together. You load PDFs or text files into a workspace and ask questions about them; the answers cite their sources. The model can run locally or come from a provider. The desktop version is designed for one person who wants to keep documents and conversations on their own device."
+  },
+  "tip": {
+   "de": "Der Haken: Nicht jede Auswahl bleibt automatisch auf dem Rechner. Wer ein Cloud-Modell oder einen externen Dienst zur Dokumentaufbereitung wählt, schickt die benötigten Inhalte an dessen Anbieter. Für mehrere Nutzer ist die Desktop-Version nicht gedacht; dafür braucht es die Server- beziehungsweise Docker-Version.",
+   "en": "The catch: not every choice stays on your computer automatically. Choose a cloud model or an external document-processing service and the required content goes to that provider. The desktop version is not meant for several users; that takes the server or Docker version."
+  },
+  "links": {
+   "home": "https://anythingllm.com",
+   "docs": "https://docs.anythingllm.com/installation-desktop/overview",
+   "code": "https://github.com/Mintplex-Labs/anything-llm"
+  },
+  "contentChecked": "2026-12-06"
+ },
  "Open WebUI": {
   "name": "Open WebUI",
   "vendor": "Open WebUI",

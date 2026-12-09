@@ -166,6 +166,14 @@
       "k": "SGLang"
      },
      {
+      "n": "AnythingLLM",
+      "v": {
+       "de": "Dokumente · lokal",
+       "en": "Documents · local"
+      },
+      "k": "AnythingLLM"
+     },
+     {
       "n": "Open WebUI",
       "v": {
        "de": "Oberfläche",

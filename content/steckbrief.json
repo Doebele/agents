@@ -69,12 +69,43 @@
    "de": "Kostenlos, Textdatei (MIT)",
    "en": "Free, a text file (MIT)"
   },
+  "billing": ["abo", "api"],
   "links": {
    "home": "https://github.com/lucasgpinheiro-rgb/bauhaus-digital",
    "code": "https://github.com/lucasgpinheiro-rgb/bauhaus-digital"
   },
-  "plansChecked": "2026-10-24",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-24"
+ },
+ "unslop": {
+  "name": "unslop",
+  "vendor": "Damir Sokolovsky",
+  "cat": {
+   "de": "Skill · Baustein 03",
+   "en": "Skill · Block 03"
+  },
+  "accent": "var(--lime)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "Eine mit KI gebaute Oberfläche sieht schnell aus wie jede zweite: lila Verläufe, Glühen, Emoji als Labels, ungleiche Abstände. unslop nennt das Slop und geht in drei Schritten dagegen vor: Er listet die Merkmale auf, legt eine Richtung aus deinem Produkt fest — Charakter, eine Welt, ein wiedererkennbares Detail — und bessert dann den Bildschirm nach, Durchgang für Durchgang und in fester Reihenfolge, von Abständen über Farbe, Icons und Texte bis zu Bildern und Bewegung. Features, Inhalte und die Reihenfolge der Abschnitte bleiben, wie sie sind. Mit nur einem Link nimmt er auch eine live geschaltete Seite — an einer gespeicherten Kopie. Neben Impeccable, das Vokabular und Befehle für die Arbeit am Aussehen mitbringt, ist unslop der feste Durchlauf für einen Screen, der schon steht und nach KI aussieht.",
+   "en": "An interface built with AI soon looks like every other one: purple gradients, glows, emoji as labels, uneven spacing. unslop calls that slop and goes at it in three steps. It lists the signs, sets a direction from your product — character, a world, a signature detail — and only then repairs the screen, pass by pass in a fixed order, from spacing through color, icons and copy to visuals and motion. Features, content and the order of sections stay as they are. Given only a link it takes a live site too — a saved copy of it. Next to Impeccable, which brings vocabulary and commands for working on the look, unslop is the fixed run for a screen that is already built and looks AI-made."
+  },
+  "tip": {
+   "de": "Einbauen als Claude-Code-Plugin mit claude plugin install unslop --marketplace heydamir/unslop, aufrufen mit /unslop this dashboard — laut README auch für Codex und Google Antigravity. Bevor er ändert, zeigt er dir Merkmale und Richtung und wartet auf dein Okay. Der Haken ist das Alter: Das Repository stammt vom 29. Oktober 2026 und ist keine vier Wochen alt; 22 von 40 Commits stammen vom Autor, der die Arbeit auch als Dienst verkauft. Lizenz CC BY 4.0: Nutzen, Ändern und Weitergeben frei, auch kommerziell — der Autor will aber genannt und verlinkt sein. Bilder über einen Bilddienst kosten dort Geld, der Skill fragt vorher; eine live geschaltete Seite aufzunehmen braucht Playwright.",
+   "en": "Install as a Claude Code plugin with claude plugin install unslop --marketplace heydamir/unslop and call it with /unslop this dashboard — the README also lists Codex and Google Antigravity. Before it changes anything it shows you the signs and the direction and waits for your okay. The catch is how young it is: the repository dates from 29 October 2026, under four weeks old; 22 of 40 commits come from the author, who also sells the work as a service. Licence CC BY 4.0: use, change and share it freely, commercially too — but the author wants credit and a link back. Images through an image service cost money there, and the skill asks first; snapshotting a live site needs Playwright."
+  },
+  "plans": {
+   "de": "Kostenlos, Textdatei (CC BY 4.0) · erzeugte Bilder über einen Bild-Dienst",
+   "en": "Free, a text file (CC BY 4.0) · generated images through an image service"
+  },
+  "billing": ["abo", "api"],
+  "links": {
+   "home": "https://github.com/heydamir/unslop",
+   "code": "https://github.com/heydamir/unslop"
+  },
+  "plansChecked": "2026-11-24",
+  "contentChecked": "2026-11-24"
  },
  "skill-creator": {
   "name": "skill-creator",
@@ -283,7 +314,7 @@
    "code": "https://github.com/internxt"
   },
   "plansChecked": "2026-09-24",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-11-17"
  },
  "Obsidian": {
   "name": "Obsidian",
@@ -345,7 +376,7 @@
    "docs": "https://rows.com/docs"
   },
   "plansChecked": "2026-11-05",
-  "contentChecked": "2026-10-03"
+  "contentChecked": "2026-11-24"
  },
  "Claude Code": {
   "name": "Claude Code",
@@ -438,18 +469,18 @@
    ]
   },
   "plans": {
-   "de": "Pro 20 $/Mo. · Max ab 100 $/Mo. (Wahl zwischen 5× und 20× Pro-Kontingent; für 20× nennt die Preisseite keinen eigenen Betrag mehr) · Team Standard 25 $/Platz/Mo., Premium 125 $/Platz/Mo. · API nutzungsabhängig",
-   "en": "Pro $20/mo · Max from $100/mo (choice of 5x or 20x the Pro quota; the pricing page no longer states a separate amount for 20x) · Team Standard $25/seat/mo, Premium $125/seat/mo · usage-based API"
+   "de": "Pro 20 $/Mo. · Max 100 $/Mo. · Ultra 200 $/Mo. · Team Standard 25 $/Platz/Mo., Premium 125 $/Platz/Mo. · API nutzungsabhängig",
+   "en": "Pro $20/mo · Max $100/mo · Ultra $200/mo · Team Standard $25/seat/mo, Premium $125/seat/mo · usage-based API"
   },
   "plansJahr": {
-   "de": "Pro 17 $/Mo. (200 $ im Voraus) · Max ab 100 $/Mo. (nur monatlich abgerechnet) · Team Standard 20 $/Platz/Mo. (Jahresabo), Premium 100 $/Platz/Mo. (Jahresabo) · API nutzungsabhängig",
-   "en": "Pro $17/mo ($200 up front) · Max from $100/mo (billed monthly only) · Team Standard $20/seat/mo (annual), Premium $100/seat/mo (annual) · usage-based API"
+   "de": "Pro 17 $/Mo. (200 $ im Voraus) · Max 100 $/Mo. (nur monatlich) · Ultra 200 $/Mo. (nur monatlich) · Team Standard 20 $/Platz/Mo. (Jahresabo), Premium 100 $/Platz/Mo. (Jahresabo) · API nutzungsabhängig",
+   "en": "Pro $17/mo ($200 up front) · Max $100/mo (monthly only) · Ultra $200/mo (monthly only) · Team Standard $20/seat/mo (annual), Premium $100/seat/mo (annual) · usage-based API"
   },
   "billing": [
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-19",
   "contentChecked": "2026-11-03"
  },
  "Agent SDK": {
@@ -505,8 +536,8 @@
   },
   "free": true,
   "plans": {
-   "de": "Free 0 $ · Go 8 $/Mo. (US-Preis, in einigen Märkten lokalisiert) · Plus 20 $/Mo. · Pro 100 $/Mo. (5× Plus-Kontingent) oder 200 $/Mo. (20×; dafür seit dem 10.09.2026 keine neuen Anmeldungen mehr) · Business und Enterprise: Preise auf der OpenAI-Preisseite · Free und Go nutzen GPT-5.6 Luna (kein Sol) · Sol und Terra ab Plus (Terra in Codex auch für Free/Go) · Astra ist ab Plus im bestehenden Kontingent dabei, Astra Pro auf Pro, Business und Enterprise",
-   "en": "Free $0 · Go $8/mo (US price, localized in some markets) · Plus $20/mo · Pro $100/mo (5× the Plus quota) or $200/mo (20×; new sign-ups for it paused since Sep 10, 2026) · Business and Enterprise: prices on the OpenAI pricing page · Free and Go run GPT-5.6 Luna (no Sol) · Sol and Terra from Plus up (Terra in Codex also on Free/Go) · Astra is included from Plus within the existing quota, Astra Pro on Pro, Business and Enterprise"
+   "de": "Free 0 $ · Go 8 $/Mo. (US-Preis, in einigen Märkten lokalisiert) · Plus 20 $/Mo. · Pro 100 $/Mo. (5× Plus-Kontingent), 200 $/Mo. (20×; wieder für Neuanmeldungen offen) oder 500 $/Mo. (höchstes Kontingent, inkl. Ultrafast); Pro nur monatlich · Business und Enterprise: Preise auf der OpenAI-Preisseite · Free und Go nutzen GPT-5.6 Luna (kein Sol) · Sol und Terra ab Plus (Terra in Codex auch für Free/Go) · Astra ist ab Plus im bestehenden Kontingent dabei, Astra Pro auf Pro, Business und Enterprise",
+   "en": "Free $0 · Go $8/mo (US price, localized in some markets) · Plus $20/mo · Pro $100/mo (5× the Plus quota), $200/mo (20×; open to new sign-ups again) or $500/mo (highest quota, incl. Ultrafast); Pro is monthly only · Business and Enterprise: prices on the OpenAI pricing page · Free and Go run GPT-5.6 Luna (no Sol) · Sol and Terra from Plus up (Terra in Codex also on Free/Go) · Astra is included from Plus within the existing quota, Astra Pro on Pro, Business and Enterprise"
   },
   "billing": [
    "abo"
@@ -601,8 +632,8 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-19",
-  "contentChecked": "2026-10-06"
+  "plansChecked": "2026-11-19",
+  "contentChecked": "2026-11-21"
  },
  "Agents SDK": {
   "name": "OpenAI Agents SDK",
@@ -635,7 +666,7 @@
    "api"
   ],
   "plansChecked": "2026-11-09",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-11-17"
  },
  "Kimi Code": {
   "name": "Kimi Code",
@@ -788,7 +819,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-19",
+  "plansChecked": "2026-11-19",
   "contentChecked": "2026-11-03"
  },
  "Zed": {
@@ -823,7 +854,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-13"
  },
  "Cursor": {
@@ -860,6 +891,7 @@
   "contentChecked": "2026-11-10"
  },
  "Hermes Agent": {
+  "contentChecked": "2026-12-05",
   "name": "Hermes Agent",
   "vendor": "Nous Research",
   "cat": {
@@ -891,7 +923,7 @@
    "api"
   ],
   "plansChecked": "2026-11-09",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-08"
  },
  "Odysseus": {
   "name": "Odysseus",
@@ -924,7 +956,7 @@
    "de": "Kostenlos (Open Source, AGPL-3.0), selbst gehostet",
    "en": "Free (open source, AGPL-3.0), self-hosted"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-27"
  },
  "Bionic": {
@@ -959,7 +991,7 @@
    "api"
   ],
   "plansChecked": "2026-11-02",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-11-21"
  },
  "LangGraph": {
   "name": "LangGraph",
@@ -993,7 +1025,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-27"
  },
  "LangChain": {
@@ -1028,7 +1060,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-27"
  },
  "CrewAI": {
@@ -1061,9 +1093,9 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-11-12",
+  "plansChecked": "2026-11-16",
   "icon": "crewai",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-11-28"
  },
  "Paperclip": {
   "name": "Paperclip",
@@ -1096,7 +1128,7 @@
    "de": "Kostenlos, Open Source (MIT), selbst betrieben",
    "en": "Free, open source (MIT), self-hosted"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-31"
  },
  "MS Agent Framework": {
@@ -1118,8 +1150,7 @@
   },
   "links": {
    "home": "https://learn.microsoft.com/en-us/agent-framework/",
-   "docs": "https://learn.microsoft.com/en-us/agent-framework/",
-   "code": "https://github.com/microsoft/agent-framework"
+   "docs": "https://learn.microsoft.com/en-us/agent-framework/"
   },
   "free": true,
   "plans": {
@@ -1164,7 +1195,7 @@
    "api"
   ],
   "plansChecked": "2026-11-09",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-11-17"
  },
  "Qwen 3.6 / 3.8": {
   "name": "Qwen3",
@@ -1275,6 +1306,9 @@
    "de": "Kostenlos (Open-Weight, Apache 2.0), selbst gehostet",
    "en": "Free (open-weight, Apache 2.0), self-hosted"
   },
+  "billing": [
+   "api"
+  ],
   "plansChecked": "2026-11-05",
   "contentChecked": "2026-11-10"
  },
@@ -1334,7 +1368,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-13"
  },
  "Llama 4": {
@@ -1383,7 +1417,7 @@
    "de": "Kostenlos (Open-Weight, Llama-4-Community-Lizenz), selbst gehostet · ab 700 Mio. monatlich aktiven Nutzern verlangt Meta eine eigene Lizenz",
    "en": "Free (open-weight, Llama 4 Community License), self-hosted · above 700 million monthly active users Meta requires a separate licence"
   },
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-13"
  },
  "LM Studio": {
@@ -1416,7 +1450,7 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-27",
   "icon": "lmstudio"
  },
@@ -1516,7 +1550,7 @@
    "de": "Kostenlos, Open Source (Apache 2.0)",
    "en": "Free, open source (Apache 2.0)"
   },
-  "plansChecked": "2026-11-12",
+  "plansChecked": "2026-11-16",
   "contentChecked": "2026-10-13"
  },
  "SGLang": {
@@ -1546,8 +1580,63 @@
    "de": "Kostenlos, Open Source (Apache 2.0)",
    "en": "Free, open source (Apache 2.0)"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-13"
+ },
+ "AnythingLLM": {
+  "name": "AnythingLLM",
+  "vendor": "Mintplex Labs",
+  "cat": {
+   "de": "Dokumenten-Chat · Baustein 01",
+   "en": "Document chat · Block 01"
+  },
+  "accent": "var(--cyan)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "Ein Programm für den eigenen Rechner, das Dokumente und ein Sprachmodell zusammenbringt. Du lädst PDFs oder Textdateien in einen Arbeitsbereich und stellst Fragen dazu; die Antworten nennen ihre Quellen. Das Modell kann lokal laufen oder von einem Anbieter kommen. Die Desktop-Version ist für eine Person gedacht, die ihre Dokumente und Gespräche auf dem eigenen Gerät behalten will.",
+   "en": "A program for your own computer that brings documents and a language model together. You load PDFs or text files into a workspace and ask questions about them; the answers cite their sources. The model can run locally or come from a provider. The desktop version is designed for one person who wants to keep documents and conversations on their own device."
+  },
+  "tip": {
+   "de": "Der Haken: Nicht jede Auswahl bleibt automatisch auf dem Rechner. Wer ein Cloud-Modell oder einen externen Dienst zur Dokumentaufbereitung wählt, schickt die benötigten Inhalte an dessen Anbieter. Für mehrere Nutzer ist die Desktop-Version nicht gedacht; dafür braucht es die Server- beziehungsweise Docker-Version.",
+   "en": "The catch: not every choice stays on your computer automatically. Choose a cloud model or an external document-processing service and the required content goes to that provider. The desktop version is not meant for several users; that takes the server or Docker version."
+  },
+  "links": {
+   "home": "https://anythingllm.com",
+   "docs": "https://docs.anythingllm.com/installation-desktop/overview",
+   "code": "https://github.com/Mintplex-Labs/anything-llm"
+  },
+  "contentChecked": "2026-12-06"
+ },
+ "Open WebUI": {
+  "name": "Open WebUI",
+  "vendor": "Open WebUI",
+  "cat": {
+   "de": "Lokale Laufzeit · Baustein 01",
+   "en": "Local runtime · Block 01"
+  },
+  "accent": "var(--cyan)",
+  "open": true,
+  "blurb": {
+   "de": "Die fehlende Oberfläche über den lokalen Laufzeiten: Wo Ollama und llama.cpp das Modell im Hintergrund starten, bringt Open WebUI das Chatfenster mit — eine selbst gehostete Arbeitsfläche im Browser, die sich an Ollama oder an jede OpenAI-kompatible Schnittstelle hängt, lokal oder in der Cloud. Es läuft ganz offline auf deinem Rechner oder auf dem eigenen Server; Gespräche und Dokumente bleiben dort. Sprache, Bilder, Dokumentensuche und Erweiterungen in Python kommen mit.",
+   "en": "The missing interface on top of the local runtimes: where Ollama and llama.cpp start the model in the background, Open WebUI brings the chat window — a self-hosted workspace in the browser that hooks onto Ollama or any OpenAI-compatible endpoint, local or cloud. It runs entirely offline on your machine or your own server; conversations and documents stay there. Voice, vision, document search and Python extensions come along."
+  },
+  "tip": {
+   "de": "Der natürliche nächste Schritt nach Ollama, wenn du nicht in der Kommandozeile chatten willst: einmal per pip oder Docker installiert, findet es den lokalen Ollama-Server von selbst. Der Haken ist die Lizenz — der Code ist öffentlich, aber die eigene Open-WebUI-Lizenz verlangt, dass die Marke sichtbar bleibt; für den eigenen Gebrauch unproblematisch, für ein umbenanntes Produkt vorher lesen.",
+   "en": "The natural next step after Ollama when you do not want to chat in a command line: installed once via pip or Docker, it finds the local Ollama server by itself. The catch is the licence — the code is public, but its own Open WebUI licence requires the branding to stay visible; fine for your own use, read it first before rebranding it as a product."
+  },
+  "links": {
+   "home": "https://openwebui.com",
+   "docs": "https://docs.openwebui.com",
+   "code": "https://github.com/open-webui/open-webui"
+  },
+  "free": true,
+  "plans": {
+   "de": "Kostenlos, selbst gehostet (eigene Open-WebUI-Lizenz, Code öffentlich); Modelle lokal über Ollama oder per eigenem API-Schlüssel",
+   "en": "Free, self-hosted (its own Open WebUI licence, code public); models local through Ollama or via your own API key"
+  },
+  "plansChecked": "2026-12-04",
+  "contentChecked": "2026-12-04"
  },
  "GPT Image 2": {
   "name": "GPT Image 2",
@@ -1771,7 +1860,7 @@
   },
   "links": {
    "home": "https://seed.bytedance.com/en/seedream5_0_pro",
-   "docs": "https://docs.byteplus.com/en/docs/ModelArk/1541523",
+   "docs": "https://docs.byteplus.com/en/docs/modelark/image-generation-api",
    "code": null
   },
   "contentChecked": "2026-10-10"
@@ -1844,7 +1933,7 @@
   },
   "links": {
    "home": "https://seed.bytedance.com/en/seedance2_5",
-   "docs": "https://docs.byteplus.com/en/docs/ModelArk/1520757",
+   "docs": "https://docs.byteplus.com/en/docs/modelark/create-video-generation-task-api",
    "code": null
   },
   "contentChecked": "2026-10-06"
@@ -1946,7 +2035,7 @@
    "de": "Plus 25 $/Mo. (300 $/Jahr) · Pro 75 $/Mo. (900 $/Jahr) · Ultra 250 $/Mo. (3.000 $/Jahr)",
    "en": "Plus $25/mo ($300/yr) · Pro $75/mo ($900/yr) · Ultra $250/mo ($3,000/yr)"
   },
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-08"
  },
  "Higgsfield": {
   "name": "Higgsfield",
@@ -2001,6 +2090,10 @@
    "de": "Kostenlos (Apache 2.0) · keine Render-Gebühren und keine Schwelle für kommerzielle Nutzung",
    "en": "Free (Apache 2.0) · no per-render fees and no commercial-use threshold"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "plansChecked": "2026-11-09",
   "contentChecked": "2026-10-20"
  },
@@ -2290,11 +2383,11 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-11-10"
  },
- "GPT-6 Astra / 6.1 Sol": {
-  "name": "GPT-6 Astra / 6.1 Sol",
+ "GPT-6.2 Astra / 6.2 Sol": {
+  "name": "GPT-6.2 Astra / 6.2 Sol",
   "vendor": "OpenAI",
   "cat": {
    "de": "Frontier-Modell · Baustein 01",
@@ -2303,52 +2396,52 @@
   "accent": "var(--cyan)",
   "open": false,
   "blurb": {
-   "de": "OpenAIs Spitzenmodelle, seit September in zwei Größen: Astra für die harten Fälle, 6.1 Sol für den Alltag. Beider stärkstes Feld ist die Agentenarbeit am Bildschirm, also Formulare ausfüllen, im Netz recherchieren, Software selbst installieren. Der Unterschied liegt weniger in der Intelligenz als im Preis: Sol kostet ein Fünftel von Astra und liegt im Index von Artificial Analysis nur zwei Punkte dahinter (55 zu 57).",
-   "en": "OpenAI's frontier models, since September in two sizes: Astra for the hard cases, 6.1 Sol for everyday work. Both are at their strongest doing agent work on screen: filling in forms, researching on the web, installing software themselves. The difference is less about intelligence than about price: Sol costs a fifth of Astra and sits two points behind it on the Artificial Analysis index (55 to 57)."
+   "de": "OpenAIs Spitzenmodelle, seit November in der Generation 6.2: Astra für die harten Fälle, Sol für den Alltag. Beider stärkstes Feld ist die Agentenarbeit am Bildschirm, also Formulare ausfüllen, im Netz recherchieren, Software selbst installieren. Der Unterschied liegt weniger in der Intelligenz als im Preis: Sol kostet ein Viertel von Astra und liegt im Index von Artificial Analysis fünf Punkte dahinter (57 zu 62).",
+   "en": "OpenAI's frontier models, since November in the 6.2 generation: Astra for the hard cases, Sol for everyday work. Both are at their strongest doing agent work on screen: filling in forms, researching on the web, installing software themselves. The difference is less about intelligence than about price: Sol costs a quarter of Astra and sits five points behind it on the Artificial Analysis index (57 to 62)."
   },
   "tip": {
-   "de": "Fang mit Sol an. Astra lohnt erst, wenn eine Aufgabe daran scheitert, denn es kostet das Fünffache. Noch billiger ist 6 Luna, dafür fällt es im Index deutlich ab (38 statt 52). Ein Haken bei allen drei: Ab 272.000 Token im Prompt verdoppelt sich der Satz, und die Geschwindigkeitsstufen Fast und Ultrafast kosten das Doppelte beziehungsweise das Sechsfache.",
-   "en": "Start with Sol. Astra is worth it once a task fails on Sol, because it costs five times as much. Cheaper still is 6 Luna, which drops off noticeably on the index (38 instead of 52). One catch on all three: past 272,000 tokens in the prompt the rate doubles, and the Fast and Ultrafast speed tiers cost double and six times respectively."
+   "de": "Fang mit Sol an. Astra lohnt erst, wenn eine Aufgabe daran scheitert, denn es kostet das Vierfache. Noch billiger ist 6 Luna, dafür fällt es im Index deutlich ab (28 statt 57). Ein Haken bei allen drei: Ab 272.000 Token im Prompt verdoppelt sich der Satz, und die Geschwindigkeitsstufen Fast und Ultrafast kosten das Doppelte beziehungsweise das Sechsfache.",
+   "en": "Start with Sol. Astra is worth it once a task fails on Sol, because it costs four times as much. Cheaper still is 6 Luna, which drops off noticeably on the index (28 instead of 57). One catch on all three: past 272,000 tokens in the prompt the rate doubles, and the Fast and Ultrafast speed tiers cost double and six times respectively."
   },
   "links": {
-   "home": "https://openai.com/index/gpt-6-astra/",
+   "home": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
    "docs": "https://developers.openai.com/api/docs/models",
    "code": null
   },
   "free": false,
   "aa": {
-   "url": "https://artificialanalysis.ai/models/gpt-6-astra",
+   "url": "https://artificialanalysis.ai/models/gpt-6-2-astra",
    "intel": {
-    "v": "57",
-    "rank": "#8/74",
+    "v": "62",
+    "rank": "#3/101",
     "u": 4
    },
    "speed": {
-    "v": "22.3",
-    "rank": "#53/68",
-    "u": 4
+    "v": "17.3",
+    "rank": "#72/100",
+    "u": 3
    },
    "cost": {
-    "v": "$6.24",
-    "rank": "#55/73",
+    "v": "$4.00",
+    "rank": "#70/100",
     "u": 3
    },
    "verb": {
-    "v": "54.3M",
-    "rank": "#26/73",
+    "v": "65.8M",
+    "rank": "#50/100",
     "u": 2
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-07"
   },
   "plans": {
-   "de": "API je 1M Token, Stufe Standard: Astra 10 $/50 $ · 6.1 Sol 2 $/10 $ · 6 Luna 0,10 $/0,50 $ · ab 272k Token im Prompt Astra 20 $/75 $, Sol 4 $/15 $, Luna 0,20 $/0,75 $ · gecachte Eingabe ein Zehntel des Eingabepreises · Flex halbiert den Satz, Fast verdoppelt ihn, Ultrafast (nur Astra und Sol, nicht Luna) versechsfacht ihn · im ChatGPT-Abo ab Plus ohne Aufpreis in den Kontingenten enthalten (Plus 20 $/Mo., Pro 100 $/Mo.), GPT-6 Astra Pro zusätzlich in Pro, Business und Enterprise",
-   "en": "API per 1M tokens, Standard tier: Astra $10/$50 · 6.1 Sol $2/$10 · 6 Luna $0.10/$0.50 · past 272k tokens in the prompt Astra $20/$75, Sol $4/$15, Luna $0.20/$0.75 · cached input a tenth of the input price · Flex halves the rate, Fast doubles it, Ultrafast (Astra and Sol only, not Luna) multiplies it by six · included in the ChatGPT quotas from Plus upwards at no extra cost (Plus $20/mo, Pro $100/mo), with GPT-6 Astra Pro on Pro, Business and Enterprise on top"
+   "de": "API je 1M Token, Stufe Standard: Astra 8 $/40 $ · Sol 2 $/10 $ · 6 Luna 0,10 $/0,50 $ · ab 272k Token im Prompt doppelte Eingabe, 1,5× Ausgabe · gecachte Eingabe Astra 0,40 $, Sol 0,10 $ · Batch halbiert den Satz, Fast verdoppelt ihn, Ultrafast (nur Astra und Sol, nicht Luna) kostet bis 28.2.2027 das Dreifache, ab 1.3.2027 das Sechsfache · im ChatGPT-Abo ab Plus ohne Aufpreis in den Kontingenten enthalten (Plus 20 $/Mo., Pro 100 $/Mo.), GPT-6 Astra Pro zusätzlich in Pro, Business und Enterprise",
+   "en": "API per 1M tokens, Standard tier: Astra $8/$40 · Sol $2/$10 · 6 Luna $0.10/$0.50 · past 272k tokens in the prompt input costs double, output 1.5× · cached input Astra $0.40, Sol $0.10 · Batch halves the rate, Fast doubles it, Ultrafast (Astra and Sol only, not Luna) is 3× through 28 Feb 2027, 6× from 1 Mar 2027 · included in the ChatGPT quotas from Plus upwards at no extra cost (Plus $20/mo, Pro $100/mo), with GPT-6 Astra Pro on Pro, Business and Enterprise on top"
   },
   "billing": [
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-04",
   "contentChecked": "2026-10-06"
  },
  "Claude Opus 5.5 / Sonnet 5.5": {
@@ -2361,8 +2454,8 @@
   "accent": "var(--cyan)",
   "open": false,
   "blurb": {
-   "de": "Anthropics Modellfamilie, die bei Agentenarbeit besonders stark ist: also dann, wenn das Modell nicht nur antwortet, sondern über viele Schritte Werkzeuge benutzt und ein Ziel verfolgt. Zwei Größen auf derselben Grundlage, Opus für die harten Fälle, Sonnet für alles, was schnell gehen soll. Seit September steht auch Sonnet auf 5.5, und im Index von Artificial Analysis liegen die beiden nur vier Punkte auseinander (58 zu 54). Sonnet 5 bleibt als Vorgänger abrufbar, zum selben Preis.",
-   "en": "Anthropic's model family, particularly strong at agent work: when the model doesn't just answer but uses tools across many steps toward a goal. Two sizes on the same foundation, Opus for the hard cases, Sonnet for anything that should be quick. Since September Sonnet is on 5.5 as well, and on the Artificial Analysis index the two sit four points apart (58 to 54). Sonnet 5 remains available as the predecessor, at the same price."
+   "de": "Anthropics Modellfamilie, die bei Agentenarbeit besonders stark ist: also dann, wenn das Modell nicht nur antwortet, sondern über viele Schritte Werkzeuge benutzt und ein Ziel verfolgt. Zwei Größen auf derselben Grundlage, Opus für die harten Fälle, Sonnet für alles, was schnell gehen soll. Seit September steht auch Sonnet auf 5.5, und im Index von Artificial Analysis liegen die beiden nur vier Punkte auseinander (59 zu 55). Sonnet 5 bleibt als Vorgänger abrufbar, zum selben Preis.",
+   "en": "Anthropic's model family, particularly strong at agent work: when the model doesn't just answer but uses tools across many steps toward a goal. Two sizes on the same foundation, Opus for the hard cases, Sonnet for anything that should be quick. Since September Sonnet is on 5.5 as well, and on the Artificial Analysis index the two sit four points apart (59 to 55). Sonnet 5 remains available as the predecessor, at the same price."
   },
   "tip": {
    "de": "Nimm Sonnet als Standard und schalte auf Opus, wenn eine Aufgabe hakt. Bei einfachen Dingen ist der Unterschied kaum spürbar, bei kniffligen deutlich. Mehr Punkte heißt dabei nicht weniger Kosten: In den Coding-Agenten-Messungen von Artificial Analysis liegt Sonnet 5.5 im Index vor Opus 5.5, braucht dafür aber mehr Zeit und mehr Geld je Aufgabe, weil es länger arbeitet.",
@@ -2379,25 +2472,25 @@
    "url": "https://artificialanalysis.ai/models/claude-opus-5-5",
    "intel": {
     "v": "59",
-    "rank": "#5/74",
+    "rank": "#10/101",
     "u": 4
    },
    "speed": {
-    "v": "25.2",
-    "rank": "#58/68",
+    "v": "24.8",
+    "rank": "#88/100",
     "u": 4
    },
    "cost": {
     "v": "$10.04",
-    "rank": "#68/73",
+    "rank": "#95/100",
     "u": 4
    },
    "verb": {
     "v": "218M",
-    "rank": "#71/73",
+    "rank": "#96/100",
     "u": 4
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-07"
   },
   "plans": {
    "de": "API je 1M Token: Opus 5.5 4 $/20 $ · Sonnet 5.5 2 $/10 $ · Haiku 4.5 1 $/5 $ · gecachte Eingabe 0,20 $ bei Opus, 0,10 $ bei Sonnet und Haiku · in den Cache schreiben 5 $ (Opus) bzw. 2,50 $ (Sonnet) für fünf Minuten, 8 $ bzw. 4 $ für eine Stunde · die Vorgänger Opus 5 (5 $/25 $) und Sonnet 5 (2 $/10 $) bleiben in der Preisliste",
@@ -2406,11 +2499,11 @@
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-06"
  },
  "Gemini 3.1 Pro / 3.8 Flash": {
-  "name": "Gemini 4 Argon",
+  "name": "Gemini 4 Carbon",
   "vendor": "Google",
   "cat": {
    "de": "Frontier-Modell · Baustein 01",
@@ -2419,47 +2512,47 @@
   "accent": "var(--cyan)",
   "open": false,
   "blurb": {
-   "de": "Googles Spitzenmodell fürs Denken, laut eigenem Datenblatt gebaut für komplexe Software-Entwicklung, tiefe mathematische und naturwissenschaftliche Probleme, eigenständige mehrstufige Agenten und lange Ausgaben bis zu einer Million Token. Im Intelligenzindex von Artificial Analysis liegt Argon mit 50 Punkten vor allen früheren Gemini-Modellen. Es braucht seine Zeit — 29 Minuten je Aufgabe gehören ins langsamste Viertel — und mit 9,95 $ je Aufgabe zählt es zu den teureren. Der Einführungspreis von 2 $/10 $ je Million Token gilt nur bis zum 30. November 2026 und verdoppelt sich danach; eine Gratisstufe gibt es nicht.",
-   "en": "Google’s flagship for reasoning, built — by its own spec sheet — for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents, and long generation runs of up to a million tokens. On the Artificial Analysis intelligence index Argon scores 50, ahead of every earlier Gemini. It takes its time — 29 minutes per task puts it in the slowest quartile — and at $9.95 per task it counts among the more expensive. The introductory price of $2/$10 per million tokens holds only until 30 November 2026 and doubles after that; there is no free tier."
+   "de": "Googles stärkstes Denkmodell, laut eigenem Datenblatt gebaut für komplexe Software-Entwicklung, tiefe mathematische und naturwissenschaftliche Probleme, eigenständige mehrstufige Agenten und lange Ausgaben bis zu einer Million Token. Im Intelligenzindex von Artificial Analysis liegt Carbon mit 60 Punkten vor allen anderen Gemini-Modellen. Es braucht seine Zeit — fast 33 Minuten je Aufgabe gehören zu den langsamsten Messungen überhaupt — und es redet viel: 205 Millionen Token je Aufgabe, mehr als das Doppelte des Medians. Mit 5,48 $ je Aufgabe bleibt es für diese Klasse günstig. Der Einführungspreis von 2 $/10 $ je Million Token gilt nur bis zum 30. November 2026 und verdoppelt sich danach; eine Gratisstufe gibt es nicht.",
+   "en": "Google’s most capable reasoning model, built — by its own spec sheet — for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents, and long generation runs of up to a million tokens. On the Artificial Analysis intelligence index Carbon scores 60, ahead of every other Gemini. It takes its time — nearly 33 minutes per task is among the slowest readings there are — and it talks: 205 million tokens per task, more than twice the median. At $5.48 per task it stays reasonably priced for its class. The introductory price of $2/$10 per million tokens holds only until 30 November 2026 and doubles after that; there is no free tier."
   },
   "tip": {
-   "de": "Wenn ein Auftrag nicht ausdrücklich Argon verlangt, ist Gemini 3.8 Flash im selben Haus die schnellere und günstigere Wahl. Argon lohnt sich, wenn zählt, ob die Lösung stimmt — harte Programmierarbeiten, tiefe Recherchen —, nicht wie lange sie dauert. Zwei Fallen: Ab dem 1. Dezember 2026 kostet es 4 $/20 $ je Million Token, und es zählt jeder Token, auch das Nachdenken; eine Gratisstufe gibt es nicht.",
-   "en": "When a job does not expressly need Argon, Gemini 3.8 Flash in the same house is the faster and cheaper choice. Argon earns its keep when what counts is whether the answer is right — hard coding work, deep research — not how long it takes. Two traps: from 1 December 2026 it costs $4/$20 per million tokens, and every token is billed, thinking included; there is no free tier."
+   "de": "Wenn ein Auftrag nicht ausdrücklich Carbon verlangt, ist Gemini 4 Argon im selben Haus die schnellere Wahl — Google selbst sagt, Argon liefere Gemini-4-Intelligenz mit schnelleren Antworten und weniger Token je Runde, zum selben Preis. Wer wenig zahlen will, nimmt 3.8 Flash. Zwei Fallen: Ab dem 1. Dezember 2026 kostet Carbon 4 $/20 $ je Million Token, und es zählt jeder Token, auch das Nachdenken; eine Gratisstufe gibt es nicht.",
+   "en": "When a job does not expressly need Carbon, Gemini 4 Argon in the same house is the faster choice — Google itself says Argon delivers Gemini 4 intelligence with faster responses and lower token spend per turn, at the same price. For low cost, 3.8 Flash remains the pick. Two traps: from 1 December 2026 Carbon costs $4/$20 per million tokens, and every token is billed, thinking included; there is no free tier."
   },
   "links": {
-   "home": "https://ai.google.dev/gemini-api/docs/models/gemini-4-argon",
+   "home": "https://ai.google.dev/gemini-api/docs/models/gemini-4-carbon",
    "docs": "https://ai.google.dev/gemini-api/docs/pricing",
    "code": null
   },
   "icon": "googlegemini",
   "free": false,
   "aa": {
-   "url": "https://artificialanalysis.ai/models/gemini-4-argon",
+   "url": "https://artificialanalysis.ai/models/gemini-4-carbon",
    "intel": {
-    "v": "50",
-    "rank": "#20/74",
-    "u": 3
+    "v": "60",
+    "rank": "#8/101",
+    "u": 4
    },
    "speed": {
-    "v": "29.3",
-    "rank": "#62/68",
+    "v": "35.2",
+    "rank": "#97/100",
     "u": 4
    },
    "cost": {
-    "v": "$9.95",
-    "rank": "#65/73",
+    "v": "$7.76",
+    "rank": "#89/100",
     "u": 4
    },
    "verb": {
-    "v": "113M",
-    "rank": "#52/73",
-    "u": 3
+    "v": "205M",
+    "rank": "#95/100",
+    "u": 4
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-07"
   },
   "plans": {
-   "de": "API je 1M Token: 3.1 Pro 2 $/12 $, ab 200k Token im Prompt 4 $/18 $ · 3.8 Flash 0,75 $/3,75 $ bis 31.12.2026, ab 1.1.2027 1,50 $/7,50 $ · Kontext-Cache 0,20 $ (Pro) bzw. 0,075 $ (Flash), Speicherung 4,50 $ je 1M Token und Stunde · Gratisstufe für 3.8 Flash, für 3.1 Pro nicht · Google AI Pro 19,99 $/Mo.",
-   "en": "API per 1M tokens: 3.1 Pro $2/$12, past 200k tokens in the prompt $4/$18 · 3.8 Flash $0.75/$3.75 until 31 Dec 2026, $1.50/$7.50 from 1 Jan 2027 · context cache $0.20 (Pro) and $0.075 (Flash), storage $4.50 per 1M tokens per hour · free tier for 3.8 Flash, none for 3.1 Pro · Google AI Pro $19.99/mo"
+   "de": "API je 1M Token: 3.1 Pro 2 $/12 $, ab 200k Token im Prompt 4 $/18 $ · 3.8 Flash 0,75 $/3,75 $ bis 31.12.2026, ab 1.1.2027 1,50 $/7,50 $ · Kontext-Cache 0,20 $ (Pro) bzw. 0,075 $ (Flash), Speicherung 4,50 $ (Pro) bzw. 0,50 $ (Flash, ab 1.1.2027 1 $) je 1M Token und Stunde · Gratisstufe für 3.8 Flash, für 3.1 Pro nicht · Google AI Pro 19,99 $/Mo.",
+   "en": "API per 1M tokens: 3.1 Pro $2/$12, past 200k tokens in the prompt $4/$18 · 3.8 Flash $0.75/$3.75 until 31 Dec 2026, $1.50/$7.50 from 1 Jan 2027 · context cache $0.20 (Pro) and $0.075 (Flash), storage $4.50 (Pro) and $0.50 (Flash, $1 from 1 Jan 2027) per 1M tokens per hour · free tier for 3.8 Flash, none for 3.1 Pro · Google AI Pro $19.99/mo"
   },
   "plansJahr": {
    "de": "API pro 1M Token 2 $/12 $, ab 200k Token im Prompt 4 $/18 $ (nach Verbrauch, keine Jahreszahlung) · Google AI Pro 16,67 $/Mo. (199,99 $ im Voraus)",
@@ -2474,7 +2567,7 @@
  },
  "Grok 4.7": {
   "name": "Grok 4.7",
-  "vendor": "SpaceXAI",
+  "vendor": "SpaceX Super Intelligence",
   "cat": {
    "de": "Frontier-Modell · Baustein 01",
    "en": "Frontier model · Block 01"
@@ -2482,8 +2575,8 @@
   "accent": "var(--cyan)",
   "open": false,
   "blurb": {
-   "de": "SpaceXAIs (vormals xAI) Spitzenmodell mit Schwerpunkt auf langlebigen Agentenaufgaben und anspruchsvoller interaktiver und visueller Arbeit. Es ist direkt in X eingebunden, was es für alles interessant macht, was mit dem Geschehen auf dieser Plattform zu tun hat.",
-   "en": "SpaceXAI's (formerly xAI) flagship, focused on long-running agent tasks and ambitious interactive and visual work. It is wired directly into X, which makes it interesting for anything tied to what happens on that platform."
+   "de": "Das Spitzenmodell von SpaceX Super Intelligence (SpaceXSI, vormals xAI) mit Schwerpunkt auf langlebigen Agentenaufgaben und anspruchsvoller interaktiver und visueller Arbeit. Es ist direkt in X eingebunden, was es für alles interessant macht, was mit dem Geschehen auf dieser Plattform zu tun hat.",
+   "en": "The flagship of SpaceX Super Intelligence (SpaceXSI, formerly xAI), focused on long-running agent tasks and ambitious interactive and visual work. It is wired directly into X, which makes it interesting for anything tied to what happens on that platform."
   },
   "tip": {
    "de": "Am ehesten relevant, wenn du ohnehin auf X arbeitest oder von dort Daten brauchst.",
@@ -2528,8 +2621,8 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-22",
-  "contentChecked": "2026-10-13"
+  "plansChecked": "2026-11-30",
+  "contentChecked": "2026-12-08"
  },
  "Qwen3.8-Max": {
   "name": "Qwen3.8-Max",
@@ -2617,25 +2710,25 @@
    "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
    "intel": {
     "v": "46",
-    "rank": "#1/26",
+    "rank": "#1/27",
     "u": 4
    },
    "speed": {
-    "v": "37.7",
-    "rank": "#21/24",
+    "v": "38.2",
+    "rank": "#23/25",
     "u": 4
    },
    "cost": {
     "v": "$3.68",
-    "rank": "#24/25",
+    "rank": "#25/26",
     "u": 4
    },
    "verb": {
     "v": "113M",
-    "rank": "#16/26",
+    "rank": "#16/27",
     "u": 3
    },
-   "checked": "2026-11-09"
+   "checked": "2026-11-12"
   },
   "plans": {
    "de": "API 3 $ Eingabe / 15 $ Ausgabe pro 1M Token, gecachte Eingabe 0,30 $ · keine Gratisstufe, vor dem ersten Aufruf muss mindestens 1 $ aufgeladen sein · Open-Weight unter der Kimi-K3-Lizenz, selbst hostbar",
@@ -2703,8 +2796,8 @@
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-10-22",
-  "contentChecked": "2026-10-10"
+  "plansChecked": "2026-11-19",
+  "contentChecked": "2026-11-28"
  },
  "GLM-5.3": {
   "name": "GLM-5.3",
@@ -2761,7 +2854,7 @@
    "api",
    "abo"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-23",
   "contentChecked": "2026-10-13"
  },
  "Muse Spark 1.3": {
@@ -2818,7 +2911,7 @@
    "api",
    "abo"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-04",
   "contentChecked": "2026-11-10"
  },
  "MiMo-V2.6-Pro": {
@@ -2900,7 +2993,7 @@
    "docs": "https://platform.stepfun.com/docs/zh/guides/models/step-5-preview"
   },
   "aa": {
-   "url": "https://artificialanalysis.ai/models/step-5",
+   "url": "https://artificialanalysis.ai/models/step-5-preview",
    "intel": {
     "v": "44",
     "rank": "#40/225",
@@ -3071,6 +3164,37 @@
   },
   "contentChecked": "2026-10-31"
  },
+ "find-skills": {
+  "name": "find-skills",
+  "vendor": "Vercel",
+  "cat": {
+   "de": "Skill · Baustein 03",
+   "en": "Skill · Block 03"
+  },
+  "accent": "var(--lime)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "Ein Skill, der den Agenten erst suchen lässt, bevor er selbst anfängt: Du schreibst „finde mir einen Skill für X“, und er schaut zuerst auf die Rangliste von skills.sh, sucht dann mit npx skills find, vergleicht Installationen, Herkunft und Sterne der Quelle und zeigt dir ein paar Treffer samt Befehl zum Installieren. Findet er nichts, sagt er das, bietet an, die Aufgabe direkt zu übernehmen, und rät zu einem eigenen Skill. Gedacht für den Moment, in dem du nicht weißt, ob es für deine Aufgabe schon eine fertige Anleitung gibt.",
+   "en": "A skill that has the agent look first before it starts on its own: you type “find me a skill for X”, and it checks the skills.sh leaderboard first, then searches with npx skills find, compares installs, source and stars, and shows you a few hits along with the command to install them. If it finds nothing it says so, offers to do the task directly, and suggests a skill of your own. Made for the moment when you don't know whether a ready-made instruction already exists for your task."
+  },
+  "tip": {
+   "de": "skills.sh im Katalog ist der Marktplatz, den du selbst durchsuchst; find-skills überlässt das Suchen dem Agenten. Der Haken: Beliebt ist für ihn dasselbe wie gut — die Anleitung sagt ihm, Skills ab 1.000 Installationen zu bevorzugen, unter 100 vorsichtig zu sein und auf bekannte Quellen wie Vercel, Anthropic oder Microsoft zu achten; ein Nischenproblem geht leer aus. Willst du einen Treffer haben, installiert er ihn mit npx skills add … -g -y: global und ohne die Rückfragen der CLI — die Datei selbst hast du dann noch nicht gelesen, also vorher hineinschauen. Die Suche läuft über die Skills-CLI, die Node.js 22.20 oder neuer verlangt.",
+   "en": "skills.sh in this catalogue is the marketplace you browse yourself; find-skills leaves the searching to the agent. The catch: to it popular means the same as good — the instruction tells it to prefer skills with 1,000 installs or more, be careful under 100, and trust known sources such as Vercel, Anthropic or Microsoft; a niche problem comes away empty-handed. When you want a hit it installs it with npx skills add … -g -y: globally and without the CLI's prompts — you still won't have read the file itself, so look inside first. The search runs through the Skills CLI, which requires Node.js 22.20 or later."
+  },
+  "plans": {
+   "de": "Kostenlos, Textdatei (MIT) · Suche und Installation laufen über die Skills-CLI (Node.js 22.20 oder neuer)",
+   "en": "Free, a text file (MIT) · search and install go through the Skills CLI (Node.js 22.20 or later)"
+  },
+  "billing": ["abo", "api"],
+  "links": {
+   "home": "https://www.skills.sh/vercel-labs/skills/find-skills",
+   "code": "https://github.com/vercel-labs/skills/tree/main/skills/find-skills"
+  },
+  "plansChecked": "2026-12-03",
+  "contentChecked": "2026-12-03"
+ }
+,
  "Model Context Protocol": {
   "name": "Model Context Protocol",
   "vendor": "Linux Foundation",
@@ -3187,7 +3311,7 @@
    "en": "The agent sees what your account sees, which may be a great deal. Grant individual channels rather than blanket access."
   },
   "links": {
-   "home": "https://slack.com/help/articles/48855576908307-Guide-to-Model-Context-Protocol-in-Slack",
+   "home": "https://slack.com/help/articles/48855576908307-Guide-to-MCP-in-Slack",
    "docs": "https://docs.slack.dev/ai/slack-mcp-server",
    "code": null
   },
@@ -3334,7 +3458,7 @@
   },
   "links": {
    "home": "https://buffer.com/mcp",
-   "docs": "https://developers.buffer.com/guides/integrations/mcp",
+   "docs": "https://developers.buffer.com/guides/integrations/mcp.html",
    "code": null
   },
   "icon": "buffer",
@@ -3368,7 +3492,7 @@
   "billing": [
    "abo"
   ],
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-11-21"
  },
  "Figma": {
   "name": "Figma",
@@ -3464,7 +3588,7 @@
   "links": {
    "home": "https://doop.design/",
    "docs": null,
-   "code": "https://github.com/kgoedecke/doop"
+   "code": "https://github.com/doop-design/doop"
   },
   "free": true,
   "contentChecked": "2026-11-02"
@@ -3569,7 +3693,7 @@
    "en": "Good for a first pass. Anything meant to last moves into a settled tool afterwards."
   },
   "links": {
-   "home": "https://stitch.withgoogle.com/",
+   "home": "https://stitch.google.com/",
    "docs": null,
    "code": null
   },
@@ -3577,6 +3701,7 @@
   "contentChecked": "2026-11-10"
  },
  "v0": {
+  "contentChecked": "2026-12-05",
   "name": "v0",
   "vendor": "Vercel",
   "cat": {
@@ -3599,7 +3724,7 @@
    "code": null
   },
   "icon": "v0",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-12-08"
  },
  "Lovable": {
   "name": "Lovable",
@@ -3626,6 +3751,7 @@
   "contentChecked": "2026-10-03"
  },
  "Bolt.new": {
+  "contentChecked": "2026-12-05",
   "name": "Bolt",
   "vendor": "StackBlitz",
   "cat": {
@@ -3647,7 +3773,7 @@
    "docs": "https://support.bolt.new/",
    "code": "https://github.com/stackblitz-labs/bolt.diy"
   },
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-05"
  },
  "Onlook": {
   "name": "Onlook",
@@ -3808,7 +3934,7 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-11-12",
+  "plansChecked": "2026-11-16",
   "links": {
    "home": "https://developer.apple.com/xcode/",
    "docs": "https://developer.apple.com/documentation/xcode/",
@@ -3839,7 +3965,7 @@
    "de": "Das erste Werkzeug, das fast jede Aufgabe braucht. Achte darauf, ob die Antwort eine Fundstelle nennt: Ohne Quelle ist auch ein gesuchtes Ergebnis nur eine Behauptung.",
    "en": "The first tool almost every task needs. Check whether the answer names a source: without one, even a searched result is just an assertion."
   },
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-12-05"
  },
  "tool-code": {
   "name": {
@@ -3863,7 +3989,7 @@
    "de": "Unverzichtbar für alles mit Zahlen, Tabellen und Umrechnungen. Frag nach, wo der Code läuft — auf deinem Rechner oder in einer abgeschotteten Kapsel.",
    "en": "Indispensable for anything with numbers, tables and conversions. Ask where the code runs — on your machine or inside a sealed sandbox."
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-05"
  },
  "tool-dateien": {
   "name": {
@@ -3887,7 +4013,7 @@
    "de": "Immer den engsten Ordner freigeben, mit dem die Aufgabe noch geht. Und vorher eine Sicherung: Ein Agent löscht schneller, als du zurücknehmen kannst.",
    "en": "Always expose the narrowest folder the task still works in. And make a backup first: an agent deletes faster than you can undo."
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-05"
  },
  "tool-browser": {
   "name": {
@@ -3911,7 +4037,7 @@
    "de": "Im Browser handelt der Agent unter deinem Namen und mit deinen Rechten. Bei allem, was abschickt, bezahlt oder verschickt, den letzten Klick selbst machen.",
    "en": "In the browser the agent acts under your name and with your rights. For anything that submits, pays or sends, make the final click yourself."
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-05"
  },
  "tool-datenbank": {
   "name": {
@@ -3935,7 +4061,7 @@
    "de": "Für Auswertungen einen schreibgeschützten Zugang einrichten. Dann richtet auch eine falsch verstandene Frage keinen Schaden an.",
    "en": "Set up read-only access for analysis. Then even a misunderstood question does no damage."
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-05"
  },
  "tool-kommunikation": {
   "name": {
@@ -3959,7 +4085,7 @@
    "de": "Das Werkzeug mit den grössten Folgen bei Fehlern. Erst nur Lesen erlauben — Senden später, und mit einer Rückfrage vor jedem Versand.",
    "en": "The tool with the biggest consequences when it goes wrong. Allow reading only at first — sending later, and with a confirmation before every send."
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-05"
  },
  "tool-medien": {
   "name": {
@@ -3983,7 +4109,7 @@
    "de": "Erzeugte Medien kosten je Stück. Bei Video kann eine unbeaufsichtigte Schleife schnell teuer werden — setz eine Obergrenze.",
    "en": "Generated media costs per piece. With video an unattended loop gets expensive fast — set an upper limit."
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-05"
  },
  "E2B": {
   "name": "E2B",
@@ -4005,7 +4131,7 @@
   },
   "links": {
    "home": "https://e2b.dev",
-   "docs": "https://e2b.dev/docs",
+   "docs": "https://docs.e2b.dev",
    "code": "https://github.com/e2b-dev/E2B"
   },
   "plans": {
@@ -4046,7 +4172,7 @@
    "de": "Kostenlos, Open Source (überwiegend LGPL, einzelne Teile GPL)",
    "en": "Free, open source (mostly LGPL, some parts GPL)"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-11-10"
  },
  "MarkItDown": {
@@ -4078,7 +4204,7 @@
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-11-12",
+  "plansChecked": "2026-11-16",
   "contentChecked": "2026-10-16"
  },
  "Pandoc": {
@@ -4108,8 +4234,8 @@
    "de": "Kostenlos, Open Source (GPL, Version 2 oder neuer)",
    "en": "Free, open source (GPL, version 2 or greater)"
   },
-  "plansChecked": "2026-10-29",
-  "contentChecked": "2026-10-10"
+  "plansChecked": "2026-12-07",
+  "contentChecked": "2026-11-17"
  },
  "SearXNG": {
   "name": "SearXNG",
@@ -4138,7 +4264,7 @@
    "de": "Kostenlos, Open Source (AGPL-3.0); eigene Instanz auf eigener Hardware oder eigenem Server",
    "en": "Free, open source (AGPL-3.0); your own instance on your own hardware or server"
   },
-  "plansChecked": "2026-11-12",
+  "plansChecked": "2026-11-16",
   "contentChecked": "2026-10-17"
  },
  "Zotero": {
@@ -4339,17 +4465,17 @@
   "open": false,
   "free": true,
   "blurb": {
-   "de": "Instagrams eigene Schnitt-App fürs Handy, kostenlos. Aufnahmen bis zehn Minuten, Schnitt auf das einzelne Bild genau, automatisch erzeugte Untertitel, die du frei gestalten kannst, Freistellen und Greenscreen, Ton aufräumen, Export in 4K ohne Wasserzeichen. Dazu zwei Dinge, die ein Schnittprogramm sonst nicht kann: ein Feed mit gerade beliebten Tonspuren und eine laufende Auswertung, wie die eigenen Reels ankommen. Läuft auf iPhone und Android, Anmeldung mit dem Instagram-Konto.",
-   "en": "Instagram's own editing app for the phone, free. Clips up to ten minutes, editing accurate to the single frame, automatic captions you can style yourself, cutouts and green screen, audio cleanup, 4K export with no watermark. Plus two things an editing program usually cannot do: a feed of currently popular audio and a running dashboard on how your own reels are doing. Runs on iPhone and Android, sign-in with an Instagram account."
+   "de": "Instagrams eigene Schnitt-App fürs Handy, kostenlos. Aufnahmen bis zehn Minuten, Schnitt auf das einzelne Bild genau, automatisch erzeugte Untertitel, die du frei gestalten kannst, Freistellen und Greenscreen, Ton aufräumen, Export in 4K ohne Wasserzeichen. Dazu zwei Dinge, die ein Schnittprogramm sonst nicht kann: ein Feed mit gerade beliebten Tonspuren und eine laufende Auswertung, wie die eigenen Reels ankommen. Läuft auf iPhone und Android, dazu gibt es eine Fassung für den Mac, Anmeldung mit dem Instagram-Konto.",
+   "en": "Instagram's own editing app for the phone, free. Clips up to ten minutes, editing accurate to the single frame, automatic captions you can style yourself, cutouts and green screen, audio cleanup, 4K export with no watermark. Plus two things an editing program usually cannot do: a feed of currently popular audio and a running dashboard on how your own reels are doing. Runs on iPhone and Android, with a version for Mac as well, sign-in with an Instagram account."
   },
   "tip": {
-   "de": "Die naheliegende Wahl, wenn das Ergebnis auf Instagram landet: Untertitel in zwei Griffen, Export ohne Wasserzeichen, und die Zahlen zu den eigenen Videos stehen in derselben App. Der Haken ist die Bindung. Es läuft nur auf dem Handy, es will ein Instagram-Konto, und die Auswertung kennt nur Instagram. Wer für mehrere Plattformen schneidet oder am Rechner arbeitet, ist mit CapCut oder DaVinci Resolve freier.",
-   "en": "The obvious pick when the result lands on Instagram: captions in two taps, export with no watermark, and the numbers on your own videos sit in the same app. The catch is the tie-in. It runs on the phone only, it wants an Instagram account, and the dashboard knows Instagram alone. Cutting for several platforms, or working on a desktop, is freer with CapCut or DaVinci Resolve."
+   "de": "Die naheliegende Wahl, wenn das Ergebnis auf Instagram landet: Untertitel in zwei Griffen, Export ohne Wasserzeichen, und die Zahlen zu den eigenen Videos stehen in derselben App. Der Haken ist die Bindung. Es läuft vor allem auf dem Handy (für den Mac gibt es inzwischen auch eine Desktop-Fassung), es will ein Instagram-Konto, und die Auswertung kennt nur Instagram. Wer für mehrere Plattformen schneidet oder am Rechner arbeitet, ist mit CapCut oder DaVinci Resolve freier.",
+   "en": "The obvious pick when the result lands on Instagram: captions in two taps, export with no watermark, and the numbers on your own videos sit in the same app. The catch is the tie-in. It runs mainly on the phone (a Mac desktop version now exists too), it wants an Instagram account, and the dashboard knows Instagram alone. Cutting for several platforms, or working on a desktop, is freer with CapCut or DaVinci Resolve."
   },
   "links": {
    "home": "https://edits.instagram.com/"
   },
-  "contentChecked": "2026-10-08"
+  "contentChecked": "2026-11-28"
  },
  "Shotcut": {
   "name": {
@@ -4456,8 +4582,8 @@
    "en": "Sensible when you want domain, email and storage from one place. For a site an agent builds, a Git-based host is usually more convenient."
   },
   "plans": {
-   "de": "Webhosting Premium 2,49 $ · Unlimited 3,49 $ · Cloud Startup 7,99 $/Mo., aber nur bei 48 Monaten Vorauszahlung; Verlängerung 10,99/16,99/25,99 $ · Agency Startup 29 $/Mo. (24 Monate, Verlängerung 49 $) · keine Gratisstufe, nur 30 Tage Geld-zurück",
-   "en": "Web hosting Premium $2.49 · Unlimited $3.49 · Cloud Startup $7.99/mo, but only when you pay 48 months upfront; renewal $10.99/$16.99/$25.99 · Agency Startup $29/mo (24 months, renewal $49) · no free tier, only a 30-day money-back guarantee"
+   "de": "Webhosting Premium 1,99 $ (Cyber-Week-Aktion) · Unlimited 2,79 $ · Cloud Startup 7,99 $/Mo., aber nur bei 48 Monaten Vorauszahlung; Verlängerung 10,99/16,99/25,99 $ · Agency Startup 29 $/Mo. (24 Monate, Verlängerung 49 $) · keine Gratisstufe, nur 30 Tage Geld-zurück",
+   "en": "Web hosting Premium $1.99 (Cyber Week sale) · Unlimited $2.79 · Cloud Startup $7.99/mo, but only when you pay 48 months upfront; renewal $10.99/$16.99/$25.99 · Agency Startup $29/mo (24 months, renewal $49) · no free tier, only a 30-day money-back guarantee"
   },
   "billing": [
    "abo"
@@ -4465,7 +4591,7 @@
   "links": {
    "home": "https://www.hostinger.com"
   },
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-24",
   "icon": "hostinger"
  },
@@ -4596,7 +4722,7 @@
   "links": {
    "home": "https://vercel.com"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "icon": "vercel",
   "contentChecked": "2026-10-13"
  },
@@ -4660,7 +4786,7 @@
   "links": {
    "home": "https://render.com"
   },
-  "plansChecked": "2026-10-08",
+  "plansChecked": "2026-12-04",
   "icon": "render",
   "contentChecked": "2026-10-13"
  },
@@ -4685,13 +4811,13 @@
    "docs": "https://docs.railway.com"
   },
   "plans": {
-   "de": "Free 0 $ im 30-tägigen Test mit 5 $ Guthaben, danach 1 $/Mo. (1 vCPU / 0,5 GB je Dienst, 0,5 GB Volume, keine eigenen Domains) · Hobby 5 $/Mo. Minimum inkl. 5 $ Nutzung (48 vCPU / 48 GB je Dienst, 5 GB Speicher) · Pro 20 $/Mo. inkl. 20 $ Nutzung · Enterprise individuell · Nutzung nach Verbrauch: Speicher 0,00000386 $/GB·s, CPU 0,00000772 $/vCPU·s, Traffic 0,05 $/GB",
-   "en": "Free $0 for the 30-day trial with $5 of credit, then $1/mo (1 vCPU / 0.5 GB per service, 0.5 GB volume, no custom domains) · Hobby $5/mo minimum including $5 of usage (48 vCPU / 48 GB per service, 5 GB storage) · Pro $20/mo including $20 of usage · Enterprise custom · usage metered: memory $0.00000386/GB·s, CPU $0.00000772/vCPU·s, egress $0.05/GB"
+   "de": "Free 0 $ dauerhaft mit 1 $ Guthaben/Mo. (1 vCPU / 0,5 GB je Dienst, 1 Projekt, 3 Dienste; Dienste schlafen nach 5–10 Min. ohne Zugriff ein) · zum Start einmalig 5 $ Guthaben für 30 Tage · Hobby 5 $/Mo. Minimum inkl. 5 $ Nutzung (48 vCPU / 48 GB je Dienst) · Pro 20 $/Mo. pro Workspace inkl. 20 $ Nutzung, unbegrenzt viele Plätze · Enterprise individuell · Nutzung nach Verbrauch: Speicher 0,00000386 $/GB·s, CPU 0,00000772 $/vCPU·s, Traffic 0,05 $/GB",
+   "en": "Free $0 permanently with $1 of credit/mo (1 vCPU / 0.5 GB per service, 1 project, 3 services; services sleep after 5–10 min without traffic) · a one-time $5 credit for 30 days at the start · Hobby $5/mo minimum including $5 of usage (48 vCPU / 48 GB per service) · Pro $20/mo per workspace including $20 of usage, unlimited seats · Enterprise custom · usage metered: memory $0.00000386/GB·s, CPU $0.00000772/vCPU·s, egress $0.05/GB"
   },
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-11-12",
+  "plansChecked": "2026-11-19",
   "contentChecked": "2026-10-19"
  },
  "Coolify": {
@@ -4788,7 +4914,7 @@
   "links": {
    "home": "https://fireworks.ai"
   },
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-11-21"
  },
  "Groq": {
   "name": "Groq",
@@ -4809,13 +4935,13 @@
    "en": "Impressive for demos and the chat feel; for model choice, look at Together or Fireworks. Billed per million tokens. The free key also powers tools whose dictation runs on Groq — FreeFlow, for one, uses it as its default provider."
   },
   "plans": {
-   "de": "Abrechnung je 1M Tokens (GPT-OSS-120B z. B. 0,15 $/0,60 $, GPT-OSS-20B 0,075 $/0,30 $) · Gratisstufe mit engen Ratengrenzen, darüber der Developer-Plan · die Beträge stehen in der Dokumentation der Konsole, groq.com/pricing führt keine mehr",
-   "en": "Billed per 1M tokens (GPT-OSS-120B e.g. $0.15/$0.60, GPT-OSS-20B $0.075/$0.30) · a free tier with tight rate limits, the Developer plan above it · the amounts live in the console documentation; groq.com/pricing no longer carries any"
+   "de": "Abrechnung je 1M Tokens (GPT-OSS-120B z. B. 0,33 $/0,71 $, GPT-OSS-20B 0,17 $/0,36 $) · Gratisstufe mit engen Ratengrenzen, darüber der Developer-Plan · die Beträge stehen in der Dokumentation der Konsole, groq.com/pricing führt keine mehr",
+   "en": "Billed per 1M tokens (GPT-OSS-120B e.g. $0.33/$0.71, GPT-OSS-20B $0.17/$0.36) · a free tier with tight rate limits, the Developer plan above it · the amounts live in the console documentation; groq.com/pricing no longer carries any"
   },
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-12-04",
   "links": {
    "home": "https://groq.com"
   },
@@ -4840,8 +4966,8 @@
    "en": "The step between “finished API” and “own server”: your own model, but rented hardware. Billed per GPU hour or second."
   },
   "plans": {
-   "de": "Abrechnung je Sekunde, ausgewiesen je GPU-Stunde · zwei Stufen für gemietete Pods, Community Cloud günstiger als Secure Cloud: RTX 4090 0,34/0,89 $ · A100 80 GB (PCIe) 1,19/1,79 $ · H100 SXM 2,69/3,99 $ · H200 3,59/5,29 $ · B200 5,98/7,99 $ · daneben Serverless-Worker nach Nutzung, z. B. RTX 4090 1,10 $/Std. · A100 2,72 $/Std. · H100 4,79 $/Std. · keine Gratisstufe",
-   "en": "Billed per second, quoted per GPU hour · two tiers for rented Pods, Community Cloud cheaper than Secure Cloud: RTX 4090 $0.34/$0.89 · A100 80 GB (PCIe) $1.19/$1.79 · H100 SXM $2.69/$3.99 · H200 $3.59/$5.29 · B200 $5.98/$7.99 · plus Serverless workers billed by use, e.g. RTX 4090 $1.10/hr · A100 $2.72/hr · H100 $4.79/hr · no free tier"
+   "de": "Abrechnung je Sekunde, ausgewiesen je GPU-Stunde · zwei Stufen für gemietete Pods, Community Cloud günstiger als Secure Cloud: RTX 4090 0,34/0,89 $ · A100 80 GB (PCIe) 1,19/2,09 $ · H100 SXM 2,69/4,39 $ · H200 3,59/5,29 $ · B200 5,98/8,99 $ · daneben Serverless-Worker nach Nutzung, z. B. RTX 4090 1,34 $/Std. · A100 2,99 $/Std. · H100 5,89 $/Std. · keine Gratisstufe",
+   "en": "Billed per second, quoted per GPU hour · two tiers for rented Pods, Community Cloud cheaper than Secure Cloud: RTX 4090 $0.34/$0.89 · A100 80 GB (PCIe) $1.19/$2.09 · H100 SXM $2.69/$4.39 · H200 $3.59/$5.29 · B200 $5.98/$8.99 · plus Serverless workers billed by use, e.g. RTX 4090 $1.34/hr · A100 $2.99/hr · H100 $5.89/hr · no free tier"
   },
   "billing": [
    "api"
@@ -4849,7 +4975,7 @@
   "links": {
    "home": "https://www.runpod.io"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-20"
  },
  "Lambda": {
@@ -4870,16 +4996,16 @@
    "en": "When a model should run for a while — fine-tuning, continuous duty — dedicated cards are calmer than a marketplace. Billed per GPU hour."
   },
   "plans": {
-   "de": "Je GPU-Stunde, on demand: V100 0,79 $ · A100 SXM 80 GB 2,79 $ · H100 SXM ab 3,99 $ · B200 SXM6 ab 6,69 $ (je nach Konfiguration etwas mehr) · 1-Click-Cluster ab 16 GPUs, 2 Wochen bis 1 Jahr Laufzeit: H100 6,16 $, B200 9,86 $ je GPU-Stunde, bei 256 GPUs 5,54 $ bzw. 8,87 $ · keine Gratisstufe",
-   "en": "Per GPU hour, on demand: V100 $0.79 · A100 SXM 80 GB $2.79 · H100 SXM from $3.99 · B200 SXM6 from $6.69 (slightly more depending on configuration) · 1-Click Clusters from 16 GPUs, 2 weeks to 1 year: H100 $6.16, B200 $9.86 per GPU hour, at 256 GPUs $5.54 and $8.87 · no free tier"
+   "de": "Je GPU-Stunde, on demand: V100 0,79 $ · A100 SXM 80 GB 3,19 $ · H100 SXM ab 4,59 $ · B200 SXM6 ab 7,69 $ (je nach Konfiguration etwas mehr) · 1-Click-Cluster ab 16 GPUs, 2 Wochen bis 1 Jahr Laufzeit: H100 6,16 $, B200 9,86 $ je GPU-Stunde, bei 256 GPUs 5,54 $ bzw. 8,87 $ · keine Gratisstufe",
+   "en": "Per GPU hour, on demand: V100 $0.79 · A100 SXM 80 GB $3.19 · H100 SXM from $4.59 · B200 SXM6 from $7.69 (slightly more depending on configuration) · 1-Click Clusters from 16 GPUs, 2 weeks to 1 year: H100 $6.16, B200 $9.86 per GPU hour, at 256 GPUs $5.54 and $8.87 · no free tier"
   },
   "billing": [
    "api"
   ],
   "links": {
-   "home": "https://lambda.ai"
+   "home": "https://lambda.com"
   },
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-17"
  },
  "Vast.ai": {
@@ -4932,8 +5058,8 @@
    "en": "The price breaker for everything around the model — interfaces, databases, web services. Monthly or hourly price, no token billing."
   },
   "plans": {
-   "de": "Cloud-Server ab (ohne USt.): Cost-Optimized 5,99 €/Mo., Regular Performance 6,49 €/Mo., General Purpose mit dedizierten vCPUs 43,49 €/Mo. · stundengenau abgerechnet, je Instanz gedeckelt auf den Monatspreis — nie mehr als der Monatspreis, auch bei durchgehendem Betrieb · bei den Cost-Optimized-Servern zeigt die Seite derzeit den Hinweis «Currently not available»",
-   "en": "Cloud servers from (excl. VAT): Cost-Optimized €5.99/mo, Regular Performance €6.49/mo, General Purpose with dedicated vCPUs €43.49/mo · billed by the hour, capped per instance at the monthly price — never more than the monthly price, even running around the clock · the page currently shows a «Currently not available» badge at the Cost-Optimized servers"
+   "de": "Cloud-Server ab (ohne USt.): Cost-Optimized 5,99 €/Mo., Regular Performance 5,49 €/Mo., General Purpose mit dedizierten vCPUs 36,99 €/Mo. · stundengenau abgerechnet, je Instanz gedeckelt auf den Monatspreis — nie mehr als der Monatspreis, auch bei durchgehendem Betrieb · bei den Cost-Optimized-Servern zeigt die Seite derzeit den Hinweis «Currently not available»",
+   "en": "Cloud servers from (excl. VAT): Cost-Optimized €5.99/mo, Regular Performance €5.49/mo, General Purpose with dedicated vCPUs €36.99/mo · billed by the hour, capped per instance at the monthly price — never more than the monthly price, even running around the clock · the page currently shows a «Currently not available» badge at the Cost-Optimized servers"
   },
   "billing": [
    "api"
@@ -4942,7 +5068,7 @@
   "links": {
    "home": "https://www.hetzner.com"
   },
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-24"
  },
  "Modal": {
@@ -4975,7 +5101,7 @@
   "links": {
    "home": "https://modal.com"
   },
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-30",
   "contentChecked": "2026-10-17"
  },
  "Replicate": {
@@ -4997,8 +5123,8 @@
    "en": "The quickest way to try a specific open model without hosting it yourself. Billed per second or per output."
   },
   "plans": {
-   "de": "Abrechnung je Sekunde nach Hardware oder je Ergebnis · Hardware je Stunde: CPU 0,09–0,36 $ · Nvidia T4 0,81 $ · L40S 3,51 $ · A100 80 GB 5,04 $ · H100 5,49 $ · manche Modelle kosten je Ausgabe (etwa 0,04 $ je Bild) · keine Gratisstufe",
-   "en": "Billed per second of hardware time or per output · hardware per hour: CPU $0.09–0.36 · Nvidia T4 $0.81 · L40S $3.51 · A100 80 GB $5.04 · H100 $5.49 · some models charge per output (around $0.04 an image) · no free tier"
+   "de": "Abrechnung je Sekunde nach Hardware oder je Ergebnis · Hardware je Stunde: CPU 0,36 $ · Nvidia T4 0,81 $ · L40S 3,51 $ · A100 80 GB 5,04 $ · H100 5,49 $ · manche Modelle kosten je Ausgabe (etwa 0,04 $ je Bild) · keine Gratisstufe",
+   "en": "Billed per second of hardware time or per output · hardware per hour: CPU $0.36 · Nvidia T4 $0.81 · L40S $3.51 · A100 80 GB $5.04 · H100 $5.49 · some models charge per output (around $0.04 an image) · no free tier"
   },
   "billing": [
    "api"
@@ -5007,7 +5133,7 @@
   "links": {
    "home": "https://replicate.com"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-17"
  },
  "OpenRouter": {
@@ -5039,7 +5165,7 @@
   "links": {
    "home": "https://openrouter.ai"
   },
-  "plansChecked": "2026-11-12",
+  "plansChecked": "2026-11-16",
   "contentChecked": "2026-10-24"
  },
  "Abacus.AI": {
@@ -5071,7 +5197,7 @@
    "home": "https://apps.abacus.ai/chatllm",
    "docs": "https://abacus.ai/help/chatllm-ai-super-assistant/introduction"
   },
-  "plansChecked": "2026-10-20",
+  "plansChecked": "2026-11-19",
   "contentChecked": "2026-10-20"
  },
  "DeepSeek-Reasonix": {
@@ -5133,6 +5259,7 @@
    "de": "Kostenlos (Apache 2.0)",
    "en": "Free (Apache 2.0)"
   },
+  "billing": ["abo", "api"],
   "plansChecked": "2026-10-29",
   "contentChecked": "2026-10-20"
  },
@@ -5166,7 +5293,7 @@
    "api"
   ],
   "contentChecked": "2026-10-27",
-  "plansChecked": "2026-10-22"
+  "plansChecked": "2026-12-07"
  },
  "OpenViking": {
   "name": "OpenViking",
@@ -5198,7 +5325,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-20"
  },
  "OpenPencil": {
@@ -5231,7 +5358,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-20"
  },
  "customer-research": {
@@ -5256,6 +5383,10 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/coreyhaines31/marketingskills",
    "code": "https://github.com/coreyhaines31/marketingskills"
@@ -5285,6 +5416,10 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/coreyhaines31/marketingskills",
    "code": "https://github.com/coreyhaines31/marketingskills"
@@ -5314,11 +5449,15 @@
    "de": "Kostenlos, Textdatei (MIT)",
    "en": "Free, a text file (MIT)"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting",
    "code": "https://github.com/coreyhaines31/marketingskills"
   },
-  "plansChecked": "2026-11-12"
+  "plansChecked": "2026-11-16"
  },
  "video": {
   "name": "video",
@@ -5350,8 +5489,8 @@
    "home": "https://github.com/coreyhaines31/marketingskills",
    "code": "https://github.com/coreyhaines31/marketingskills"
   },
-  "plansChecked": "2026-11-12",
-  "contentChecked": "2026-10-10"
+  "plansChecked": "2026-11-16",
+  "contentChecked": "2026-12-05"
  },
  "premortem": {
   "name": "premortem",
@@ -5379,6 +5518,7 @@
    "de": "Kostenlos (MIT)",
    "en": "Free (MIT)"
   },
+  "billing": ["abo", "api"],
   "plansChecked": "2026-11-05",
   "contentChecked": "2026-10-24"
  },
@@ -5417,7 +5557,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-19",
   "contentChecked": "2026-10-24"
  },
  "Osaurus": {
@@ -5486,7 +5626,7 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-04",
   "contentChecked": "2026-11-03"
  },
  "Berd": {
@@ -5516,6 +5656,10 @@
    "de": "Kostenlos, Open Source (Apache-2.0) · Berd spricht mit dem Goose-Unterbau; einen Preis nennt weder die Produktseite noch das Repository",
    "en": "Free, open source (Apache-2.0) · Berd talks to the Goose backend; neither the product page nor the repository names a price"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "plansChecked": "2026-11-05",
   "contentChecked": "2026-10-20"
  },
@@ -5577,14 +5721,14 @@
   },
   "links": {
    "home": "https://pi.dev",
-   "docs": "https://pi.dev/docs/latest",
+   "docs": "https://docs.pi.dev/latest",
    "code": "https://github.com/earendil-works/pi"
   },
   "plans": {
    "de": "Kostenlos, Open Source (MIT) · Modelle über eigenes Abo oder eigenen API-Schlüssel beim Anbieter",
    "en": "Free, open source (MIT) · models via your own subscription or API key at the provider"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-11-03"
  },
  "Aider": {
@@ -5617,7 +5761,7 @@
    "de": "Kostenlos, Open Source (Apache-2.0) · Modelle über eigene API-Schlüssel oder lokal",
    "en": "Free, open source (Apache-2.0) · models via your own API keys or run locally"
   },
-  "plansChecked": "2026-11-12",
+  "plansChecked": "2026-11-16",
   "contentChecked": "2026-10-27"
  },
  "Buzz": {
@@ -5647,6 +5791,10 @@
    "de": "Kostenlos (Apache-2.0) · selbst hostbar, frühe Instanz auf buzz.xyz",
    "en": "Free (Apache-2.0) · self-hostable, early instance at buzz.xyz"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "plansChecked": "2026-11-05",
   "contentChecked": "2026-10-20"
  },
@@ -5681,7 +5829,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-20",
+  "plansChecked": "2026-11-19",
   "contentChecked": "2026-10-20"
  },
  "grill-with-docs": {
@@ -5710,6 +5858,10 @@
    "de": "Kostenlos (Open Source)",
    "en": "Free (open source)"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "plansChecked": "2026-11-05",
   "contentChecked": "2026-10-24"
  },
@@ -5739,6 +5891,10 @@
    "de": "Kostenlos (Open Source)",
    "en": "Free (open source)"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "plansChecked": "2026-11-05",
   "contentChecked": "2026-10-24"
  },
@@ -5768,6 +5924,10 @@
    "de": "Kostenlos (Open Source)",
    "en": "Free (open source)"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "plansChecked": "2026-11-05",
   "contentChecked": "2026-10-24"
  },
@@ -5797,6 +5957,10 @@
    "de": "Kostenlos (Open Source)",
    "en": "Free (open source)"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "plansChecked": "2026-11-09",
   "contentChecked": "2026-10-24"
  },
@@ -5892,7 +6056,8 @@
    "de": "Kostenlos (Apache-2.0)",
    "en": "Free (Apache-2.0)"
   },
-  "plansChecked": "2026-10-22",
+  "billing": ["abo", "api"],
+  "plansChecked": "2026-11-19",
   "contentChecked": "2026-10-24"
  },
  "Notion": {
@@ -5960,7 +6125,7 @@
    "de": "Kostenlos (Open-Weight, MIT), selbst gehostet",
    "en": "Free (open-weight, MIT), self-hosted"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-31"
  },
  "Jev": {
@@ -5993,7 +6158,7 @@
    "en": "API $0.042 per 1M input tokens ($42 per billion) · output tokens are not billed · rate limits of 250,000 tokens/s and 1,200 requests/min, currently adjusted dynamically · higher limits via custom and enterprise plans"
   },
   "plansChecked": "2026-11-05",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-11-21"
  },
  "Statista Connect": {
   "name": "Statista Connect",
@@ -6044,7 +6209,7 @@
   "billing": [
    "abo"
   ],
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-11-28"
  },
  "n8n-skills": {
   "name": "n8n Skills",
@@ -6075,7 +6240,7 @@
    "home": "https://github.com/n8n-io/skills",
    "code": "https://github.com/n8n-io/skills"
   },
-  "plansChecked": "2026-11-12",
+  "plansChecked": "2026-11-16",
   "contentChecked": "2026-10-24"
  },
  "excalidraw-skill": {
@@ -6099,11 +6264,12 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
+  "billing": ["abo", "api"],
   "links": {
    "home": "https://github.com/coleam00/excalidraw-diagram-skill"
   },
-  "plansChecked": "2026-11-12",
-  "contentChecked": "2026-10-10"
+  "plansChecked": "2026-11-16",
+  "contentChecked": "2026-11-21"
  },
  "notebooklm-py": {
   "name": "notebooklm-py",
@@ -6127,11 +6293,12 @@
    "de": "Kostenlos, Open Source",
    "en": "Free, open source"
   },
+  "billing": ["abo", "api"],
   "links": {
    "home": "https://github.com/teng-lin/notebooklm-py"
   },
-  "plansChecked": "2026-10-19",
-  "contentChecked": "2026-10-10"
+  "plansChecked": "2026-11-19",
+  "contentChecked": "2026-11-28"
  },
  "remotion-skill": {
   "name": "remotion-skill",
@@ -6147,18 +6314,19 @@
    "en": "Remotion builds video as a program — written in React and rendered rather than cut in an editor. This skill pack hands the agent the rules: 30+ rule files covering animation, audio, captions, charts and transitions. remotion-best-practices encompasses all the others and is the right starting point when you don't yet know which one applies."
   },
   "tip": {
-   "de": "Remotion dokumentiert die Skills selbst unter remotion.dev/docs/ai/skills; das Skill-Repository trägt aber keine Lizenz. Bei Videos aus Code bedeutet jede kleine Änderung einen neuen Renderdurchlauf. Die anderen Wege zum Video — Modell, Avatar, Editor — listet der Eintrag video.",
-   "en": "Remotion documents the skills itself at remotion.dev/docs/ai/skills; the skill repository carries no license, though. With video from code, every small change means another render pass. The other routes to video — model, avatar, editor — are listed in the video entry."
+   "de": "Remotion dokumentiert die Skills selbst unter remotion.dev/docs/agents/skills; das Skill-Repository trägt aber keine Lizenz. Bei Videos aus Code bedeutet jede kleine Änderung einen neuen Renderdurchlauf. Die anderen Wege zum Video — Modell, Avatar, Editor — listet der Eintrag video.",
+   "en": "Remotion documents the skills itself at remotion.dev/docs/agents/skills; the skill repository carries no license, though. With video from code, every small change means another render pass. The other routes to video — model, avatar, editor — are listed in the video entry."
   },
   "plans": {
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
+  "billing": ["abo", "api"],
   "links": {
    "home": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
-   "docs": "https://www.remotion.dev/docs/ai/skills"
+   "docs": "https://www.remotion.dev/docs/agents/skills"
   },
-  "plansChecked": "2026-10-19",
+  "plansChecked": "2026-11-19",
   "contentChecked": "2026-10-10"
  },
  "context7": {
@@ -6182,7 +6350,7 @@
    "home": "https://context7.com",
    "code": "https://github.com/upstash/context7"
   },
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-11-28"
  },
  "firecrawl": {
   "name": "firecrawl",
@@ -6229,15 +6397,19 @@
    "de": "Kostenlos, Open Source",
    "en": "Free, open source"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/microsoft/playwright-cli"
   },
-  "plansChecked": "2026-10-19",
-  "contentChecked": "2026-10-10"
+  "plansChecked": "2026-11-19",
+  "contentChecked": "2026-11-28"
  },
  "obsidian-skills": {
   "name": "obsidian-skills",
-  "vendor": "kepano",
+  "vendor": "Obsidian",
   "cat": {
    "de": "Skill · Baustein 03",
    "en": "Skill · Block 03"
@@ -6257,11 +6429,12 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
+  "billing": ["abo", "api"],
   "links": {
-   "home": "https://github.com/kepano/obsidian-skills"
+   "home": "https://github.com/obsidianmd/obsidian-skills"
   },
-  "plansChecked": "2026-10-19",
-  "contentChecked": "2026-10-10"
+  "plansChecked": "2026-11-19",
+  "contentChecked": "2026-11-24"
  },
  "feature-dev": {
   "name": "feature-dev",
@@ -6284,10 +6457,14 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/feature-dev"
   },
-  "plansChecked": "2026-11-12",
+  "plansChecked": "2026-11-16",
   "contentChecked": "2026-10-10"
  },
  "superpowers": {
@@ -6312,11 +6489,15 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/obra/superpowers",
    "docs": "https://claude.com/marketplace/plugins/superpowers"
   },
-  "plansChecked": "2026-10-19",
+  "plansChecked": "2026-11-19",
   "contentChecked": "2026-10-20"
  },
  "claude-md-management": {
@@ -6341,11 +6522,15 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-md-management"
   },
-  "plansChecked": "2026-11-12",
-  "contentChecked": "2026-10-10"
+  "plansChecked": "2026-11-16",
+  "contentChecked": "2026-11-21"
  },
  "humanizer": {
   "name": "humanizer",
@@ -6358,8 +6543,8 @@
   "open": true,
   "free": true,
   "blurb": {
-   "de": "Nimmt fertigen englischen Text und schreibt die Muster heraus, an denen man Maschinenschrift erkennt: aufgeblasene Bedeutung, Werbeton, die ewige Dreierregel, Gedankenstriche als Satztrenner, Wörter wie „delve“ und „tapestry“. 25 Muster, in fünf Gruppen nach Stärke geordnet. Die Arbeit läuft in drei sichtbaren Schritten ab — Entwurf, Kritik am eigenen Entwurf, Endfassung — und du kannst eigene Textproben hinterlegen, damit das Ergebnis nach dir klingt statt nach niemandem.",
-   "en": "Takes finished English text and edits out the patterns that mark machine writing: inflated significance, promotional tone, the eternal rule of three, em dashes as sentence separators, words like delve and tapestry. 25 patterns, grouped in five tiers by strength. The work runs in three visible steps — draft, critique of that draft, final version — and you can supply samples of your own writing so the result sounds like you rather than like nobody."
+   "de": "Nimmt fertigen englischen Text und schreibt die Muster heraus, an denen man Maschinenschrift erkennt: aufgeblasene Bedeutung, Werbeton, die ewige Dreierregel, Gedankenstriche als Satztrenner, Wörter wie „delve“ und „tapestry“. 26 Muster, in sechs Gruppen geordnet. Die Arbeit läuft in sichtbaren Schritten ab — Entwurf, Prüfung des Entwurfs gegen die Muster, Endfassung — und du kannst eigene Textproben hinterlegen, damit das Ergebnis nach dir klingt statt nach niemandem.",
+   "en": "Takes finished English text and edits out the patterns that mark machine writing: inflated significance, promotional tone, the eternal rule of three, em dashes as sentence separators, words like delve and tapestry. 26 patterns, grouped in six categories. The work runs in visible steps — draft, check of that draft against the patterns, final version — and you can supply samples of your own writing so the result sounds like you rather than like nobody."
   },
   "tip": {
    "de": "Der Haken steht in der Anleitung selbst: Besserer Text beweist keine menschliche Urheberschaft. Der Skill umgeht keine Wasserzeichen und keine Herkunftsangaben, er räumt Stilmuster ab. Und er erfindet nichts — fehlt ihm eine Angabe, fragt er nach, statt sie zu ergänzen. Für deutsche Texte ist er die falsche Wahl, dafür gibt es vermenschlichen.",
@@ -6369,12 +6554,13 @@
    "de": "Kostenlos, Textdatei (MIT)",
    "en": "Free, a text file (MIT)"
   },
+  "billing": ["abo", "api"],
   "links": {
    "home": "https://github.com/blader/humanizer",
    "docs": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing"
   },
-  "plansChecked": "2026-11-12",
-  "contentChecked": "2026-10-10"
+  "plansChecked": "2026-11-16",
+  "contentChecked": "2026-11-21"
  },
  "vermenschlichen": {
   "name": "vermenschlichen",
@@ -6398,12 +6584,13 @@
    "de": "Kostenlos, Textdatei (MIT)",
    "en": "Free, a text file (MIT)"
   },
+  "billing": ["abo", "api"],
   "links": {
    "home": "https://github.com/LOGIN-TB/claude-skills",
    "docs": "https://de.wikipedia.org/wiki/Wikipedia:Anzeichen_f%C3%BCr_KI-generierte_Inhalte"
   },
-  "plansChecked": "2026-10-19",
-  "contentChecked": "2026-10-10"
+  "plansChecked": "2026-11-19",
+  "contentChecked": "2026-12-05"
  },
  "scroll-craft": {
   "name": "scroll-craft",
@@ -6433,8 +6620,8 @@
   "links": {
    "home": "https://github.com/nateherkai/scroll-craft"
   },
-  "plansChecked": "2026-10-19",
-  "contentChecked": "2026-10-10"
+  "plansChecked": "2026-11-19",
+  "contentChecked": "2026-12-05"
  },
  "security-audit": {
   "name": "security-audit",
@@ -6458,12 +6645,16 @@
    "de": "Kostenlos, Textdatei (MIT) · Kosten entstehen durch die vielen Agentenläufe",
    "en": "Free, a text file (MIT) · the cost sits in the many agent runs"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/cloudflare/security-audit-skill",
    "guide": "https://blog.cloudflare.com/build-your-own-vulnerability-harness"
   },
-  "plansChecked": "2026-10-19",
-  "contentChecked": "2026-10-10"
+  "plansChecked": "2026-11-19",
+  "contentChecked": "2026-12-05"
  },
  "kie.ai": {
   "name": "kie.ai",
@@ -6519,12 +6710,16 @@
    "de": "Kostenlos, Textdatei (MIT)",
    "en": "Free, a text file (MIT)"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://www.skills.sh/mattpocock/skills/teach",
    "code": "https://github.com/mattpocock/skills"
   },
-  "plansChecked": "2026-10-19",
-  "contentChecked": "2026-10-10"
+  "plansChecked": "2026-11-19",
+  "contentChecked": "2026-12-05"
  },
  "grill-me": {
   "name": "grill-me",
@@ -6548,12 +6743,16 @@
    "de": "Kostenlos, Textdatei (MIT)",
    "en": "Free, a text file (MIT)"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://www.skills.sh/mattpocock/skills/grill-me",
    "code": "https://github.com/mattpocock/skills"
   },
-  "plansChecked": "2026-11-12",
-  "contentChecked": "2026-10-10"
+  "plansChecked": "2026-11-16",
+  "contentChecked": "2026-12-05"
  },
  "watch": {
   "name": "watch",
@@ -6583,7 +6782,7 @@
   "links": {
    "home": "https://github.com/bradautomates/claude-video"
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-07",
   "contentChecked": "2026-10-10"
  },
  "meeting-notes": {
@@ -6612,7 +6811,11 @@
    "de": "Kostenlos, Textdatei (MIT)",
    "en": "Free, a text file (MIT)"
   },
-  "plansChecked": "2026-11-12",
+  "billing": [
+   "abo",
+   "api"
+  ],
+  "plansChecked": "2026-11-16",
   "contentChecked": "2026-10-31"
  },
  "literature-review": {
@@ -6644,7 +6847,7 @@
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-11-12",
+  "plansChecked": "2026-11-16",
   "contentChecked": "2026-09-29"
  },
  "higgsfield-soul-id": {
@@ -6676,7 +6879,7 @@
    "home": "https://www.skills.sh/higgsfield-ai/skills/higgsfield-soul-id",
    "code": "https://github.com/higgsfield-ai/skills/tree/main/higgsfield-soul-id"
   },
-  "plansChecked": "2026-11-12",
+  "plansChecked": "2026-11-16",
   "contentChecked": "2026-10-31"
  },
  "story-bible-builder": {
@@ -6700,6 +6903,10 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://higgsfield.ai/@joeysnoisygroup/blogs/all-my-claude-skills-for-better-prompting"
   },
@@ -6727,6 +6934,10 @@
    "de": "Kostenlos, Textdatei · die Bilder entstehen im Bildmodell deiner Wahl, das Kosten seiner eigenen hat",
    "en": "Free, a text file · the images are made in the image model of your choice, which has costs of its own"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://higgsfield.ai/@joeysnoisygroup/blogs/all-my-claude-skills-for-better-prompting"
   },
@@ -6754,6 +6965,10 @@
    "de": "Kostenlos, Textdatei · die Bilder entstehen im Bildmodell deiner Wahl, das Kosten seiner eigenen hat",
    "en": "Free, a text file · the images are made in the image model of your choice, which has costs of its own"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://higgsfield.ai/@joeysnoisygroup/blogs/all-my-claude-skills-for-better-prompting"
   },
@@ -6842,11 +7057,15 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/coreyhaines31/marketingskills",
    "code": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/social"
   },
-  "plansChecked": "2026-10-19",
+  "plansChecked": "2026-11-19",
   "contentChecked": "2026-10-31"
  },
  "offers": {
@@ -6871,11 +7090,15 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/coreyhaines31/marketingskills",
    "code": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/offers"
   },
-  "plansChecked": "2026-10-19",
+  "plansChecked": "2026-11-19",
   "contentChecked": "2026-10-31"
  },
  "Claude Fable 5.1": {
@@ -6890,8 +7113,8 @@
   "free": false,
   "icon": "anthropic",
   "blurb": {
-   "de": "Die Stufe über dem Opus: Fable 5.2 ist für anspruchsvolles Denken und Agentenläufe gebaut, die lange durchhalten — „for demanding reasoning and long-horizon agentic work“, sagt Anthropic, und rät ausdrücklich dazu, es zu nehmen, wenn die eigenen Auswertungen mit Opus 5.5 auf hoher Anstrengung nicht mehr reichen. Eine Million Token Kontext, Bilder im Eingang. Im Intelligenzindex von Artificial Analysis führt es mit 65 Punkten die gesamte Rangliste an, mit Abstand vor Opus 5.5 mit 59. Der Fang ist der Preis: 8 $ Eingang und 40 $ Ausgang je Million Token, das Doppelte von Opus, und mit 26,54 $ je gemessener Aufgabe die teuerste Konfiguration überhaupt. Wie schnell es arbeitet, steht dort nicht — bei der Messung gab es noch keine öffentliche API.",
-   "en": "The tier above the Opus: Fable 5.2 is built for demanding reasoning and agent runs that have to last — “for demanding reasoning and long-horizon agentic work”, says Anthropic, who recommend taking it when your evals on Opus 5.5 at higher effort still fall short. One million tokens of context, images on input. On the Artificial Analysis intelligence index it leads the entire leaderboard at 65 points, clear of the Opus 5.5 at 59. The catch is the price: $8 input and $40 output per million tokens, twice the Opus, and at $26.54 per measured task the most expensive configuration there is. How fast it works is not listed — at measurement time there was no publicly available API."
+   "de": "Die Stufe über dem Opus: Fable 5.2 ist für anspruchsvolles Denken und Agentenläufe gebaut, die lange durchhalten — „for demanding reasoning and long-horizon agentic work“, sagt Anthropic, und rät ausdrücklich dazu, es zu nehmen, wenn die eigenen Auswertungen mit Opus 5.5 auf hoher Anstrengung nicht mehr reichen. Eine Million Token Kontext, Bilder im Eingang. Im Intelligenzindex von Artificial Analysis führt es mit 65 Punkten die gesamte Rangliste an, mit Abstand vor Opus 5.5 mit 59. Der Fang ist der Preis: 8 $ Eingang und 40 $ Ausgang je Million Token, das Doppelte von Opus, und mit 26,54 $ je gemessener Aufgabe die teuerste Konfiguration überhaupt. Das Tempo steht inzwischen dort: 41,6 Minuten je Aufgabe, auffällig langsam im ganzen Feld.",
+   "en": "The tier above the Opus: Fable 5.2 is built for demanding reasoning and agent runs that have to last — “for demanding reasoning and long-horizon agentic work”, says Anthropic, who recommend taking it when your evals on Opus 5.5 at higher effort still fall short. One million tokens of context, images on input. On the Artificial Analysis intelligence index it leads the entire leaderboard at 65 points, clear of the Opus 5.5 at 59. The catch is the price: $8 input and $40 output per million tokens, twice the Opus, and at $26.54 per measured task the most expensive configuration there is. Its speed is listed by now: 41.6 minutes per task, notably slow across the whole field."
   },
   "tip": {
    "de": "Der Tagesfahrer bleibt Opus 5.5. Fable 5.2 nimmt man, wenn ein Lauf Stunden dauert und die Stufe darunter nicht mehr reicht: Migrationen, tiefe Recherchen, mehrstufige Agentenketten — genau dafür wirbt Anthropic selbst. Wer abrechnet, sollte doppelt hinsehen: das Doppelte von Opus je Token, und je Aufgabe das Teuerste, was Artificial Analysis misst.",
@@ -6913,25 +7136,25 @@
    "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
    "intel": {
     "v": "65",
-    "rank": "#1/74",
+    "rank": "#1/101",
     "u": 4
    },
    "speed": {
-    "v": "N/A",
-    "rank": "#73/73",
+    "v": "41.3",
+    "rank": "#99/100",
     "u": 4
    },
    "cost": {
     "v": "$26.54",
-    "rank": "#73/73",
+    "rank": "#100/100",
     "u": 4
    },
    "verb": {
     "v": "275M",
-    "rank": "#72/73",
+    "rank": "#97/100",
     "u": 4
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-07"
   },
   "plansChecked": "2026-11-09",
   "contentChecked": "2026-10-24"
@@ -6965,7 +7188,7 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-10-22",
+  "plansChecked": "2026-11-19",
   "contentChecked": "2026-11-10"
  },
  "Muse Code": {
@@ -7134,8 +7357,8 @@
    "docs": "https://docs.devin.ai/cli/fusion"
   },
   "plans": {
-   "de": "Free 0 $ (kleines Kontingent, nur ein Teil der Modelle, kein Fusion) · Pro 20 $/Mo. · Max 200 $/Mo. · Teams 80 $/Mo. für das Team plus 40 $/Mo. je Entwicklersitz, bis 200 Nutzer · Enterprise auf Anfrage · Mehrverbrauch zu API-Preisen · SWE-2 in den Selbstbedienungstarifen bis 15.10.2026 gratis, danach je 1M Token 3 $ Eingabe / 15 $ Ausgabe, gecachte Eingabe 0,30 $",
-   "en": "Free $0 (light quota, part of the models, no Fusion) · Pro $20/mo · Max $200/mo · Teams $80/mo for the team plus $40/mo per full dev seat, up to 200 users · Enterprise on request · extra usage at API prices · SWE-2 free on self-serve plans through 15 Oct 2026, then $3 input / $15 output per 1M tokens, cached input $0.30"
+   "de": "Free 0 $ (kleines Kontingent, nur ein Teil der Modelle, kein Fusion) · Pro 20 $/Mo. · Max 200 $/Mo. · Teams 80 $/Mo. pauschal für das Team (kein Sitzpreis), bis 100 Mitglieder · Enterprise auf Anfrage · Mehrverbrauch zu API-Preisen · SWE-2 in den Selbstbedienungstarifen bis 15.10.2026 gratis, danach je 1M Token 3 $ Eingabe / 15 $ Ausgabe, gecachte Eingabe 0,30 $",
+   "en": "Free $0 (light quota, part of the models, no Fusion) · Pro $20/mo · Max $200/mo · Teams $80/mo flat for the team (no per-seat charge), up to 100 members · Enterprise on request · extra usage at API prices · SWE-2 free on self-serve plans through 15 Oct 2026, then $3 input / $15 output per 1M tokens, cached input $0.30"
   },
   "billing": [
    "abo",
@@ -7177,7 +7400,65 @@
     }
    ]
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-04",
   "contentChecked": "2026-10-06"
+ },
+ "Nod": {
+  "name": "Nod",
+  "vendor": "n8n",
+  "cat": {
+   "de": "Agent Harness · Baustein 02",
+   "en": "Agent harness · Block 02"
+  },
+  "accent": "var(--ember)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "Ein persönlicher Agent mit eigenem Rechner, aus den n8n Labs — und trotzdem ein eigenständiges Programm, nicht der n8n AI Assistant, und n8n selbst braucht man dazu nicht. Nod läuft als Desktop-App auf dem eigenen Rechner oder auf einem Server für eine Person, hält jeden Morgen ein Briefing, entwirft Antworten auf Nachrichten und fragt nach, bevor etwas abgeht, prüft Webseiten in wiederkehrenden Abständen und erledigt Besorgungen: Rechnungen nachjagen, Erstattungen und Kündigungen, Kundenwünsche nach Linear, Wochenberichte, Unterlagen zum Monatsabschluss, Buchungen. Ein sichtbares Gedächtnis sammelt jede Notiz. Das Modell kommt von über 30 Anbietern per API, über ein bestehendes ChatGPT-Plus- oder Pro-Abo oder lokal über Ollama, LM Studio, vLLM oder llama.cpp. Aktuell eine Research-Preview: macOS ab Version 14 ohne Zusatz, Windows 11 und Linux nur als Vorschau; eine gehostete Fassung steht erst auf der Roadmap.",
+   "en": "A personal agent with a computer of its own, out of the n8n Labs — and still a program in its own right, not the n8n AI Assistant, and you do not need n8n to run it. Nod sits on your own machine or on a server for one person, briefs you each morning, drafts replies to messages and asks before anything goes out, checks web pages on a recurring schedule and runs errands: chasing invoices, refunds and cancellations, client requests into Linear, weekly reports, month-end paperwork, bookings. A visible memory collects every note. The model comes from more than 30 providers by API, from an existing ChatGPT Plus or Pro plan, or locally through Ollama, LM Studio, vLLM or llama.cpp. A research preview for now: macOS 14 and later without a caveat, Windows 11 and Linux only as previews; a hosted version is on the roadmap, not here yet."
+  },
+  "tip": {
+   "de": "Unser Vorschlag für alle, die einen Assistenten für Mail, Kalender und Wiederkehrendes wollen und bereit sind, dafür den Rechner laufen zu lassen — eine Meinung, kein Messwert. Die Haken stehen in der eigenen FAQ: Nod ist ein Experiment aus den n8n Labs, von denen die meisten Projekte wieder eingemottet werden, und seine Sicherheitsprüfung ist das Urteil eines Modells. App-Aktionen werden zwar am eigenen Server gegen Auftrag und Regeln geprüft, was die nicht decken, wartet auf ein Ja — aber wer Vault Passwörter eingeben lässt, gibt einem Experiment Zugriff auf Konten. n8n erhält Nutzungsdaten, die lassen sich in den Einstellungen abschalten.",
+   "en": "Our suggestion for anyone who wants an assistant for mail, calendar and recurring chores and is willing to leave the computer running for it — an opinion, not a measurement. The catches sit in its own FAQ: Nod is an experiment from the n8n Labs, where most projects get shelved, and its safety check is a model's judgement. App actions are checked on your own server against your request and your rules, and anything they do not cover waits for a yes — but whoever lets Vault type passwords is handing account access to an experiment. n8n receives usage data, which can be switched off in Settings."
+  },
+  "links": {
+   "home": "https://nod.n8n.io/",
+   "docs": "https://nod.n8n.io/docs/",
+   "code": "https://github.com/n8n-io/nod"
+  },
+  "plans": {
+   "de": "Kostenlos, Open Source (Apache 2.0) · kein eigener Tarif; bezahlt wird nur das Modell beim Anbieter deiner Wahl, per API oder über ein unterstütztes Abo wie ChatGPT Plus oder Pro",
+   "en": "Free, open source (Apache 2.0) · no tier of its own; the only thing you pay for is the model at the provider of your choice, by API or through a supported plan such as ChatGPT Plus or Pro"
+  },
+  "billing": [
+   "abo",
+   "api"
+  ],
+  "plansChecked": "2026-11-30",
+  "contentChecked": "2026-11-30"
+ },
+ "Manus": {
+  "name": "Manus",
+  "vendor": "Manus AI",
+  "cat": {
+   "de": "Agent Harness · Baustein 02",
+   "en": "Agent harness · Block 02"
+  },
+  "accent": "var(--ember)",
+  "open": false,
+  "blurb": {
+   "de": "Der Agent, der nicht antwortet, sondern abliefert: Manus bekommt eine Aufgabe und arbeitet sie in einem eigenen Rechner in der Cloud zu Ende — mit Internetzugang, einem dauerhaften Dateisystem und der Möglichkeit, Programme zu installieren. Die eigene Dokumentation nennt es einen virtuellen Kollegen mit eigenem Computer: Er recherchiert im Netz, baut Web-Apps und Spiele, erstellt Videos, Folien und Designs und erledigt wiederkehrende Arbeiten, ohne dass du jeden Schritt begleitest. Über Verbindungen zu Gmail, Slack, Notion, GitHub und dutzenden weiteren Diensten — darunter MCP und Zapier — arbeitet er in den Werkzeugen, die du schon benutzt.",
+   "en": "The agent that does not answer but delivers: Manus takes a task and works it through to the end on a computer of its own in the cloud — with internet access, a persistent file system and the ability to install software. Its own documentation calls it a virtual colleague with its own computer: it researches the web, builds web apps and games, creates videos, slides and designs, and takes care of recurring work without you watching every step. Through connections to Gmail, Slack, Notion, GitHub and dozens of other services — including MCP and Zapier — it works in the tools you already use."
+  },
+  "tip": {
+   "de": "Das Gegenstück zu den lokalen Agenten in diesem Baustein: Hier läuft nichts auf dem eigenen Rechner, sondern auf den Servern von Manus — Aufgaben, Dateien und verbundene Konten liegen dort. Gib abgegrenzte Aufgaben und verbinde nur die Konten, die der Auftrag wirklich braucht. Was es kostet, steht auf der Preisseite; wir konnten sie beim letzten Besuch nicht auslesen.",
+   "en": "The counterpart to the local agents in this block: nothing runs on your own machine here — it runs on Manus's servers, and your tasks, files and connected accounts sit there. Give it bounded tasks and connect only the accounts the job actually needs. What it costs is on the pricing page; we could not read it on our last visit."
+  },
+  "links": {
+   "home": "https://manus.im/",
+   "docs": "https://manus.im/docs",
+   "code": null
+  },
+  "contentChecked": "2026-12-07"
  }
 }

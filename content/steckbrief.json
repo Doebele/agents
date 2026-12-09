@@ -7411,5 +7411,29 @@
   ],
   "plansChecked": "2026-11-30",
   "contentChecked": "2026-11-30"
+ },
+ "Manus": {
+  "name": "Manus",
+  "vendor": "Manus AI",
+  "cat": {
+   "de": "Agent Harness · Baustein 02",
+   "en": "Agent harness · Block 02"
+  },
+  "accent": "var(--ember)",
+  "open": false,
+  "blurb": {
+   "de": "Der Agent, der nicht antwortet, sondern abliefert: Manus bekommt eine Aufgabe und arbeitet sie in einem eigenen Rechner in der Cloud zu Ende — mit Internetzugang, einem dauerhaften Dateisystem und der Möglichkeit, Programme zu installieren. Die eigene Dokumentation nennt es einen virtuellen Kollegen mit eigenem Computer: Er recherchiert im Netz, baut Web-Apps und Spiele, erstellt Videos, Folien und Designs und erledigt wiederkehrende Arbeiten, ohne dass du jeden Schritt begleitest. Über Verbindungen zu Gmail, Slack, Notion, GitHub und dutzenden weiteren Diensten — darunter MCP und Zapier — arbeitet er in den Werkzeugen, die du schon benutzt.",
+   "en": "The agent that does not answer but delivers: Manus takes a task and works it through to the end on a computer of its own in the cloud — with internet access, a persistent file system and the ability to install software. Its own documentation calls it a virtual colleague with its own computer: it researches the web, builds web apps and games, creates videos, slides and designs, and takes care of recurring work without you watching every step. Through connections to Gmail, Slack, Notion, GitHub and dozens of other services — including MCP and Zapier — it works in the tools you already use."
+  },
+  "tip": {
+   "de": "Das Gegenstück zu den lokalen Agenten in diesem Baustein: Hier läuft nichts auf dem eigenen Rechner, sondern auf den Servern von Manus — Aufgaben, Dateien und verbundene Konten liegen dort. Gib abgegrenzte Aufgaben und verbinde nur die Konten, die der Auftrag wirklich braucht. Was es kostet, steht auf der Preisseite; wir konnten sie beim letzten Besuch nicht auslesen.",
+   "en": "The counterpart to the local agents in this block: nothing runs on your own machine here — it runs on Manus's servers, and your tasks, files and connected accounts sit there. Give it bounded tasks and connect only the accounts the job actually needs. What it costs is on the pricing page; we could not read it on our last visit."
+  },
+  "links": {
+   "home": "https://manus.im/",
+   "docs": "https://manus.im/docs",
+   "code": null
+  },
+  "contentChecked": "2026-12-07"
  }
 }

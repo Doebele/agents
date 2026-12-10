@@ -1490,7 +1490,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-10",
   "contentChecked": "2026-10-27"
  },
  "llama.cpp": {
@@ -2679,7 +2679,7 @@
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-10",
   "contentChecked": "2026-10-06"
  },
  "Kimi K3": {
@@ -3843,12 +3843,12 @@
    "en": "The entry point when you like Claude Design but want everything open and local. Bring your own keys: the program is free (Apache 2.0), the model bills run through your own accounts."
   },
   "plans": {
-   "de": "Kostenlos (Apache 2.0) mit eigenem API-Schlüssel, aber ohne monatliches Modell-Guthaben · Go 10 $/Mo. · Plus 20 $/Mo. · Pro 100 $/Mo. · Max 200 $/Mo. · alle Pläne mit unbegrenzt vielen Mitgliedern, ohne Sitzpreis · Enterprise auf Anfrage · derzeit rabattiert: erster Monat Go 8 $, Plus 16 $, Pro 70 $, Max 120 $",
-   "en": "Free (Apache 2.0) with your own API key, but without a monthly model-credit grant · Go $10/mo · Plus $20/mo · Pro $100/mo · Max $200/mo · all plans with unlimited members, no seat fee · Enterprise on request · currently discounted: first month Go $8, Plus $16, Pro $70, Max $120"
+   "de": "Kostenlos (Apache 2.0) mit eigenem API-Schlüssel, aber ohne monatliches Modell-Guthaben · Go 10 $/Mo. · Plus 20 $/Mo. · Pro 100 $/Mo. · Max 200 $/Mo. · alle Pläne mit unbegrenzt vielen Mitgliedern, ohne Sitzpreis · Enterprise auf Anfrage · derzeit rabattiert: erster Monat Go 8 $, Plus 16 $, Pro 80 $, Max 160 $",
+   "en": "Free (Apache 2.0) with your own API key, but without a monthly model-credit grant · Go $10/mo · Plus $20/mo · Pro $100/mo · Max $200/mo · all plans with unlimited members, no seat fee · Enterprise on request · currently discounted: first month Go $8, Plus $16, Pro $80, Max $160"
   },
   "plansJahr": {
-   "de": "Kostenlos (Apache 2.0) mit eigenem API-Schlüssel, aber ohne monatliches Modell-Guthaben · Go 7 $/Mo. (84 $ im Voraus) · Plus 14 $/Mo. (168 $ im Voraus) · Pro 60 $/Mo. (720 $ im Voraus) · Max 98 $/Mo. (1.176 $ im Voraus) · alle Pläne mit unbegrenzt vielen Mitgliedern, ohne Sitzpreis · Enterprise auf Anfrage",
-   "en": "Free (Apache 2.0) with your own API key, but without a monthly model-credit grant · Go $7/mo ($84 up front) · Plus $14/mo ($168 up front) · Pro $60/mo ($720 up front) · Max $98/mo ($1,176 up front) · all plans with unlimited members, no seat fee · Enterprise on request"
+   "de": "Kostenlos (Apache 2.0) mit eigenem API-Schlüssel, aber ohne monatliches Modell-Guthaben · Go 7 $/Mo. (84 $ im Voraus) · Plus 14 $/Mo. (168 $ im Voraus) · Pro 70 $/Mo. (840 $ im Voraus) · Max 140 $/Mo. (1.680 $ im Voraus) · alle Pläne mit unbegrenzt vielen Mitgliedern, ohne Sitzpreis · Enterprise auf Anfrage",
+   "en": "Free (Apache 2.0) with your own API key, but without a monthly model-credit grant · Go $7/mo ($84 up front) · Plus $14/mo ($168 up front) · Pro $70/mo ($840 up front) · Max $140/mo ($1,680 up front) · all plans with unlimited members, no seat fee · Enterprise on request"
   },
   "links": {
    "home": "https://open-design.ai/",
@@ -3858,7 +3858,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-10",
   "contentChecked": "2026-10-20"
  },
  "Uizard": {
@@ -4690,7 +4690,7 @@
   "links": {
    "home": "https://www.netlify.com"
   },
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-10",
   "icon": "netlify",
   "contentChecked": "2026-10-13"
  },
@@ -5260,7 +5260,7 @@
    "en": "Free (Apache 2.0)"
   },
   "billing": ["abo", "api"],
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-10",
   "contentChecked": "2026-10-20"
  },
  "Distilly": {
@@ -5391,7 +5391,7 @@
    "home": "https://github.com/coreyhaines31/marketingskills",
    "code": "https://github.com/coreyhaines31/marketingskills"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-10",
   "contentChecked": "2026-10-20"
  },
  "cro": {
@@ -5424,7 +5424,7 @@
    "home": "https://github.com/coreyhaines31/marketingskills",
    "code": "https://github.com/coreyhaines31/marketingskills"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-10",
   "contentChecked": "2026-10-20"
  },
  "copywriting": {
@@ -7331,7 +7331,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-01",
+  "plansChecked": "2026-12-10",
   "contentChecked": "2026-11-01"
  },
  "Devin CLI": {

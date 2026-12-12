@@ -834,6 +834,14 @@
        "en": "workflows & errors"
       },
       "k": "n8n-skills"
+     },
+     {
+      "n": "Azure Skills",
+      "v": {
+       "de": "Microsoft · mit MCP",
+       "en": "Microsoft · with MCP"
+      },
+      "k": "azure-skills"
      }
     ]
    }

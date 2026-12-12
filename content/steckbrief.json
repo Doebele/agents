@@ -7460,5 +7460,39 @@
    "code": null
   },
   "contentChecked": "2026-12-07"
+ },
+ "azure-skills": {
+  "name": "Azure Skills",
+  "vendor": "Microsoft",
+  "cat": {
+   "de": "Skill · Baustein 03",
+   "en": "Skill · Block 03"
+  },
+  "accent": "var(--lime)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "Microsofts offizielles Plugin, das einem Agenten Azure beibringt: kuratierte Skills mit Entscheidungsbäumen und Leitplanken für den ganzen Weg — vorbereiten, prüfen, bereitstellen, Fehler suchen, Kosten senken — dazu der Azure-MCP-Server mit über 200 Werkzeugen für mehr als 40 Azure-Dienste, damit der Agent Ressourcen auflistet, Preise abfragt und Logs liest, statt nur allgemeinen Cloud-Rat zu geben. Ein dritter Teil deckt Microsoft Foundry ab: Modelle entdecken, bereitstellen, Agenten-Abläufe. Läuft in GitHub Copilot, Claude Code, Cursor, Codex und der Gemini CLI.",
+   "en": "Microsoft's official plugin that teaches an agent Azure: curated skills with decision trees and guardrails for the whole path — prepare, validate, deploy, troubleshoot, cut cost — plus the Azure MCP Server with over 200 tools across more than 40 Azure services, so the agent lists resources, queries prices and reads logs instead of giving generic cloud advice. A third part covers Microsoft Foundry: discovering models, deploying them, agent workflows. Runs in GitHub Copilot, Claude Code, Cursor, Codex and the Gemini CLI."
+  },
+  "tip": {
+   "de": "Der Fang ist die Einrichtung, nicht der Preis: Du brauchst ein Azure-Konto, die Azure CLI mit az login und Node.js ab 18 auf dem Rechner — ohne Anmeldung bleiben die MCP-Werkzeuge stumm. Und bedenke, was der Agent damit kann: Er wirkt auf dein echtes Azure-Abo, also nur mit einem Konto arbeiten lassen, dessen Rechte du bewusst vergeben hast.",
+   "en": "The catch is the setup, not the price: you need an Azure account, the Azure CLI signed in with az login, and Node.js 18 or later on the machine — without sign-in the MCP tools stay silent. And keep in mind what the agent can do with it: it acts on your real Azure subscription, so let it work only with an account whose permissions you granted deliberately."
+  },
+  "plans": {
+   "de": "Kostenlos (MIT) · Azure-Nutzung wird von Azure nach Verbrauch abgerechnet",
+   "en": "Free (MIT) · Azure usage is billed by Azure by consumption"
+  },
+  "billing": [
+   "abo",
+   "api"
+  ],
+  "links": {
+   "home": "https://github.com/microsoft/azure-skills",
+   "docs": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview",
+   "code": "https://github.com/microsoft/azure-skills"
+  },
+  "plansChecked": "2026-12-12",
+  "contentChecked": "2026-12-12"
  }
 }

@@ -738,8 +738,8 @@
   "accent": "var(--ember)",
   "open": false,
   "blurb": {
-   "de": "Z.AIs offizieller Agent für ihr GLM-5.3-Modell: planen, codieren, prüfen, ausliefern. Anders als die Terminal-Werkzeuge daneben ist es eine Desktop-Anwendung mit eigenem Fenster, die du installierst und anklickst. Fertig nutzbar, aber an das hauseigene Modell gebunden.",
-   "en": "Z.AI's official agent for their GLM-5.3 model: plan, code, review, ship. Unlike the terminal tools beside it, this is a desktop application with its own window that you install and click. Ready to use, but tied to the in-house model."
+   "de": "Z.AIs offizieller Agent für ihre GLM-Modelle (derzeit GLM-5.4): planen, codieren, prüfen, ausliefern. Anders als die Terminal-Werkzeuge daneben ist es eine Desktop-Anwendung mit eigenem Fenster, die du installierst und anklickst. Fertig nutzbar, aber an das hauseigene Modell gebunden.",
+   "en": "Z.AI's official agent for their GLM models (currently GLM-5.4): plan, code, review, ship. Unlike the terminal tools beside it, this is a desktop application with its own window that you install and click. Ready to use, but tied to the in-house model."
   },
   "tip": {
    "de": "Der Agent-Modus lohnt sich bei Aufgaben über mehrere Runden, nicht bei einzelnen Fragen. Für unbeaufsichtigte Abläufe ungeeignet: Es gibt keine Kommandozeile.",
@@ -764,7 +764,7 @@
    "de": "GLM-Coding-Abo: Lite 151,20 $/Jahr · Pro 672 $/Jahr · Max 1.411,20 $/Jahr · GLM-5.3 verzehrt in Spitzenlast 3× so viel Kontingent wie GLM-4.7 (Mo–Fr 14–18 Uhr UTC+8)",
    "en": "GLM Coding plan: Lite $151.20/yr · Pro $672/yr · Max $1,411.20/yr · at peak (Mon–Fri 2–6 pm UTC+8) GLM-5.3 burns 3× the quota of GLM-4.7"
   },
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "Grok Build": {
   "name": "Grok Build",
@@ -1369,7 +1369,7 @@
    "api"
   ],
   "plansChecked": "2026-11-30",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "Llama 4": {
   "name": "Llama 4",
@@ -1418,7 +1418,7 @@
    "en": "Free (open-weight, Llama 4 Community License), self-hosted · above 700 million monthly active users Meta requires a separate licence"
   },
   "plansChecked": "2026-12-07",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "LM Studio": {
   "name": "LM Studio",
@@ -1521,7 +1521,7 @@
    "en": "Free, open source (MIT)"
   },
   "plansChecked": "2026-11-05",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "vLLM": {
   "name": "vLLM",
@@ -1551,7 +1551,7 @@
    "en": "Free, open source (Apache 2.0)"
   },
   "plansChecked": "2026-11-16",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "SGLang": {
   "name": "SGLang",
@@ -1581,7 +1581,7 @@
    "en": "Free, open source (Apache 2.0)"
   },
   "plansChecked": "2026-12-07",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "AnythingLLM": {
   "name": "AnythingLLM",
@@ -1744,7 +1744,7 @@
    "home": "https://qwen.ai",
    "code": "https://github.com/QwenLM/Qwen-Image"
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-12"
  },
  "Nano Banana": {
   "name": "Nano Banana",
@@ -1839,7 +1839,7 @@
    "de": "Gratis (Bilder öffentlich, Rechte bei Recraft) · Basic 1.000 Credits 10 $/Mo. (120 $/Jahr) · Pro ab 2.000 Credits 16 $/Mo. · Teams ab 2.000 Credits 18 $/Mo.",
    "en": "Free (images public, Recraft owns the rights) · Basic 1,000 credits $10/mo ($120/yr) · Pro from 2,000 credits $16/mo · Teams from 2,000 credits $18/mo"
   },
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "Seedream": {
   "name": "Seedream",
@@ -1997,7 +1997,7 @@
    "de": "Gratis 125 Credits · Standard 12 $/Mo. bei Jahreszahlung · Pro 28 $/Mo. · Max 76 $/Mo. · Gen-4.5 kostet 12 Credits je Sekunde",
    "en": "Free 125 credits · Standard $12/mo billed annually · Pro $28/mo · Max $76/mo · Gen-4.5 costs 12 credits per second"
   },
-  "contentChecked": "2026-10-13",
+  "contentChecked": "2026-12-12",
   "free": true
  },
  "Luma": {
@@ -3401,19 +3401,19 @@
   "accent": "var(--violet)",
   "open": false,
   "blurb": {
-   "de": "Hängt den Agenten an dein Gmail-Postfach: Threads suchen und lesen, Labels setzen und wieder abnehmen, Entwürfe anlegen und auflisten. Verschickt wird nichts — unter den Werkzeugen des Servers gibt es keines zum Senden, der letzte Klick bleibt bei dir. Genau das macht ihn zum Anschluss für die Postfach-Triage: Der Agent liest eine Mail, entscheidet, hängt ein Label dran, und die Antwort liegt danach als Entwurf bereit. Der Server läuft bei Google, installiert wird nichts. Die Hürde ist der Zugang — er steckt in Googles Developer Preview, du brauchst ein Google-Cloud-Projekt mit eigenen OAuth-Zugangsdaten, und zur Anmeldung beim Vorschauprogramm verlangt Google ein Workspace-Konto; eine private Gmail-Adresse genügt dafür nicht.",
-   "en": "Hooks the agent into your Gmail: search and read threads, add and remove labels, create and list drafts. Nothing goes out — the server exposes no send tool, so the last click stays with you. That is what makes it the connector for inbox triage: the agent reads a mail, decides, hangs a label on it, and leaves the reply sitting in drafts. The server runs at Google, so you install nothing. The hurdle is getting in — it sits in Google's Developer Preview, it needs a Google Cloud project with OAuth credentials of your own, and the preview programme is applied for with a Workspace account; a personal Gmail address is not enough for it."
+   "de": "Hängt den Agenten an dein Gmail-Postfach: Threads suchen und lesen, Labels setzen und wieder abnehmen, Entwürfe anlegen und auflisten. In der Werkzeugliste des Servers steht auch Senden: send_message, reply und forward. Der Agent kann also nicht nur Entwürfe hinlegen, sondern Mails tatsächlich verschicken — der letzte Klick bleibt nicht automatisch bei dir. Für die Postfach-Triage heißt das: Der Agent liest eine Mail, entscheidet, hängt ein Label dran und könnte die Antwort auch gleich abschicken; wer das nicht will, muss es in den Freigaben seines Agenten bremsen. Der Server läuft bei Google, installiert wird nichts. Die Hürde ist der Zugang — er steckt in Googles Developer Preview, du brauchst ein Google-Cloud-Projekt mit eigenen OAuth-Zugangsdaten, und zur Anmeldung beim Vorschauprogramm verlangt Google ein Workspace-Konto; eine private Gmail-Adresse genügt dafür nicht.",
+   "en": "Hooks the agent into your Gmail: search and read threads, add and remove labels, create and list drafts. The server's tool list also includes sending: send_message, reply and forward. So the agent can do more than leave drafts — it can actually send mail, and the last click does not automatically stay with you. For inbox triage that means the agent reads a mail, decides, hangs a label on it and could send the reply as well; if you do not want that, you have to hold it back in your agent's permissions. The server runs at Google, so you install nothing. The hurdle is getting in — it sits in Google's Developer Preview, it needs a Google Cloud project with OAuth credentials of your own, and the preview programme is applied for with a Workspace account; a personal Gmail address is not enough for it."
   },
   "tip": {
-   "de": "Die Freigabe genau lesen: Neben dem Lesezugriff verlangt der Server die Berechtigung gmail.compose, und die beschreibt Google selbst als „Entwürfe verwalten und E-Mails senden“ — also mehr, als die Werkzeugliste des Servers hergibt. Erst an einem Zweitkonto ausprobieren, bevor das Postfach drankommt, in dem du wirklich arbeitest. Dokumentierte Wirte sind Antigravity und Claude, bei Claude ab einem bezahlten Tarif.",
-   "en": "Read the consent screen closely: besides read access the server asks for gmail.compose, which Google itself describes as \"Manage drafts and send emails\" — more than the server's own tool list does. Try it on a second account before you point it at the inbox you actually work in. The documented hosts are Antigravity and Claude, and for Claude a paid plan."
+   "de": "Die Freigabe genau lesen: Neben dem Lesezugriff verlangt der Server die Berechtigung gmail.compose, und die beschreibt Google selbst als „Entwürfe verwalten und E-Mails senden“ — das deckt sich mit den Sendewerkzeugen in der Liste. Erst an einem Zweitkonto ausprobieren, bevor das Postfach drankommt, in dem du wirklich arbeitest. Dokumentierte Wirte sind Antigravity und Claude, bei Claude ab einem bezahlten Tarif.",
+   "en": "Read the consent screen closely: besides read access the server asks for gmail.compose, which Google itself describes as \"Manage drafts and send emails\" — which matches the sending tools in its list. Try it on a second account before you point it at the inbox you actually work in. The documented hosts are Antigravity and Claude, and for Claude a paid plan."
   },
   "links": {
    "home": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server",
    "docs": "https://developers.google.com/workspace/gmail/api/reference/mcp"
   },
   "icon": "google",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "davinci-resolve-mcp": {
   "name": "DaVinci Resolve MCP",
@@ -4186,8 +4186,8 @@
   "open": true,
   "free": true,
   "blurb": {
-   "de": "Was Pandoc in Richtung fertiges Dokument macht, dreht MarkItDown um: Es verwandelt vorhandene Dateien in Markdown, damit der Agent sie lesen kann. PDF, Word, PowerPoint, Excel, HTML und EPub gehen hinein, ebenso CSV, JSON und XML; Bilder liefert es mit EXIF-Daten und OCR-Text, Audio-Dateien mit Metadaten und Transkript, ZIP-Archive arbeitet es Inhalt für Inhalt ab, und sogar ein YouTube-Link genügt. Installiert wird es mit pip, aufgerufen als Befehl — markitdown bericht.pdf -o bericht.md — oder aus Python heraus; die Formate kommen als einzelne Zusatzpakete oder alle auf einmal mit markitdown[all]. Ein eigenes Paket, markitdown-mcp, stellt die Wandlung zusätzlich als MCP-Server für den Agenten bereit, gedacht für den lokalen Gebrauch. Kommt von Microsoft, Open Source unter MIT. Für anspruchsvolle Dokumente lässt es sich optional an Azure-Dienste anhängen, deren Aufrufe dann kosten.",
-   "en": "Where Pandoc heads toward the finished document, MarkItDown goes the other way: it turns existing files into Markdown so the agent can read them. PDF, Word, PowerPoint, Excel, HTML and EPub go in, along with CSV, JSON and XML; images come out with their EXIF metadata and OCR text, audio files with metadata and a transcript, ZIP archives are worked through item by item, and even a YouTube link is enough. It installs with pip and runs as a command — markitdown report.pdf -o report.md — or from Python; formats arrive as individual add-on packages or all at once with markitdown[all]. A separate package, markitdown-mcp, also offers the conversion as an MCP server for the agent, meant for local use. It comes from Microsoft, open source under MIT. For demanding documents it can optionally attach to Azure services, whose calls then cost money."
+   "de": "Was Pandoc in Richtung fertiges Dokument macht, dreht MarkItDown um: Es verwandelt vorhandene Dateien in Markdown, damit der Agent sie lesen kann. PDF, Word, PowerPoint, Excel, HTML und EPub gehen hinein, ebenso CSV, JSON und XML; Bilder liefert es mit Metadaten und einer Beschreibung über einen angebundenen Webdienst (echte Texterkennung nur über das Zusatzpaket markitdown-ocr), Audio-Dateien mit Metadaten und Transkript, ZIP-Archive arbeitet es Inhalt für Inhalt ab, und sogar ein YouTube-Link genügt. Installiert wird es mit pip, aufgerufen als Befehl — markitdown bericht.pdf -o bericht.md — oder aus Python heraus; die Formate kommen als einzelne Zusatzpakete oder alle auf einmal mit markitdown[all]. Ein eigenes Paket, markitdown-mcp, stellt die Wandlung zusätzlich als MCP-Server für den Agenten bereit, gedacht für den lokalen Gebrauch. Kommt von Microsoft, Open Source unter MIT. Für anspruchsvolle Dokumente lässt es sich optional an Azure-Dienste anhängen, deren Aufrufe dann kosten.",
+   "en": "Where Pandoc heads toward the finished document, MarkItDown goes the other way: it turns existing files into Markdown so the agent can read them. PDF, Word, PowerPoint, Excel, HTML and EPub go in, along with CSV, JSON and XML; images come out with metadata and a caption from a web-hosted service (real OCR only through the separate markitdown-ocr plugin), audio files with metadata and a transcript, ZIP archives are worked through item by item, and even a YouTube link is enough. It installs with pip and runs as a command — markitdown report.pdf -o report.md — or from Python; formats arrive as individual add-on packages or all at once with markitdown[all]. A separate package, markitdown-mcp, also offers the conversion as an MCP server for the agent, meant for local use. It comes from Microsoft, open source under MIT. For demanding documents it can optionally attach to Azure services, whose calls then cost money."
   },
   "tip": {
    "de": "Nicht für die weiterzureichende, hübsch gewandelte Datei — die eigene Anleitung sagt, die Ausgabe sei für die Textanalyse gebaut, nicht für die getreue Wandlung zum Lesen; Tabellen und Layout können auf dem Weg leiden. Es lohnt sich, sobald Quellen als Datei kommen und der Agent sie auswerten soll: der Bericht als PDF, das Angebot als Word, die Präsentation als PowerPoint. Der Haken: Python 3.10 bis 3.14 muss auf dem Rechner sein, und die Installation liegt bei dir — pip install 'markitdown[all]'. Für gescannte PDFs und komplexe Tabellen empfiehlt die Anleitung die Azure-Anbindungen, und deren Aufrufe kosten jedes Mal Geld.",
@@ -4205,7 +4205,7 @@
    "api"
   ],
   "plansChecked": "2026-11-16",
-  "contentChecked": "2026-10-16"
+  "contentChecked": "2026-12-12"
  },
  "Pandoc": {
   "name": "Pandoc",
@@ -4298,7 +4298,7 @@
    "abo"
   ],
   "plansChecked": "2026-11-09",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "iMovie": {
   "name": {
@@ -4324,7 +4324,7 @@
   "links": {
    "home": "https://support.apple.com/imovie"
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-12"
  },
  "Final Cut Pro": {
   "name": {
@@ -4628,7 +4628,7 @@
    "de": "12-Monats-Tarife: Starter erster Monat 0 €, dann 5 €/Mo. · Basic 1 €/Mo. für 12 Monate, dann 9 € · Plus erster Monat 0 €, dann 12 € · Pro erster Monat 0 €, dann 22 €/Mo. · Einrichtung 0 €",
    "en": "12-month terms: Starter first month €0, then €5/mo · Basic €1/mo for 12 months, then €9 · Plus first month €0, then €12 · Pro first month €0, then €22/mo · setup €0"
   },
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "IONOS": {
   "name": "IONOS",
@@ -4692,7 +4692,7 @@
   },
   "plansChecked": "2026-11-02",
   "icon": "netlify",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "Vercel": {
   "name": "Vercel",
@@ -4724,7 +4724,7 @@
   },
   "plansChecked": "2026-12-07",
   "icon": "vercel",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "Cloudflare Pages": {
   "name": "Cloudflare Pages",
@@ -4788,7 +4788,7 @@
   },
   "plansChecked": "2026-12-04",
   "icon": "render",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "Railway": {
   "name": "Railway",
@@ -6783,7 +6783,7 @@
    "home": "https://github.com/bradautomates/claude-video"
   },
   "plansChecked": "2026-12-07",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-12-12"
  },
  "meeting-notes": {
   "name": "meeting-notes",

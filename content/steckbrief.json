@@ -7464,6 +7464,9 @@
  "azure-skills": {
   "name": "Azure Skills",
   "vendor": "Microsoft",
+ "lark-cli": {
+  "name": "Lark/Feishu CLI",
+  "vendor": "Lark (ByteDance)",
   "cat": {
    "de": "Skill · Baustein 03",
    "en": "Skill · Block 03"
@@ -7494,5 +7497,25 @@
   },
   "plansChecked": "2026-12-12",
   "contentChecked": "2026-12-12"
+   "de": "Die offizielle Kommandozeile des Lark-Teams, die den Agenten in der Büro-Suite arbeiten lässt: 26 fertige Skills für Kalender, Nachrichten, Dokumente, Tabellen, Base, Aufgaben, Mail, Wiki und Meetings — dazu über 200 Befehle, die die ganze Plattform abdecken. Der Agent liest deine Agenda, schreibt Protokolle, füllt Tabellen und beantwortet Freiraum-Anfragen, ohne dass du eine Schnittstelle bauen musst. Lark ist die internationale Fassung von Feishu, der Büro-Suite von ByteDance; wer in einem Unternehmen arbeitet, das darauf läuft, bekommt so den Agenten direkt an die eigenen Abläufe angeschlossen.",
+   "en": "The official command line from the Lark team that lets the agent work inside the office suite: 26 ready-made skills for calendar, messages, documents, sheets, Base, tasks, mail, wiki and meetings — plus over 200 commands covering the whole platform. The agent reads your agenda, writes minutes, fills spreadsheets and answers free/busy queries without you building an integration. Lark is the international edition of Feishu, ByteDance's office suite; if you work at a company that runs on it, this wires the agent straight into your own processes."
+  },
+  "tip": {
+   "de": "Der Haken sitzt in der Einrichtung und im Konto: Es braucht Node.js, eine eigene App auf der Lark-Open-Platform mit Zugangsdaten (lark-cli config init) und eine OAuth-Anmeldung — und danach handelt der Agent unter deiner Identität, mit den Rechten, die du freigibst. Die Skills kommen über npx skills add larksuite/cli, die CLI selbst über npx @larksuite/cli@latest install. Nützlich nur, wo Lark oder Feishu ohnehin im Einsatz ist; ohne so ein Konto gibt es nichts anzuschließen.",
+   "en": "The catch sits in the setup and the account: it needs Node.js, an app of your own on the Lark open platform with credentials (lark-cli config init) and an OAuth sign-in — and after that the agent acts under your identity, with the scopes you grant. The skills arrive through npx skills add larksuite/cli, the CLI itself through npx @larksuite/cli@latest install. Only useful where Lark or Feishu is already in place; without such an account there is nothing to connect to."
+  },
+  "plans": {
+   "de": "Kostenlos, Open Source (MIT) · ein Lark-/Feishu-Konto und eine App auf der Open Platform nötig",
+   "en": "Free, open source (MIT) · needs a Lark/Feishu account and an app on the open platform"
+  },
+  "billing": [
+   "abo"
+  ],
+  "links": {
+   "home": "https://github.com/larksuite/cli",
+   "code": "https://github.com/larksuite/cli"
+  },
+  "plansChecked": "2026-12-13",
+  "contentChecked": "2026-12-13"
  }
 }

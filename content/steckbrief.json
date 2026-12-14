@@ -544,7 +544,7 @@
   ],
   "links": {
    "home": "https://chatgpt.com/",
-   "docs": "https://help.openai.com/en/articles/11752874-chatgpt-agent",
+   "docs": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
    "code": null
   },
   "contentChecked": "2026-11-10",
@@ -738,8 +738,8 @@
   "accent": "var(--ember)",
   "open": false,
   "blurb": {
-   "de": "Z.AIs offizieller Agent für ihr GLM-5.3-Modell: planen, codieren, prüfen, ausliefern. Anders als die Terminal-Werkzeuge daneben ist es eine Desktop-Anwendung mit eigenem Fenster, die du installierst und anklickst. Fertig nutzbar, aber an das hauseigene Modell gebunden.",
-   "en": "Z.AI's official agent for their GLM-5.3 model: plan, code, review, ship. Unlike the terminal tools beside it, this is a desktop application with its own window that you install and click. Ready to use, but tied to the in-house model."
+   "de": "Z.AIs offizieller Agent für ihre GLM-Modelle (derzeit GLM-5.4): planen, codieren, prüfen, ausliefern. Anders als die Terminal-Werkzeuge daneben ist es eine Desktop-Anwendung mit eigenem Fenster, die du installierst und anklickst. Fertig nutzbar, aber an das hauseigene Modell gebunden.",
+   "en": "Z.AI's official agent for their GLM models (currently GLM-5.4): plan, code, review, ship. Unlike the terminal tools beside it, this is a desktop application with its own window that you install and click. Ready to use, but tied to the in-house model."
   },
   "tip": {
    "de": "Der Agent-Modus lohnt sich bei Aufgaben über mehrere Runden, nicht bei einzelnen Fragen. Für unbeaufsichtigte Abläufe ungeeignet: Es gibt keine Kommandozeile.",
@@ -764,7 +764,7 @@
    "de": "GLM-Coding-Abo: Lite 151,20 $/Jahr · Pro 672 $/Jahr · Max 1.411,20 $/Jahr · GLM-5.3 verzehrt in Spitzenlast 3× so viel Kontingent wie GLM-4.7 (Mo–Fr 14–18 Uhr UTC+8)",
    "en": "GLM Coding plan: Lite $151.20/yr · Pro $672/yr · Max $1,411.20/yr · at peak (Mon–Fri 2–6 pm UTC+8) GLM-5.3 burns 3× the quota of GLM-4.7"
   },
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "Grok Build": {
   "name": "Grok Build",
@@ -784,8 +784,8 @@
    "en": "Only runs with a SuperGrok or X Premium+ subscription now, nothing free here any more; alongside that, the route through an API key and usage-based billing. If you already work with Claude Code or Codex you can bring your AGENTS.md, MCP servers, hooks and skills along — it reads them."
   },
   "links": {
-   "home": "https://x.ai/news/grok-build-cli",
-   "docs": "https://docs.x.ai/build/overview",
+   "home": "https://grok.com/news/grok-build-cli",
+   "docs": "https://docs.grok.com/build/overview",
    "code": "https://github.com/xai-org/grok-build"
   },
   "icon": "x",
@@ -876,7 +876,7 @@
   },
   "links": {
    "home": "https://cursor.com",
-   "docs": "https://cursor.com/docs"
+   "docs": "https://docs.grok.com/build"
   },
   "icon": "cursor",
   "free": true,
@@ -909,8 +909,8 @@
    "en": "Interesting if you want to watch an agent teach itself. For dependable work the established tools are the calmer choice."
   },
   "links": {
-   "home": "https://hermes-agent.nousresearch.com/",
-   "docs": "https://hermes-agent.nousresearch.com/docs/",
+   "home": "https://hermesagent.com/",
+   "docs": "https://hermesagent.com/docs",
    "code": "https://github.com/nousresearch/hermes-agent"
   },
   "free": true,
@@ -1369,7 +1369,7 @@
    "api"
   ],
   "plansChecked": "2026-11-30",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "Llama 4": {
   "name": "Llama 4",
@@ -1418,7 +1418,7 @@
    "en": "Free (open-weight, Llama 4 Community License), self-hosted · above 700 million monthly active users Meta requires a separate licence"
   },
   "plansChecked": "2026-12-07",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "LM Studio": {
   "name": "LM Studio",
@@ -1490,7 +1490,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-10",
   "contentChecked": "2026-10-27"
  },
  "llama.cpp": {
@@ -1521,7 +1521,7 @@
    "en": "Free, open source (MIT)"
   },
   "plansChecked": "2026-11-05",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "vLLM": {
   "name": "vLLM",
@@ -1551,7 +1551,7 @@
    "en": "Free, open source (Apache 2.0)"
   },
   "plansChecked": "2026-11-16",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "SGLang": {
   "name": "SGLang",
@@ -1581,7 +1581,7 @@
    "en": "Free, open source (Apache 2.0)"
   },
   "plansChecked": "2026-12-07",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "AnythingLLM": {
   "name": "AnythingLLM",
@@ -1744,7 +1744,7 @@
    "home": "https://qwen.ai",
    "code": "https://github.com/QwenLM/Qwen-Image"
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-12"
  },
  "Nano Banana": {
   "name": "Nano Banana",
@@ -1772,8 +1772,8 @@
    "api"
   ],
   "links": {
-   "home": "https://deepmind.google/models/gemini-image/",
-   "docs": "https://ai.google.dev/gemini-api/docs/image-generation",
+   "home": "https://deepmind.google/models/nano-banana/",
+   "docs": "https://aistudio.google.com/docs/image-generation",
    "code": null
   },
   "icon": "google",
@@ -1839,7 +1839,7 @@
    "de": "Gratis (Bilder öffentlich, Rechte bei Recraft) · Basic 1.000 Credits 10 $/Mo. (120 $/Jahr) · Pro ab 2.000 Credits 16 $/Mo. · Teams ab 2.000 Credits 18 $/Mo.",
    "en": "Free (images public, Recraft owns the rights) · Basic 1,000 credits $10/mo ($120/yr) · Pro from 2,000 credits $16/mo · Teams from 2,000 credits $18/mo"
   },
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "Seedream": {
   "name": "Seedream",
@@ -1884,7 +1884,7 @@
   },
   "links": {
    "home": "https://deepmind.google/models/veo/",
-   "docs": "https://ai.google.dev/gemini-api/docs/video",
+   "docs": "https://aistudio.google.com/docs/video",
    "code": null
   },
   "icon": "google",
@@ -1997,7 +1997,7 @@
    "de": "Gratis 125 Credits · Standard 12 $/Mo. bei Jahreszahlung · Pro 28 $/Mo. · Max 76 $/Mo. · Gen-4.5 kostet 12 Credits je Sekunde",
    "en": "Free 125 credits · Standard $12/mo billed annually · Pro $28/mo · Max $76/mo · Gen-4.5 costs 12 credits per second"
   },
-  "contentChecked": "2026-10-13",
+  "contentChecked": "2026-12-12",
   "free": true
  },
  "Luma": {
@@ -2413,25 +2413,25 @@
    "url": "https://artificialanalysis.ai/models/gpt-6-2-astra",
    "intel": {
     "v": "62",
-    "rank": "#3/101",
+    "rank": "#3/105",
     "u": 4
    },
    "speed": {
-    "v": "17.3",
-    "rank": "#72/100",
+    "v": "17.6",
+    "rank": "#73/104",
     "u": 3
    },
    "cost": {
     "v": "$4.00",
-    "rank": "#70/100",
+    "rank": "#74/104",
     "u": 3
    },
    "verb": {
-    "v": "65.8M",
-    "rank": "#50/100",
+    "v": "41k",
+    "rank": "#35/104",
     "u": 2
    },
-   "checked": "2026-12-07"
+   "checked": "2026-12-11"
   },
   "plans": {
    "de": "API je 1M Token, Stufe Standard: Astra 8 $/40 $ · Sol 2 $/10 $ · 6 Luna 0,10 $/0,50 $ · ab 272k Token im Prompt doppelte Eingabe, 1,5× Ausgabe · gecachte Eingabe Astra 0,40 $, Sol 0,10 $ · Batch halbiert den Satz, Fast verdoppelt ihn, Ultrafast (nur Astra und Sol, nicht Luna) kostet bis 28.2.2027 das Dreifache, ab 1.3.2027 das Sechsfache · im ChatGPT-Abo ab Plus ohne Aufpreis in den Kontingenten enthalten (Plus 20 $/Mo., Pro 100 $/Mo.), GPT-6 Astra Pro zusätzlich in Pro, Business und Enterprise",
@@ -2472,25 +2472,25 @@
    "url": "https://artificialanalysis.ai/models/claude-opus-5-5",
    "intel": {
     "v": "59",
-    "rank": "#10/101",
+    "rank": "#10/105",
     "u": 4
    },
    "speed": {
-    "v": "24.8",
-    "rank": "#88/100",
+    "v": "24.5",
+    "rank": "#90/104",
     "u": 4
    },
    "cost": {
     "v": "$10.04",
-    "rank": "#95/100",
+    "rank": "#99/104",
     "u": 4
    },
    "verb": {
-    "v": "218M",
-    "rank": "#96/100",
+    "v": "173k",
+    "rank": "#102/104",
     "u": 4
    },
-   "checked": "2026-12-07"
+   "checked": "2026-12-11"
   },
   "plans": {
    "de": "API je 1M Token: Opus 5.5 4 $/20 $ · Sonnet 5.5 2 $/10 $ · Haiku 4.5 1 $/5 $ · gecachte Eingabe 0,20 $ bei Opus, 0,10 $ bei Sonnet und Haiku · in den Cache schreiben 5 $ (Opus) bzw. 2,50 $ (Sonnet) für fünf Minuten, 8 $ bzw. 4 $ für eine Stunde · die Vorgänger Opus 5 (5 $/25 $) und Sonnet 5 (2 $/10 $) bleiben in der Preisliste",
@@ -2520,8 +2520,8 @@
    "en": "When a job does not expressly need Carbon, Gemini 4 Argon in the same house is the faster choice — Google itself says Argon delivers Gemini 4 intelligence with faster responses and lower token spend per turn, at the same price. For low cost, 3.8 Flash remains the pick. Two traps: from 1 December 2026 Carbon costs $4/$20 per million tokens, and every token is billed, thinking included; there is no free tier."
   },
   "links": {
-   "home": "https://ai.google.dev/gemini-api/docs/models/gemini-4-carbon",
-   "docs": "https://ai.google.dev/gemini-api/docs/pricing",
+   "home": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+   "docs": "https://aistudio.google.com/docs/pricing",
    "code": null
   },
   "icon": "googlegemini",
@@ -2530,25 +2530,25 @@
    "url": "https://artificialanalysis.ai/models/gemini-4-carbon",
    "intel": {
     "v": "60",
-    "rank": "#8/101",
+    "rank": "#8/105",
     "u": 4
    },
    "speed": {
-    "v": "35.2",
-    "rank": "#97/100",
+    "v": "25.9",
+    "rank": "#93/104",
     "u": 4
    },
    "cost": {
     "v": "$7.76",
-    "rank": "#89/100",
+    "rank": "#93/104",
     "u": 4
    },
    "verb": {
-    "v": "205M",
-    "rank": "#95/100",
+    "v": "123k",
+    "rank": "#91/104",
     "u": 4
    },
-   "checked": "2026-12-07"
+   "checked": "2026-12-11"
   },
   "plans": {
    "de": "API je 1M Token: 3.1 Pro 2 $/12 $, ab 200k Token im Prompt 4 $/18 $ · 3.8 Flash 0,75 $/3,75 $ bis 31.12.2026, ab 1.1.2027 1,50 $/7,50 $ · Kontext-Cache 0,20 $ (Pro) bzw. 0,075 $ (Flash), Speicherung 4,50 $ (Pro) bzw. 0,50 $ (Flash, ab 1.1.2027 1 $) je 1M Token und Stunde · Gratisstufe für 3.8 Flash, für 3.1 Pro nicht · Google AI Pro 19,99 $/Mo.",
@@ -2583,8 +2583,8 @@
    "en": "Most relevant if you already work on X or need data from there."
   },
   "links": {
-   "home": "https://x.ai/news/grok-4-7",
-   "docs": "https://docs.x.ai/developers/models/grok-4.7",
+   "home": "https://spacexsi.com/news/grok-4-7",
+   "docs": "https://docs.grok.com/developers/models/grok-4.7",
    "code": null
   },
   "icon": "x",
@@ -2679,7 +2679,7 @@
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-10",
   "contentChecked": "2026-10-06"
  },
  "Kimi K3": {
@@ -3263,7 +3263,7 @@
   },
   "links": {
    "home": "https://github.com/github/github-mcp-server",
-   "docs": "https://github.blog/ai-and-ml/generative-ai/a-practical-guide-on-how-to-use-the-github-mcp-server/",
+   "docs": "https://blog.github.com/ai-and-ml/generative-ai/a-practical-guide-on-how-to-use-the-github-mcp-server/",
    "code": "https://github.com/github/github-mcp-server"
   },
   "icon": "github",
@@ -3401,19 +3401,19 @@
   "accent": "var(--violet)",
   "open": false,
   "blurb": {
-   "de": "Hängt den Agenten an dein Gmail-Postfach: Threads suchen und lesen, Labels setzen und wieder abnehmen, Entwürfe anlegen und auflisten. Verschickt wird nichts — unter den Werkzeugen des Servers gibt es keines zum Senden, der letzte Klick bleibt bei dir. Genau das macht ihn zum Anschluss für die Postfach-Triage: Der Agent liest eine Mail, entscheidet, hängt ein Label dran, und die Antwort liegt danach als Entwurf bereit. Der Server läuft bei Google, installiert wird nichts. Die Hürde ist der Zugang — er steckt in Googles Developer Preview, du brauchst ein Google-Cloud-Projekt mit eigenen OAuth-Zugangsdaten, und zur Anmeldung beim Vorschauprogramm verlangt Google ein Workspace-Konto; eine private Gmail-Adresse genügt dafür nicht.",
-   "en": "Hooks the agent into your Gmail: search and read threads, add and remove labels, create and list drafts. Nothing goes out — the server exposes no send tool, so the last click stays with you. That is what makes it the connector for inbox triage: the agent reads a mail, decides, hangs a label on it, and leaves the reply sitting in drafts. The server runs at Google, so you install nothing. The hurdle is getting in — it sits in Google's Developer Preview, it needs a Google Cloud project with OAuth credentials of your own, and the preview programme is applied for with a Workspace account; a personal Gmail address is not enough for it."
+   "de": "Hängt den Agenten an dein Gmail-Postfach: Threads suchen und lesen, Labels setzen und wieder abnehmen, Entwürfe anlegen und auflisten. In der Werkzeugliste des Servers steht auch Senden: send_message, reply und forward. Der Agent kann also nicht nur Entwürfe hinlegen, sondern Mails tatsächlich verschicken — der letzte Klick bleibt nicht automatisch bei dir. Für die Postfach-Triage heißt das: Der Agent liest eine Mail, entscheidet, hängt ein Label dran und könnte die Antwort auch gleich abschicken; wer das nicht will, muss es in den Freigaben seines Agenten bremsen. Der Server läuft bei Google, installiert wird nichts. Die Hürde ist der Zugang — er steckt in Googles Developer Preview, du brauchst ein Google-Cloud-Projekt mit eigenen OAuth-Zugangsdaten, und zur Anmeldung beim Vorschauprogramm verlangt Google ein Workspace-Konto; eine private Gmail-Adresse genügt dafür nicht.",
+   "en": "Hooks the agent into your Gmail: search and read threads, add and remove labels, create and list drafts. The server's tool list also includes sending: send_message, reply and forward. So the agent can do more than leave drafts — it can actually send mail, and the last click does not automatically stay with you. For inbox triage that means the agent reads a mail, decides, hangs a label on it and could send the reply as well; if you do not want that, you have to hold it back in your agent's permissions. The server runs at Google, so you install nothing. The hurdle is getting in — it sits in Google's Developer Preview, it needs a Google Cloud project with OAuth credentials of your own, and the preview programme is applied for with a Workspace account; a personal Gmail address is not enough for it."
   },
   "tip": {
-   "de": "Die Freigabe genau lesen: Neben dem Lesezugriff verlangt der Server die Berechtigung gmail.compose, und die beschreibt Google selbst als „Entwürfe verwalten und E-Mails senden“ — also mehr, als die Werkzeugliste des Servers hergibt. Erst an einem Zweitkonto ausprobieren, bevor das Postfach drankommt, in dem du wirklich arbeitest. Dokumentierte Wirte sind Antigravity und Claude, bei Claude ab einem bezahlten Tarif.",
-   "en": "Read the consent screen closely: besides read access the server asks for gmail.compose, which Google itself describes as \"Manage drafts and send emails\" — more than the server's own tool list does. Try it on a second account before you point it at the inbox you actually work in. The documented hosts are Antigravity and Claude, and for Claude a paid plan."
+   "de": "Die Freigabe genau lesen: Neben dem Lesezugriff verlangt der Server die Berechtigung gmail.compose, und die beschreibt Google selbst als „Entwürfe verwalten und E-Mails senden“ — das deckt sich mit den Sendewerkzeugen in der Liste. Erst an einem Zweitkonto ausprobieren, bevor das Postfach drankommt, in dem du wirklich arbeitest. Dokumentierte Wirte sind Antigravity und Claude, bei Claude ab einem bezahlten Tarif.",
+   "en": "Read the consent screen closely: besides read access the server asks for gmail.compose, which Google itself describes as \"Manage drafts and send emails\" — which matches the sending tools in its list. Try it on a second account before you point it at the inbox you actually work in. The documented hosts are Antigravity and Claude, and for Claude a paid plan."
   },
   "links": {
    "home": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server",
    "docs": "https://developers.google.com/workspace/gmail/api/reference/mcp"
   },
   "icon": "google",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "davinci-resolve-mcp": {
   "name": "DaVinci Resolve MCP",
@@ -3843,12 +3843,12 @@
    "en": "The entry point when you like Claude Design but want everything open and local. Bring your own keys: the program is free (Apache 2.0), the model bills run through your own accounts."
   },
   "plans": {
-   "de": "Kostenlos (Apache 2.0) mit eigenem API-Schlüssel, aber ohne monatliches Modell-Guthaben · Go 10 $/Mo. · Plus 20 $/Mo. · Pro 100 $/Mo. · Max 200 $/Mo. · alle Pläne mit unbegrenzt vielen Mitgliedern, ohne Sitzpreis · Enterprise auf Anfrage · derzeit rabattiert: erster Monat Go 8 $, Plus 16 $, Pro 70 $, Max 120 $",
-   "en": "Free (Apache 2.0) with your own API key, but without a monthly model-credit grant · Go $10/mo · Plus $20/mo · Pro $100/mo · Max $200/mo · all plans with unlimited members, no seat fee · Enterprise on request · currently discounted: first month Go $8, Plus $16, Pro $70, Max $120"
+   "de": "Kostenlos (Apache 2.0) mit eigenem API-Schlüssel, aber ohne monatliches Modell-Guthaben · Go 10 $/Mo. · Plus 20 $/Mo. · Pro 100 $/Mo. · Max 200 $/Mo. · alle Pläne mit unbegrenzt vielen Mitgliedern, ohne Sitzpreis · Enterprise auf Anfrage · derzeit rabattiert: erster Monat Go 8 $, Plus 16 $, Pro 80 $, Max 160 $",
+   "en": "Free (Apache 2.0) with your own API key, but without a monthly model-credit grant · Go $10/mo · Plus $20/mo · Pro $100/mo · Max $200/mo · all plans with unlimited members, no seat fee · Enterprise on request · currently discounted: first month Go $8, Plus $16, Pro $80, Max $160"
   },
   "plansJahr": {
-   "de": "Kostenlos (Apache 2.0) mit eigenem API-Schlüssel, aber ohne monatliches Modell-Guthaben · Go 7 $/Mo. (84 $ im Voraus) · Plus 14 $/Mo. (168 $ im Voraus) · Pro 60 $/Mo. (720 $ im Voraus) · Max 98 $/Mo. (1.176 $ im Voraus) · alle Pläne mit unbegrenzt vielen Mitgliedern, ohne Sitzpreis · Enterprise auf Anfrage",
-   "en": "Free (Apache 2.0) with your own API key, but without a monthly model-credit grant · Go $7/mo ($84 up front) · Plus $14/mo ($168 up front) · Pro $60/mo ($720 up front) · Max $98/mo ($1,176 up front) · all plans with unlimited members, no seat fee · Enterprise on request"
+   "de": "Kostenlos (Apache 2.0) mit eigenem API-Schlüssel, aber ohne monatliches Modell-Guthaben · Go 7 $/Mo. (84 $ im Voraus) · Plus 14 $/Mo. (168 $ im Voraus) · Pro 70 $/Mo. (840 $ im Voraus) · Max 140 $/Mo. (1.680 $ im Voraus) · alle Pläne mit unbegrenzt vielen Mitgliedern, ohne Sitzpreis · Enterprise auf Anfrage",
+   "en": "Free (Apache 2.0) with your own API key, but without a monthly model-credit grant · Go $7/mo ($84 up front) · Plus $14/mo ($168 up front) · Pro $70/mo ($840 up front) · Max $140/mo ($1,680 up front) · all plans with unlimited members, no seat fee · Enterprise on request"
   },
   "links": {
    "home": "https://open-design.ai/",
@@ -3858,7 +3858,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-10",
   "contentChecked": "2026-10-20"
  },
  "Uizard": {
@@ -4186,8 +4186,8 @@
   "open": true,
   "free": true,
   "blurb": {
-   "de": "Was Pandoc in Richtung fertiges Dokument macht, dreht MarkItDown um: Es verwandelt vorhandene Dateien in Markdown, damit der Agent sie lesen kann. PDF, Word, PowerPoint, Excel, HTML und EPub gehen hinein, ebenso CSV, JSON und XML; Bilder liefert es mit EXIF-Daten und OCR-Text, Audio-Dateien mit Metadaten und Transkript, ZIP-Archive arbeitet es Inhalt für Inhalt ab, und sogar ein YouTube-Link genügt. Installiert wird es mit pip, aufgerufen als Befehl — markitdown bericht.pdf -o bericht.md — oder aus Python heraus; die Formate kommen als einzelne Zusatzpakete oder alle auf einmal mit markitdown[all]. Ein eigenes Paket, markitdown-mcp, stellt die Wandlung zusätzlich als MCP-Server für den Agenten bereit, gedacht für den lokalen Gebrauch. Kommt von Microsoft, Open Source unter MIT. Für anspruchsvolle Dokumente lässt es sich optional an Azure-Dienste anhängen, deren Aufrufe dann kosten.",
-   "en": "Where Pandoc heads toward the finished document, MarkItDown goes the other way: it turns existing files into Markdown so the agent can read them. PDF, Word, PowerPoint, Excel, HTML and EPub go in, along with CSV, JSON and XML; images come out with their EXIF metadata and OCR text, audio files with metadata and a transcript, ZIP archives are worked through item by item, and even a YouTube link is enough. It installs with pip and runs as a command — markitdown report.pdf -o report.md — or from Python; formats arrive as individual add-on packages or all at once with markitdown[all]. A separate package, markitdown-mcp, also offers the conversion as an MCP server for the agent, meant for local use. It comes from Microsoft, open source under MIT. For demanding documents it can optionally attach to Azure services, whose calls then cost money."
+   "de": "Was Pandoc in Richtung fertiges Dokument macht, dreht MarkItDown um: Es verwandelt vorhandene Dateien in Markdown, damit der Agent sie lesen kann. PDF, Word, PowerPoint, Excel, HTML und EPub gehen hinein, ebenso CSV, JSON und XML; Bilder liefert es mit Metadaten und einer Beschreibung über einen angebundenen Webdienst (echte Texterkennung nur über das Zusatzpaket markitdown-ocr), Audio-Dateien mit Metadaten und Transkript, ZIP-Archive arbeitet es Inhalt für Inhalt ab, und sogar ein YouTube-Link genügt. Installiert wird es mit pip, aufgerufen als Befehl — markitdown bericht.pdf -o bericht.md — oder aus Python heraus; die Formate kommen als einzelne Zusatzpakete oder alle auf einmal mit markitdown[all]. Ein eigenes Paket, markitdown-mcp, stellt die Wandlung zusätzlich als MCP-Server für den Agenten bereit, gedacht für den lokalen Gebrauch. Kommt von Microsoft, Open Source unter MIT. Für anspruchsvolle Dokumente lässt es sich optional an Azure-Dienste anhängen, deren Aufrufe dann kosten.",
+   "en": "Where Pandoc heads toward the finished document, MarkItDown goes the other way: it turns existing files into Markdown so the agent can read them. PDF, Word, PowerPoint, Excel, HTML and EPub go in, along with CSV, JSON and XML; images come out with metadata and a caption from a web-hosted service (real OCR only through the separate markitdown-ocr plugin), audio files with metadata and a transcript, ZIP archives are worked through item by item, and even a YouTube link is enough. It installs with pip and runs as a command — markitdown report.pdf -o report.md — or from Python; formats arrive as individual add-on packages or all at once with markitdown[all]. A separate package, markitdown-mcp, also offers the conversion as an MCP server for the agent, meant for local use. It comes from Microsoft, open source under MIT. For demanding documents it can optionally attach to Azure services, whose calls then cost money."
   },
   "tip": {
    "de": "Nicht für die weiterzureichende, hübsch gewandelte Datei — die eigene Anleitung sagt, die Ausgabe sei für die Textanalyse gebaut, nicht für die getreue Wandlung zum Lesen; Tabellen und Layout können auf dem Weg leiden. Es lohnt sich, sobald Quellen als Datei kommen und der Agent sie auswerten soll: der Bericht als PDF, das Angebot als Word, die Präsentation als PowerPoint. Der Haken: Python 3.10 bis 3.14 muss auf dem Rechner sein, und die Installation liegt bei dir — pip install 'markitdown[all]'. Für gescannte PDFs und komplexe Tabellen empfiehlt die Anleitung die Azure-Anbindungen, und deren Aufrufe kosten jedes Mal Geld.",
@@ -4205,7 +4205,7 @@
    "api"
   ],
   "plansChecked": "2026-11-16",
-  "contentChecked": "2026-10-16"
+  "contentChecked": "2026-12-12"
  },
  "Pandoc": {
   "name": "Pandoc",
@@ -4298,7 +4298,7 @@
    "abo"
   ],
   "plansChecked": "2026-11-09",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "iMovie": {
   "name": {
@@ -4324,7 +4324,7 @@
   "links": {
    "home": "https://support.apple.com/imovie"
   },
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-12"
  },
  "Final Cut Pro": {
   "name": {
@@ -4628,7 +4628,7 @@
    "de": "12-Monats-Tarife: Starter erster Monat 0 €, dann 5 €/Mo. · Basic 1 €/Mo. für 12 Monate, dann 9 € · Plus erster Monat 0 €, dann 12 € · Pro erster Monat 0 €, dann 22 €/Mo. · Einrichtung 0 €",
    "en": "12-month terms: Starter first month €0, then €5/mo · Basic €1/mo for 12 months, then €9 · Plus first month €0, then €12 · Pro first month €0, then €22/mo · setup €0"
   },
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "IONOS": {
   "name": "IONOS",
@@ -4690,9 +4690,9 @@
   "links": {
    "home": "https://www.netlify.com"
   },
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-10",
   "icon": "netlify",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "Vercel": {
   "name": "Vercel",
@@ -4724,7 +4724,7 @@
   },
   "plansChecked": "2026-12-07",
   "icon": "vercel",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "Cloudflare Pages": {
   "name": "Cloudflare Pages",
@@ -4788,7 +4788,7 @@
   },
   "plansChecked": "2026-12-04",
   "icon": "render",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-12"
  },
  "Railway": {
   "name": "Railway",
@@ -5260,7 +5260,7 @@
    "en": "Free (Apache 2.0)"
   },
   "billing": ["abo", "api"],
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-10",
   "contentChecked": "2026-10-20"
  },
  "Distilly": {
@@ -5391,7 +5391,7 @@
    "home": "https://github.com/coreyhaines31/marketingskills",
    "code": "https://github.com/coreyhaines31/marketingskills"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-10",
   "contentChecked": "2026-10-20"
  },
  "cro": {
@@ -5424,7 +5424,7 @@
    "home": "https://github.com/coreyhaines31/marketingskills",
    "code": "https://github.com/coreyhaines31/marketingskills"
   },
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-10",
   "contentChecked": "2026-10-20"
  },
  "copywriting": {
@@ -6783,7 +6783,7 @@
    "home": "https://github.com/bradautomates/claude-video"
   },
   "plansChecked": "2026-12-07",
-  "contentChecked": "2026-10-10"
+  "contentChecked": "2026-12-12"
  },
  "meeting-notes": {
   "name": "meeting-notes",
@@ -7136,25 +7136,25 @@
    "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
    "intel": {
     "v": "65",
-    "rank": "#1/101",
+    "rank": "#1/105",
     "u": 4
    },
    "speed": {
-    "v": "41.3",
-    "rank": "#99/100",
+    "v": "41.5",
+    "rank": "#103/104",
     "u": 4
    },
    "cost": {
     "v": "$26.54",
-    "rank": "#100/100",
+    "rank": "#104/104",
     "u": 4
    },
    "verb": {
-    "v": "275M",
-    "rank": "#97/100",
+    "v": "274k",
+    "rank": "#103/104",
     "u": 4
    },
-   "checked": "2026-12-07"
+   "checked": "2026-12-11"
   },
   "plansChecked": "2026-11-09",
   "contentChecked": "2026-10-24"
@@ -7331,7 +7331,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-01",
+  "plansChecked": "2026-12-10",
   "contentChecked": "2026-11-01"
  },
  "Devin CLI": {
@@ -7464,6 +7464,12 @@
  "Agents CLI": {
   "name": "Agents CLI",
   "vendor": "Google",
+ "azure-skills": {
+  "name": "Azure Skills",
+  "vendor": "Microsoft",
+ "lark-cli": {
+  "name": "Lark/Feishu CLI",
+  "vendor": "Lark (ByteDance)",
   "cat": {
    "de": "Skill · Baustein 03",
    "en": "Skill · Block 03"
@@ -7484,5 +7490,49 @@
   },
   "icon": "google",
   "contentChecked": "2026-12-09"
+  "free": true,
+  "blurb": {
+   "de": "Microsofts offizielles Plugin, das einem Agenten Azure beibringt: kuratierte Skills mit Entscheidungsbäumen und Leitplanken für den ganzen Weg — vorbereiten, prüfen, bereitstellen, Fehler suchen, Kosten senken — dazu der Azure-MCP-Server mit über 200 Werkzeugen für mehr als 40 Azure-Dienste, damit der Agent Ressourcen auflistet, Preise abfragt und Logs liest, statt nur allgemeinen Cloud-Rat zu geben. Ein dritter Teil deckt Microsoft Foundry ab: Modelle entdecken, bereitstellen, Agenten-Abläufe. Läuft in GitHub Copilot, Claude Code, Cursor, Codex und der Gemini CLI.",
+   "en": "Microsoft's official plugin that teaches an agent Azure: curated skills with decision trees and guardrails for the whole path — prepare, validate, deploy, troubleshoot, cut cost — plus the Azure MCP Server with over 200 tools across more than 40 Azure services, so the agent lists resources, queries prices and reads logs instead of giving generic cloud advice. A third part covers Microsoft Foundry: discovering models, deploying them, agent workflows. Runs in GitHub Copilot, Claude Code, Cursor, Codex and the Gemini CLI."
+  },
+  "tip": {
+   "de": "Der Fang ist die Einrichtung, nicht der Preis: Du brauchst ein Azure-Konto, die Azure CLI mit az login und Node.js ab 18 auf dem Rechner — ohne Anmeldung bleiben die MCP-Werkzeuge stumm. Und bedenke, was der Agent damit kann: Er wirkt auf dein echtes Azure-Abo, also nur mit einem Konto arbeiten lassen, dessen Rechte du bewusst vergeben hast.",
+   "en": "The catch is the setup, not the price: you need an Azure account, the Azure CLI signed in with az login, and Node.js 18 or later on the machine — without sign-in the MCP tools stay silent. And keep in mind what the agent can do with it: it acts on your real Azure subscription, so let it work only with an account whose permissions you granted deliberately."
+  },
+  "plans": {
+   "de": "Kostenlos (MIT) · Azure-Nutzung wird von Azure nach Verbrauch abgerechnet",
+   "en": "Free (MIT) · Azure usage is billed by Azure by consumption"
+  },
+  "billing": [
+   "abo",
+   "api"
+  ],
+  "links": {
+   "home": "https://github.com/microsoft/azure-skills",
+   "docs": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview",
+   "code": "https://github.com/microsoft/azure-skills"
+  },
+  "plansChecked": "2026-12-12",
+  "contentChecked": "2026-12-12"
+   "de": "Die offizielle Kommandozeile des Lark-Teams, die den Agenten in der Büro-Suite arbeiten lässt: 26 fertige Skills für Kalender, Nachrichten, Dokumente, Tabellen, Base, Aufgaben, Mail, Wiki und Meetings — dazu über 200 Befehle, die die ganze Plattform abdecken. Der Agent liest deine Agenda, schreibt Protokolle, füllt Tabellen und beantwortet Freiraum-Anfragen, ohne dass du eine Schnittstelle bauen musst. Lark ist die internationale Fassung von Feishu, der Büro-Suite von ByteDance; wer in einem Unternehmen arbeitet, das darauf läuft, bekommt so den Agenten direkt an die eigenen Abläufe angeschlossen.",
+   "en": "The official command line from the Lark team that lets the agent work inside the office suite: 26 ready-made skills for calendar, messages, documents, sheets, Base, tasks, mail, wiki and meetings — plus over 200 commands covering the whole platform. The agent reads your agenda, writes minutes, fills spreadsheets and answers free/busy queries without you building an integration. Lark is the international edition of Feishu, ByteDance's office suite; if you work at a company that runs on it, this wires the agent straight into your own processes."
+  },
+  "tip": {
+   "de": "Der Haken sitzt in der Einrichtung und im Konto: Es braucht Node.js, eine eigene App auf der Lark-Open-Platform mit Zugangsdaten (lark-cli config init) und eine OAuth-Anmeldung — und danach handelt der Agent unter deiner Identität, mit den Rechten, die du freigibst. Die Skills kommen über npx skills add larksuite/cli, die CLI selbst über npx @larksuite/cli@latest install. Nützlich nur, wo Lark oder Feishu ohnehin im Einsatz ist; ohne so ein Konto gibt es nichts anzuschließen.",
+   "en": "The catch sits in the setup and the account: it needs Node.js, an app of your own on the Lark open platform with credentials (lark-cli config init) and an OAuth sign-in — and after that the agent acts under your identity, with the scopes you grant. The skills arrive through npx skills add larksuite/cli, the CLI itself through npx @larksuite/cli@latest install. Only useful where Lark or Feishu is already in place; without such an account there is nothing to connect to."
+  },
+  "plans": {
+   "de": "Kostenlos, Open Source (MIT) · ein Lark-/Feishu-Konto und eine App auf der Open Platform nötig",
+   "en": "Free, open source (MIT) · needs a Lark/Feishu account and an app on the open platform"
+  },
+  "billing": [
+   "abo"
+  ],
+  "links": {
+   "home": "https://github.com/larksuite/cli",
+   "code": "https://github.com/larksuite/cli"
+  },
+  "plansChecked": "2026-12-13",
+  "contentChecked": "2026-12-13"
  }
 }

@@ -544,7 +544,7 @@
   ],
   "links": {
    "home": "https://chatgpt.com/",
-   "docs": "https://help.openai.com/en/articles/11752874-chatgpt-agent",
+   "docs": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
    "code": null
   },
   "contentChecked": "2026-11-10",
@@ -784,8 +784,8 @@
    "en": "Only runs with a SuperGrok or X Premium+ subscription now, nothing free here any more; alongside that, the route through an API key and usage-based billing. If you already work with Claude Code or Codex you can bring your AGENTS.md, MCP servers, hooks and skills along — it reads them."
   },
   "links": {
-   "home": "https://x.ai/news/grok-build-cli",
-   "docs": "https://docs.x.ai/build/overview",
+   "home": "https://grok.com/news/grok-build-cli",
+   "docs": "https://docs.grok.com/build/overview",
    "code": "https://github.com/xai-org/grok-build"
   },
   "icon": "x",
@@ -876,7 +876,7 @@
   },
   "links": {
    "home": "https://cursor.com",
-   "docs": "https://cursor.com/docs"
+   "docs": "https://docs.grok.com/build"
   },
   "icon": "cursor",
   "free": true,
@@ -1772,8 +1772,8 @@
    "api"
   ],
   "links": {
-   "home": "https://deepmind.google/models/gemini-image/",
-   "docs": "https://ai.google.dev/gemini-api/docs/image-generation",
+   "home": "https://deepmind.google/models/nano-banana/",
+   "docs": "https://aistudio.google.com/docs/image-generation",
    "code": null
   },
   "icon": "google",
@@ -1884,7 +1884,7 @@
   },
   "links": {
    "home": "https://deepmind.google/models/veo/",
-   "docs": "https://ai.google.dev/gemini-api/docs/video",
+   "docs": "https://aistudio.google.com/docs/video",
    "code": null
   },
   "icon": "google",
@@ -2520,8 +2520,8 @@
    "en": "When a job does not expressly need Carbon, Gemini 4 Argon in the same house is the faster choice — Google itself says Argon delivers Gemini 4 intelligence with faster responses and lower token spend per turn, at the same price. For low cost, 3.8 Flash remains the pick. Two traps: from 1 December 2026 Carbon costs $4/$20 per million tokens, and every token is billed, thinking included; there is no free tier."
   },
   "links": {
-   "home": "https://ai.google.dev/gemini-api/docs/models/gemini-4-carbon",
-   "docs": "https://ai.google.dev/gemini-api/docs/pricing",
+   "home": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+   "docs": "https://aistudio.google.com/docs/pricing",
    "code": null
   },
   "icon": "googlegemini",
@@ -2583,8 +2583,8 @@
    "en": "Most relevant if you already work on X or need data from there."
   },
   "links": {
-   "home": "https://x.ai/news/grok-4-7",
-   "docs": "https://docs.x.ai/developers/models/grok-4.7",
+   "home": "https://spacexsi.com/news/grok-4-7",
+   "docs": "https://docs.grok.com/developers/models/grok-4.7",
    "code": null
   },
   "icon": "x",
@@ -3263,7 +3263,7 @@
   },
   "links": {
    "home": "https://github.com/github/github-mcp-server",
-   "docs": "https://github.blog/ai-and-ml/generative-ai/a-practical-guide-on-how-to-use-the-github-mcp-server/",
+   "docs": "https://blog.github.com/ai-and-ml/generative-ai/a-practical-guide-on-how-to-use-the-github-mcp-server/",
    "code": "https://github.com/github/github-mcp-server"
   },
   "icon": "github",

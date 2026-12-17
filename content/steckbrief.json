@@ -7464,12 +7464,6 @@
  "Agents CLI": {
   "name": "Agents CLI",
   "vendor": "Google",
- "azure-skills": {
-  "name": "Azure Skills",
-  "vendor": "Microsoft",
- "lark-cli": {
-  "name": "Lark/Feishu CLI",
-  "vendor": "Lark (ByteDance)",
   "cat": {
    "de": "Skill · Baustein 03",
    "en": "Skill · Block 03"
@@ -7490,6 +7484,15 @@
   },
   "icon": "google",
   "contentChecked": "2026-12-09"
+ },
+ "azure-skills": {
+  "name": "Azure Skills",
+  "vendor": "Microsoft",
+  "cat": {
+   "de": "Skill · Baustein 03",
+   "en": "Skill · Block 03"
+  },
+  "accent": "var(--lime)",
   "free": true,
   "blurb": {
    "de": "Microsofts offizielles Plugin, das einem Agenten Azure beibringt: kuratierte Skills mit Entscheidungsbäumen und Leitplanken für den ganzen Weg — vorbereiten, prüfen, bereitstellen, Fehler suchen, Kosten senken — dazu der Azure-MCP-Server mit über 200 Werkzeugen für mehr als 40 Azure-Dienste, damit der Agent Ressourcen auflistet, Preise abfragt und Logs liest, statt nur allgemeinen Cloud-Rat zu geben. Ein dritter Teil deckt Microsoft Foundry ab: Modelle entdecken, bereitstellen, Agenten-Abläufe. Läuft in GitHub Copilot, Claude Code, Cursor, Codex und der Gemini CLI.",
@@ -7514,6 +7517,16 @@
   },
   "plansChecked": "2026-12-12",
   "contentChecked": "2026-12-12"
+ },
+ "lark-cli": {
+  "name": "Lark/Feishu CLI",
+  "vendor": "Lark (ByteDance)",
+  "cat": {
+   "de": "Skill · Baustein 03",
+   "en": "Skill · Block 03"
+  },
+  "accent": "var(--lime)",
+  "blurb": {
    "de": "Die offizielle Kommandozeile des Lark-Teams, die den Agenten in der Büro-Suite arbeiten lässt: 26 fertige Skills für Kalender, Nachrichten, Dokumente, Tabellen, Base, Aufgaben, Mail, Wiki und Meetings — dazu über 200 Befehle, die die ganze Plattform abdecken. Der Agent liest deine Agenda, schreibt Protokolle, füllt Tabellen und beantwortet Freiraum-Anfragen, ohne dass du eine Schnittstelle bauen musst. Lark ist die internationale Fassung von Feishu, der Büro-Suite von ByteDance; wer in einem Unternehmen arbeitet, das darauf läuft, bekommt so den Agenten direkt an die eigenen Abläufe angeschlossen.",
    "en": "The official command line from the Lark team that lets the agent work inside the office suite: 26 ready-made skills for calendar, messages, documents, sheets, Base, tasks, mail, wiki and meetings — plus over 200 commands covering the whole platform. The agent reads your agenda, writes minutes, fills spreadsheets and answers free/busy queries without you building an integration. Lark is the international edition of Feishu, ByteDance's office suite; if you work at a company that runs on it, this wires the agent straight into your own processes."
   },

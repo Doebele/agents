@@ -69,7 +69,10 @@
    "de": "Kostenlos, Textdatei (MIT)",
    "en": "Free, a text file (MIT)"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/lucasgpinheiro-rgb/bauhaus-digital",
    "code": "https://github.com/lucasgpinheiro-rgb/bauhaus-digital"
@@ -99,7 +102,10 @@
    "de": "Kostenlos, Textdatei (CC BY 4.0) · erzeugte Bilder über einen Bild-Dienst",
    "en": "Free, a text file (CC BY 4.0) · generated images through an image service"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/heydamir/unslop",
    "code": "https://github.com/heydamir/unslop"
@@ -515,7 +521,7 @@
    "api"
   ],
   "plansChecked": "2026-11-05",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-19"
  },
  "ChatGPT": {
   "name": "ChatGPT",
@@ -855,7 +861,7 @@
    "api"
   ],
   "plansChecked": "2026-12-07",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-19"
  },
  "Cursor": {
   "name": "Cursor",
@@ -891,7 +897,7 @@
   "contentChecked": "2026-11-10"
  },
  "Hermes Agent": {
-  "contentChecked": "2026-12-05",
+  "contentChecked": "2026-12-08",
   "name": "Hermes Agent",
   "vendor": "Nous Research",
   "cat": {
@@ -922,8 +928,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-09",
-  "contentChecked": "2026-12-08"
+  "plansChecked": "2026-11-09"
  },
  "Odysseus": {
   "name": "Odysseus",
@@ -1912,7 +1917,7 @@
    "docs": "https://kling.ai/document-api/quickStart/productIntroduction/overview",
    "code": null
   },
-  "contentChecked": "2026-09-29"
+  "contentChecked": "2026-12-19"
  },
  "Seedance 2.5": {
   "name": "Seedance 2.5",
@@ -2095,7 +2100,7 @@
    "api"
   ],
   "plansChecked": "2026-11-09",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-19"
  },
  "ElevenLabs Eleven v3": {
   "name": "ElevenLabs Eleven v3",
@@ -2347,7 +2352,7 @@
    "api"
   ],
   "plansChecked": "2026-11-09",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-19"
  },
  "Anarlog": {
   "name": "Anarlog",
@@ -2969,7 +2974,7 @@
    "abo"
   ],
   "plansChecked": "2026-11-02",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-19"
  },
  "Step 5 Preview": {
   "name": "Step 5 Preview",
@@ -3048,7 +3053,7 @@
    },
    "checked": "2026-10-06"
   },
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-19"
  },
  "K2 Horizon 375B A23B": {
   "name": "K2 Horizon 375B A23B",
@@ -3089,7 +3094,7 @@
    },
    "checked": "2026-10-06"
   },
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-19"
  },
  "Anthropic Agent Skills": {
   "name": "Anthropic Agent Skills",
@@ -3186,15 +3191,17 @@
    "de": "Kostenlos, Textdatei (MIT) · Suche und Installation laufen über die Skills-CLI (Node.js 22.20 oder neuer)",
    "en": "Free, a text file (MIT) · search and install go through the Skills CLI (Node.js 22.20 or later)"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://www.skills.sh/vercel-labs/skills/find-skills",
    "code": "https://github.com/vercel-labs/skills/tree/main/skills/find-skills"
   },
   "plansChecked": "2026-12-03",
   "contentChecked": "2026-12-03"
- }
-,
+ },
  "Model Context Protocol": {
   "name": "Model Context Protocol",
   "vendor": "Linux Foundation",
@@ -3541,7 +3548,7 @@
    "docs": "https://docs.pencil.dev/",
    "code": null
   },
-  "contentChecked": "2026-10-17"
+  "contentChecked": "2026-12-19"
  },
  "Penpot": {
   "name": "Penpot",
@@ -3701,7 +3708,7 @@
   "contentChecked": "2026-11-10"
  },
  "v0": {
-  "contentChecked": "2026-12-05",
+  "contentChecked": "2026-12-08",
   "name": "v0",
   "vendor": "Vercel",
   "cat": {
@@ -3723,8 +3730,7 @@
    "docs": "https://v0.app/docs/",
    "code": null
   },
-  "icon": "v0",
-  "contentChecked": "2026-12-08"
+  "icon": "v0"
  },
  "Lovable": {
   "name": "Lovable",
@@ -3772,8 +3778,7 @@
    "home": "https://bolt.new/",
    "docs": "https://support.bolt.new/",
    "code": "https://github.com/stackblitz-labs/bolt.diy"
-  },
-  "contentChecked": "2026-12-05"
+  }
  },
  "Onlook": {
   "name": "Onlook",
@@ -3859,7 +3864,7 @@
    "api"
   ],
   "plansChecked": "2026-12-10",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-19"
  },
  "Uizard": {
   "name": "Uizard",
@@ -4248,8 +4253,8 @@
   "open": true,
   "free": true,
   "blurb": {
-   "de": "Websuche ohne eigenen Schlüssel bei einem Suchdienst: SearXNG ist eine Metasuche, die eine Anfrage an viele Suchdienste gleichzeitig weitergibt und die Treffer bündelt — die Dokumentation nennt bis zu 264 davon. Nutzer werden dabei nicht verfolgt und nicht profiliert. Für den Agenten ist die Suchschnittstelle der entscheidende Teil: Ein Aufruf von /search mit der Frage als Parameter q liefert die Treffer, auf Wunsch als JSON, CSV oder RSS statt als Webseite. Damit bekommt der Agent aktuelle Fundstellen zum Weiterlesen, statt nur auf seinen Trainingsstand zurückzufallen. Öffentliche Instanzen stehen auf searx.space; wer niemandem vertrauen will, betreibt eine eigene, etwa als Docker-Container. Open Source unter AGPL-3.0.",
-   "en": "Web search without your own key at a search provider: SearXNG is a metasearch engine that forwards one query to many search services at once and bundles the results — the documentation names up to 264 of them. Users are neither tracked nor profiled. For an agent the search interface is the decisive part: a call to /search with the question as parameter q returns the results, on request as JSON, CSV or RSS instead of a web page. That gives the agent current findings to read on from, instead of falling back on its training cut-off. Public instances are listed at searx.space; if you trust no one, you run your own, for instance as a Docker container. Open source under AGPL-3.0."
+   "de": "Websuche ohne eigenen Schlüssel bei einem Suchdienst: SearXNG ist eine Metasuche, die eine Anfrage an viele Suchdienste gleichzeitig weitergibt und die Treffer bündelt — die Dokumentation nennt bis zu 261 davon. Nutzer werden dabei nicht verfolgt und nicht profiliert. Für den Agenten ist die Suchschnittstelle der entscheidende Teil: Ein Aufruf von /search mit der Frage als Parameter q liefert die Treffer, auf Wunsch als JSON, CSV oder RSS statt als Webseite. Damit bekommt der Agent aktuelle Fundstellen zum Weiterlesen, statt nur auf seinen Trainingsstand zurückzufallen. Öffentliche Instanzen stehen auf searx.space; wer niemandem vertrauen will, betreibt eine eigene, etwa als Docker-Container. Open Source unter AGPL-3.0.",
+   "en": "Web search without your own key at a search provider: SearXNG is a metasearch engine that forwards one query to many search services at once and bundles the results — the documentation names up to 261 of them. Users are neither tracked nor profiled. For an agent the search interface is the decisive part: a call to /search with the question as parameter q returns the results, on request as JSON, CSV or RSS instead of a web page. That gives the agent current findings to read on from, instead of falling back on its training cut-off. Public instances are listed at searx.space; if you trust no one, you run your own, for instance as a Docker container. Open source under AGPL-3.0."
   },
   "tip": {
    "de": "Der Haken steht in der eigenen Anleitung: Maschinenlesbare Formate sind standardmäßig abgeschaltet — in settings.yml steht unter search: nur formats: [html]. Wer JSON will, muss es dort erst freischalten, sonst antwortet die Schnittstelle mit 403; viele öffentliche Instanzen lassen es deshalb aus. Für den Agenten heißt das meist: eigene Instanz per Docker oder Podman, und das will Grundwissen über Container. Wer das nicht betreiben will, ist mit dem gehosteten Tavily-Schlüssel aus Baustein 04 schneller am Ziel. Und eine Metasuche ist nur so gut wie die Suchdienste dahinter — sie ersetzt nicht das Prüfen der Quelle.",
@@ -4265,7 +4270,7 @@
    "en": "Free, open source (AGPL-3.0); your own instance on your own hardware or server"
   },
   "plansChecked": "2026-11-16",
-  "contentChecked": "2026-10-17"
+  "contentChecked": "2026-12-19"
  },
  "Zotero": {
   "name": "Zotero",
@@ -4561,7 +4566,7 @@
    "docs": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin"
   },
   "icon": "deepseek",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-19"
  },
  "Hostinger": {
   "name": "Hostinger",
@@ -4945,7 +4950,7 @@
   "links": {
    "home": "https://groq.com"
   },
-  "contentChecked": "2026-10-17"
+  "contentChecked": "2026-12-19"
  },
  "RunPod": {
   "name": "RunPod",
@@ -5102,7 +5107,7 @@
    "home": "https://modal.com"
   },
   "plansChecked": "2026-11-30",
-  "contentChecked": "2026-10-17"
+  "contentChecked": "2026-12-19"
  },
  "Replicate": {
   "name": "Replicate",
@@ -5134,7 +5139,7 @@
    "home": "https://replicate.com"
   },
   "plansChecked": "2026-12-07",
-  "contentChecked": "2026-10-17"
+  "contentChecked": "2026-12-19"
  },
  "OpenRouter": {
   "name": "OpenRouter",
@@ -5211,8 +5216,8 @@
   "open": true,
   "free": true,
   "blurb": {
-   "de": "„Ein Agent, den man laufen lässt“: gebaut für lange, unbeaufsichtigte Sessions — mit Prefix-Cache-Stabilität als Konstruktionsprinzip, damit auch Runde 200 noch günstig ist. Eine Engine, vier Oberflächen: Terminal, Desktop, Browser, Editor. DeepSeek ist Voreinstellung, jedes OpenAI-kompatible Ziel ein Konfigurationseintrag. Community-Bau, kein offizielles DeepSeek-Produkt.",
-   "en": "“A coding agent you can leave running”: built for long unattended sessions — prefix-cache stability as the construction principle, so round 200 is still cheap. One engine, four surfaces: terminal, desktop, browser, editor. DeepSeek ships as a preset; any OpenAI-compatible endpoint is a config entry. Community build, not an official DeepSeek product."
+   "de": "„Ein Agent, den man laufen lässt“: gebaut für lange, unbeaufsichtigte Sessions — mit Prefix-Cache-Stabilität als Konstruktionsprinzip, damit auch Runde 200 noch günstig ist. Eine Engine, vier Oberflächen: Terminal, Desktop, Browser, Editor. DeepSeek ist Voreinstellung, jedes OpenAI-kompatible Ziel ein Konfigurationseintrag. Community-Bau, kein offizielles DeepSeek-Produkt. Der Haken: Laut README wird das Projekt seit dem 12. November 2026 nicht mehr gepflegt, v2.61.0 ist die letzte Version.",
+   "en": "“A coding agent you can leave running”: built for long unattended sessions — prefix-cache stability as the construction principle, so round 200 is still cheap. One engine, four surfaces: terminal, desktop, browser, editor. DeepSeek ships as a preset; any OpenAI-compatible endpoint is a config entry. Community build, not an official DeepSeek product. The catch: the README states the project is no longer maintained as of 12 November 2026, with v2.61.0 as the final release."
   },
   "tip": {
    "de": "MIT und kostenlos; die Modellschlüssel bringst du mit. Plan-Modus, Rechte, Sandbox und Prüfpunkte je Runde machen das lange Laufen weniger mutig.",
@@ -5231,7 +5236,7 @@
   ],
   "plansChecked": "2026-11-09",
   "icon": "deepseek",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-19"
  },
  "archify": {
   "name": "archify",
@@ -5259,7 +5264,10 @@
    "de": "Kostenlos (Apache 2.0)",
    "en": "Free (Apache 2.0)"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "plansChecked": "2026-12-10",
   "contentChecked": "2026-10-20"
  },
@@ -5359,7 +5367,7 @@
    "api"
   ],
   "plansChecked": "2026-12-07",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-19"
  },
  "customer-research": {
   "name": "customer-research",
@@ -5518,7 +5526,10 @@
    "de": "Kostenlos (MIT)",
    "en": "Free (MIT)"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "plansChecked": "2026-11-05",
   "contentChecked": "2026-10-24"
  },
@@ -5695,7 +5706,7 @@
    "api"
   ],
   "plansChecked": "2026-11-09",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-19"
  },
  "Pi": {
   "name": "Pi",
@@ -5830,7 +5841,7 @@
    "api"
   ],
   "plansChecked": "2026-11-19",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-19"
  },
  "grill-with-docs": {
   "name": "grill-with-docs",
@@ -6056,7 +6067,10 @@
    "de": "Kostenlos (Apache-2.0)",
    "en": "Free (Apache-2.0)"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "plansChecked": "2026-11-19",
   "contentChecked": "2026-10-24"
  },
@@ -6264,7 +6278,10 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/coleam00/excalidraw-diagram-skill"
   },
@@ -6293,7 +6310,10 @@
    "de": "Kostenlos, Open Source",
    "en": "Free, open source"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/teng-lin/notebooklm-py"
   },
@@ -6321,7 +6341,10 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
    "docs": "https://www.remotion.dev/docs/agents/skills"
@@ -6429,7 +6452,10 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/obsidianmd/obsidian-skills"
   },
@@ -6554,7 +6580,10 @@
    "de": "Kostenlos, Textdatei (MIT)",
    "en": "Free, a text file (MIT)"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/blader/humanizer",
    "docs": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing"
@@ -6584,7 +6613,10 @@
    "de": "Kostenlos, Textdatei (MIT)",
    "en": "Free, a text file (MIT)"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/LOGIN-TB/claude-skills",
    "docs": "https://de.wikipedia.org/wiki/Wikipedia:Anzeichen_f%C3%BCr_KI-generierte_Inhalte"
@@ -7401,7 +7433,7 @@
    ]
   },
   "plansChecked": "2026-12-04",
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-19"
  },
  "Nod": {
   "name": "Nod",

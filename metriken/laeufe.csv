@@ -236,3 +236,15 @@ datum,lauf,agent,modell,input,output,cache_write,cache_read,kosten_usd,turns,dau
 2026-12-12,Inhaltsrotation,claude-abo,claude-sonnet-5-5,30,12697,50856,688161,0.4299,42,115,49024570094,https://github.com/Doebele/agents/actions/runs/49024570094
 2026-12-12,Weekly upkeep (Kimi),kimi,,,,,,,,177,49038797930,https://github.com/Doebele/agents/actions/runs/49038797930
 2026-12-12,Weekly upkeep (Z.AI),zai,,,,,,,,515,48907125005,https://github.com/Doebele/agents/actions/runs/48907125005
+2026-12-13,Weekly upkeep (Kimi),kimi,,,,,,,,280,49175605135,https://github.com/Doebele/agents/actions/runs/49175605135
+2026-12-15,AA-Modelle (Top 10),claude-abo,claude-sonnet-5-5,14,2182,27375,200717,0.1571,7,37,49481183659,https://github.com/Doebele/agents/actions/runs/49481183659
+2026-12-15,AA-Modelle (Top 10),kimi,,,,,,,,,49481183659,https://github.com/Doebele/agents/actions/runs/49481183659
+2026-12-15,Weekly upkeep (Z.AI),zai,,,,,,,,,49458167038,https://github.com/Doebele/agents/actions/runs/49458167038
+2026-12-16,Inhaltsrotation,claude,,,,,,,,,49691862023,https://github.com/Doebele/agents/actions/runs/49691862023
+2026-12-16,Weekly upkeep (Kimi),kimi,,,,,,,,,49867569693,https://github.com/Doebele/agents/actions/runs/49867569693
+2026-12-16,Weekly upkeep (Kimi),kimi,,,,,,,,,49706199168,https://github.com/Doebele/agents/actions/runs/49706199168
+2026-12-17,AA-Modelle (Top 10),kimi,,,,,,,,214,50093077030,https://github.com/Doebele/agents/actions/runs/50093077030
+2026-12-17,Weekly upkeep,claude-abo,claude-sonnet-5-5,30,5469,33973,570155,0.2480,15,51,50075942722,https://github.com/Doebele/agents/actions/runs/50075942722
+2026-12-18,Weekly upkeep (Z.AI),zai,,,,,,,,,50311013475,https://github.com/Doebele/agents/actions/runs/50311013475
+2026-12-19,Inhaltsrotation,claude-abo,claude-sonnet-5-5,20,8216,50328,415307,0.3566,37,82,50478278988,https://github.com/Doebele/agents/actions/runs/50478278988
+2026-12-19,Weekly upkeep (Kimi),kimi,,,,,,,,180,50492697482,https://github.com/Doebele/agents/actions/runs/50492697482

@@ -7547,5 +7547,35 @@
   },
   "plansChecked": "2026-12-13",
   "contentChecked": "2026-12-13"
+ },
+ "Gemini Agent": {
+  "name": "Gemini Agent",
+  "vendor": "Google",
+  "cat": {
+   "de": "Agent Harness · Baustein 02",
+   "en": "Agent harness · Block 02"
+  },
+  "accent": "var(--ember)",
+  "open": false,
+  "free": true,
+  "blurb": {
+   "de": "Googles persönlicher Agent, der in der Gemini-App als eigener Punkt „Agent“ in der Seitenleiste sitzt: ein fortlaufendes Gespräch, in dem kurze Fragen, laufende Pläne und Aufgaben im Hintergrund zusammenliegen. Du übergibst mehrere Aufträge auf einmal — Details aus Mails in den Kalender übernehmen, Antworten in Gmail entwerfen, Preise vergleichen — und Gemini arbeitet sie in Gmail, Google Kalender, Drive und im Web ab, während du weiterschreibst. Morgens gibt es eine kurze Übersicht aus Kalender und Postfach; tagsüber meldet sich der Agent nur, wenn etwas Wichtiges ansteht. Bevor es etwas sendet, einen Termin ändert, bucht oder bezahlt, fragt es um dein Einverständnis. Das Modell wählt Gemini selbst aus, eine eigene Wahl gibt es in diesem Chat nicht.",
+   "en": "Google's personal agent, sitting in the Gemini app as its own “Agent” entry in the sidebar: one ongoing conversation where quick questions, running plans and background tasks live together. You hand over several jobs at once — move details from emails onto your calendar, draft replies in Gmail, compare prices — and Gemini works through them in Gmail, Google Calendar, Drive and on the web while you keep chatting. In the morning you get a short rundown from your calendar and inbox; during the day the agent speaks up only when something matters. Before it sends anything, edits a calendar event, books or pays, it asks for your go-ahead. Gemini picks the model itself; there is no model choice in this chat."
+  },
+  "tip": {
+   "de": "Der Haken ist die Landkarte: Laut Google-Hilfe ist der Agent vorerst nur in den USA, Kanada, Australien und Südkorea verfügbar — ab 18, mit persönlichem Google-Konto; mit Arbeits-, Schul- oder betreuten Konten geht es nicht. Einschalten musst du ihn selbst: „Agent“ in der Seitenleiste anklicken, dann Aufgaben in Gemini und die Verbindung zu Google Workspace freigeben; ohne die Verbindung bleibt das Gespräch schreibgeschützt. Bei den Freigaben aufpassen: „Immer erlauben“ gilt auch für alle anderen Aufgaben-Threads.",
+   "en": "The catch is the map: according to Google's help the agent is available only in the US, Canada, Australia and South Korea for now — 18 or over, with a personal Google Account; work, school or supervised accounts cannot use it. You switch it on yourself: click “Agent” in the sidebar, then turn on tasks in Gemini and connect Google Workspace; without that connection the conversation stays read-only. Watch the permission prompts: “Always allow” applies to your other task threads as well."
+  },
+  "icon": "google",
+  "links": {
+   "home": "https://gemini.google/overview/agent/",
+   "docs": "https://support.google.com/gemini/answer/19051148"
+  },
+  "plans": {
+   "de": "Kostenlos · Google weist auf Limits hin („Subscription may apply“); für welche Funktionen ein Abo nötig ist, sagt die Seite nicht",
+   "en": "Free · Google points to limits (“Subscription may apply”); the page does not say which features need a subscription"
+  },
+  "plansChecked": "2026-12-21",
+  "contentChecked": "2026-12-21"
  }
 }

@@ -408,6 +408,14 @@
        "en": "cloud · autonomous"
       },
       "k": "Manus"
+     },
+     {
+      "n": "Gemini Agent",
+      "v": {
+       "de": "Google · persönlicher Agent",
+       "en": "Google · personal agent"
+      },
+      "k": "Gemini Agent"
      }
     ]
    },

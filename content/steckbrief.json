@@ -514,7 +514,7 @@
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-21",
   "contentChecked": "2026-10-20"
  },
  "ChatGPT": {
@@ -548,7 +548,7 @@
    "code": null
   },
   "contentChecked": "2026-11-10",
-  "plansChecked": "2026-10-08"
+  "plansChecked": "2026-12-21"
  },
  "OpenAI Codex": {
   "name": "Codex",
@@ -990,7 +990,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-21",
   "contentChecked": "2026-11-21"
  },
  "LangGraph": {
@@ -1246,13 +1246,13 @@
    "checked": "2026-10-06"
   },
   "plans": {
-   "de": "Open-Weight (Apache 2.0), kostenlos selbst hostbar · über Alibabas Model Studio nach Verbrauch, Region Singapur je 1M Token: qwen3.8-flash 0,15 $/0,47 $ · qwen3.6-flash 0,25 $/1,50 $ · qwen3.6-plus 0,50 $/3 $ · lange Prompts kosten mehr · 1 Mio. Token gratis, 90 Tage ab Freischaltung (nur qwen3.8-flash und qwen3.8-max, nur Region Singapur; qwen3.6 hat kein Gratiskontingent)",
-   "en": "Open-weight (Apache 2.0), free to self-host · usage-based through Alibaba's Model Studio, Singapore region per 1M tokens: qwen3.8-flash $0.15/$0.47 · qwen3.6-flash $0.25/$1.50 · qwen3.6-plus $0.50/$3 · long prompts cost more · 1M tokens free for 90 days from activation (qwen3.8-flash and qwen3.8-max only, Singapore region only; qwen3.6 has no free quota)"
+   "de": "Open-Weight (Apache 2.0), kostenlos selbst hostbar · über Alibabas Model Studio nach Verbrauch, Region Singapur je 1M Token: qwen3.8-flash 0,15 $/0,47 $ · qwen3.6-flash 0,25 $/1,50 $ (ab 256k Token 1 $/4 $) · qwen3.6-plus 0,50 $/3 $ · lange Prompts kosten mehr · 1 Mio. Token gratis, 90 Tage ab Freischaltung (qwen3.8-flash und qwen3.6-flash, Region Singapur; qwen3.6-plus hat kein Gratiskontingent)",
+   "en": "Open-weight (Apache 2.0), free to self-host · usage-based through Alibaba's Model Studio, Singapore region per 1M tokens: qwen3.8-flash $0.15/$0.47 · qwen3.6-flash $0.25/$1.50 (past 256k tokens $1/$4) · qwen3.6-plus $0.50/$3 · long prompts cost more · 1M tokens free for 90 days from activation (qwen3.8-flash and qwen3.6-flash, Singapore region; qwen3.6-plus has no free quota)"
   },
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-21",
   "contentChecked": "2026-10-06"
  },
  "gpt-oss": {
@@ -2030,7 +2030,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-21",
   "plansJahr": {
    "de": "Plus 25 $/Mo. (300 $/Jahr) · Pro 75 $/Mo. (900 $/Jahr) · Ultra 250 $/Mo. (3.000 $/Jahr)",
    "en": "Plus $25/mo ($300/yr) · Pro $75/mo ($900/yr) · Ultra $250/mo ($3,000/yr)"
@@ -2304,17 +2304,17 @@
   },
   "free": true,
   "plans": {
-   "de": "Lokales Diktieren kostenlos, Open Source (MIT) · Free 0 $ (2.000 Wörter/Woche, 5 h Meetings/Mo.) · Pro 8 $/Nutzer/Mo. · Business 16 $/Nutzer/Mo. · Enterprise auf Anfrage",
-   "en": "Local dictation free, open source (MIT) · Free $0 (2,000 words/week, 5 h of meetings/mo) · Pro $8/user/mo · Business $16/user/mo · Enterprise on request"
+   "de": "Lokales Diktieren kostenlos, Open Source (MIT) · Free 0 $ (2.000 Wörter/Woche, 5 h Meetings/Mo.) · Pro 8 $/Nutzer/Mo. · Business 16 $/Nutzer/Mo. · Enterprise 24 $/Nutzer/Mo.",
+   "en": "Local dictation free, open source (MIT) · Free $0 (2,000 words/week, 5 h of meetings/mo) · Pro $8/user/mo · Business $16/user/mo · Enterprise $24/user/mo"
   },
   "plansJahr": {
-   "de": "Lokales Diktieren kostenlos, Open Source (MIT) · Free 0 $ (2.000 Wörter/Woche, 5 h Meetings/Mo.) · Pro 6,67 $/Nutzer/Mo. (80 $/Jahr) · Business 13,33 $/Nutzer/Mo. (160 $/Jahr) · Enterprise auf Anfrage",
-   "en": "Local dictation free, open source (MIT) · Free $0 (2,000 words/week, 5 h of meetings/mo) · Pro $6.67/user/mo ($80/year) · Business $13.33/user/mo ($160/year) · Enterprise on request"
+   "de": "Lokales Diktieren kostenlos, Open Source (MIT) · Free 0 $ (2.000 Wörter/Woche, 5 h Meetings/Mo.) · Pro 6,67 $/Nutzer/Mo. (80 $/Jahr) · Business 13,33 $/Nutzer/Mo. (160 $/Jahr) · Enterprise 20 $/Nutzer/Mo. (240 $/Jahr)",
+   "en": "Local dictation free, open source (MIT) · Free $0 (2,000 words/week, 5 h of meetings/mo) · Pro $6.67/user/mo ($80/year) · Business $13.33/user/mo ($160/year) · Enterprise $20/user/mo ($240/year)"
   },
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-21",
   "contentChecked": "2026-10-24"
  },
  "FreeFlow": {
@@ -2562,7 +2562,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-21",
   "contentChecked": "2026-10-06"
  },
  "Grok 4.7": {
@@ -2968,7 +2968,7 @@
    "api",
    "abo"
   ],
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-21",
   "contentChecked": "2026-10-13"
  },
  "Step 5 Preview": {
@@ -6021,13 +6021,13 @@
    "code": "https://github.com/garrytan/gbrain"
   },
   "plans": {
-   "de": "Kostenlos (MIT) · lokale PGLite oder eigenes Postgres",
-   "en": "Free (MIT) · local PGLite or your own Postgres"
+   "de": "Selbst betrieben kostenlos (MIT) · lokale PGLite oder eigenes Postgres · gehostet bei gbrain.io: Personal 49 $/Mo. (1 Person), Team 199 $/Mo. (Pauschale für bis zu 10 Personen) · Enterprise auf Anfrage",
+   "en": "Self-hosted free (MIT) · local PGLite or your own Postgres · hosted at gbrain.io: Personal $49/mo (1 person), Team $199/mo (flat rate for up to 10 people) · Enterprise on request"
   },
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-10-29",
+  "plansChecked": "2026-12-21",
   "contentChecked": "2026-10-24"
  },
  "BRAIN.md": {
@@ -6154,10 +6154,10 @@
    "api"
   ],
   "plans": {
-   "de": "API 0,042 $ je 1M Eingabe-Tokens (42 $ je Milliarde) · Ausgabe-Tokens werden nicht berechnet · Ratengrenzen 250.000 Tokens/s und 1.200 Anfragen/Min., werden derzeit dynamisch angepasst · höhere Grenzen über Custom- und Enterprise-Pläne",
-   "en": "API $0.042 per 1M input tokens ($42 per billion) · output tokens are not billed · rate limits of 250,000 tokens/s and 1,200 requests/min, currently adjusted dynamically · higher limits via custom and enterprise plans"
+   "de": "API 0,042 $ je 1M Eingabe-Tokens (42 $ je Milliarde) · Ausgabe-Tokens werden nicht berechnet · Ratengrenzen 250.000 Tokens/s und 1.200 Anfragen/Min., werden derzeit dynamisch angepasst · höhere Grenzen über Custom- und Enterprise-Pläne · Aktion: 50 % Rabatt auf Eingabe-Tokens, nur jev-1.16.0, bis 31.12.2026",
+   "en": "API $0.042 per 1M input tokens ($42 per billion) · output tokens are not billed · rate limits of 250,000 tokens/s and 1,200 requests/min, currently adjusted dynamically · higher limits via custom and enterprise plans · promotion: 50% off input tokens, jev-1.16.0 only, through 31 Dec 2026"
   },
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-21",
   "contentChecked": "2026-11-21"
  },
  "Statista Connect": {
@@ -7297,7 +7297,7 @@
     }
    ]
   },
-  "plansChecked": "2026-10-26",
+  "plansChecked": "2026-12-21",
   "contentChecked": "2026-11-03"
  },
  "OpenClaw": {

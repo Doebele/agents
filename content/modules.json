@@ -1,1995 +1,2003 @@
 [
- {
-  "id": "llm",
-  "n": "01",
-  "name": {
-   "de": "Sprachmodell",
-   "en": "Language model"
-  },
-  "tag": {
-   "de": "Der Denker",
-   "en": "The thinker"
-  },
-  "color": "var(--cyan)",
-  "glyph": "M8 10L12 10L16 10 M8 14L10 14L12 14 M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 13.8214 2.48697 15.5291 3.33782 17L2.5 21.5L7 20.6622C8.47087 21.513 10.1786 22 12 22Z",
-  "lede": {
-   "de": "Das LLM versteht die Anfrage, plant die Schritte und formuliert Antworten. Ohne Werkzeuge verändert es nichts. Es denkt nur.",
-   "en": "The LLM understands the request, plans the steps, and formulates answers. Without tools it changes nothing. It only thinks."
-  },
-  "groups": [
-   {
-    "label": {
-     "de": "Frontier · nur API (closed)",
-     "en": "Frontier · API only (closed)"
+  {
+    "id": "llm",
+    "n": "01",
+    "name": {
+      "de": "Sprachmodell",
+      "en": "Language model"
     },
-    "items": [
-     {
-      "n": "GPT-6.2 Astra / 6.2 Sol",
-      "v": "OpenAI",
-      "k": "GPT-6.2 Astra / 6.2 Sol"
-     },
-     {
-      "n": "Claude Opus 5.5 / Sonnet 5.5",
-      "v": "Anthropic",
-      "k": "Claude Opus 5.5 / Sonnet 5.5"
-     },
-     {
-      "n": "Claude Fable 5.2",
-      "v": "Anthropic",
-      "k": "Claude Fable 5.1"
-     },
-     {
-      "n": "Gemini 4 Carbon",
-      "v": "Google",
-      "k": "Gemini 3.1 Pro / 3.8 Flash"
-     },
-     {
-      "n": "Grok 4.7",
-      "v": "SpaceXAI",
-      "k": "Grok 4.7"
-     },
-     {
-      "n": "Qwen3.8-Max",
-      "v": "Alibaba",
-      "k": "Qwen3.8-Max"
-     },
-     {
-      "n": "Muse Spark 1.3",
-      "v": "Meta",
-      "k": "Muse Spark 1.3"
-     },
-     {
-      "n": "Step 5 Preview",
-      "v": "StepFun",
-      "k": "Step 5 Preview"
-     }
-    ]
-   },
-   {
-    "label": {
-     "de": "Offene Gewichte (open-weight)",
-     "en": "Open weights (open-weight)"
+    "tag": {
+      "de": "Der Denker",
+      "en": "The thinker"
     },
-    "items": [
-     {
-      "n": "Kimi K3",
-      "v": "Moonshot AI",
-      "k": "Kimi K3"
-     },
-     {
-      "n": "DeepSeek V4",
-      "v": "DeepSeek",
-      "k": "DeepSeek V4"
-     },
-     {
-      "n": "GLM-5.3",
-      "v": "Z.AI",
-      "k": "GLM-5.3"
-     },
-     {
-      "n": "Qwen 3.6 / 3.8",
-      "v": "Alibaba",
-      "k": "Qwen 3.6 / 3.8"
-     },
-     {
-      "n": "gpt-oss",
-      "v": "OpenAI",
-      "k": "gpt-oss"
-     },
-     {
-      "n": "Mistral Large 3",
-      "v": "Mistral AI",
-      "k": "Mistral Large 3"
-     },
-     {
-      "n": "Llama 4",
-      "v": "Meta",
-      "k": "Llama 4"
-     },
-     {
-      "n": "Ornith 1.5",
-      "v": "Open",
-      "k": "Ornith 1.5"
-     },
-     {
-      "n": "MiMo-V2.6-Pro",
-      "v": "Xiaomi",
-      "k": "MiMo-V2.6-Pro"
-     },
-     {
-      "n": "Motif 3",
-      "v": "Motif Technologies",
-      "k": "Motif 3"
-     },
-     {
-      "n": "K2 Horizon 375B A23B",
-      "v": "Institute of Foundation Models",
-      "k": "K2 Horizon 375B A23B"
-     }
-    ]
-   },
-   {
-    "label": {
-     "de": "Lokal betreiben",
-     "en": "Run locally"
+    "color": "var(--cyan)",
+    "glyph": "M8 10L12 10L16 10 M8 14L10 14L12 14 M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 13.8214 2.48697 15.5291 3.33782 17L2.5 21.5L7 20.6622C8.47087 21.513 10.1786 22 12 22Z",
+    "lede": {
+      "de": "Das LLM versteht die Anfrage, plant die Schritte und formuliert Antworten. Ohne Werkzeuge verändert es nichts. Es denkt nur.",
+      "en": "The LLM understands the request, plans the steps, and formulates answers. Without tools it changes nothing. It only thinks."
     },
-    "items": [
-     {
-      "n": "LM Studio",
-      "v": "GUI",
-      "k": "LM Studio"
-     },
-     {
-      "n": "Ollama",
-      "v": {
-       "de": "CLI/Server",
-       "en": "CLI/server"
+    "groups": [
+      {
+        "label": {
+          "de": "Frontier · nur API (closed)",
+          "en": "Frontier · API only (closed)"
+        },
+        "items": [
+          {
+            "n": "GPT-6.2 Astra / 6.2 Sol",
+            "v": "OpenAI",
+            "k": "GPT-6.2 Astra / 6.2 Sol"
+          },
+          {
+            "n": "Claude Opus 5.5 / Sonnet 5.5",
+            "v": "Anthropic",
+            "k": "Claude Opus 5.5 / Sonnet 5.5"
+          },
+          {
+            "n": "Claude Fable 5.2",
+            "v": "Anthropic",
+            "k": "Claude Fable 5.1"
+          },
+          {
+            "n": "Gemini 4 Carbon",
+            "v": "Google",
+            "k": "Gemini 3.1 Pro / 3.8 Flash"
+          },
+          {
+            "n": "Grok 4.7",
+            "v": "SpaceXAI",
+            "k": "Grok 4.7"
+          },
+          {
+            "n": "Qwen3.8-Max",
+            "v": "Alibaba",
+            "k": "Qwen3.8-Max"
+          },
+          {
+            "n": "Muse Spark 1.3",
+            "v": "Meta",
+            "k": "Muse Spark 1.3"
+          },
+          {
+            "n": "Step 5 Preview",
+            "v": "StepFun",
+            "k": "Step 5 Preview"
+          }
+        ]
       },
-      "k": "Ollama"
-     },
-     {
-      "n": "llama.cpp",
-      "v": {
-       "de": "Basis",
-       "en": "Core"
+      {
+        "label": {
+          "de": "Offene Gewichte (open-weight)",
+          "en": "Open weights (open-weight)"
+        },
+        "items": [
+          {
+            "n": "Kimi K3",
+            "v": "Moonshot AI",
+            "k": "Kimi K3"
+          },
+          {
+            "n": "DeepSeek V4",
+            "v": "DeepSeek",
+            "k": "DeepSeek V4"
+          },
+          {
+            "n": "GLM-5.3",
+            "v": "Z.AI",
+            "k": "GLM-5.3"
+          },
+          {
+            "n": "Qwen 3.6 / 3.8",
+            "v": "Alibaba",
+            "k": "Qwen 3.6 / 3.8"
+          },
+          {
+            "n": "gpt-oss",
+            "v": "OpenAI",
+            "k": "gpt-oss"
+          },
+          {
+            "n": "Mistral Large 3",
+            "v": "Mistral AI",
+            "k": "Mistral Large 3"
+          },
+          {
+            "n": "Llama 4",
+            "v": "Meta",
+            "k": "Llama 4"
+          },
+          {
+            "n": "Ornith 1.5",
+            "v": "Open",
+            "k": "Ornith 1.5"
+          },
+          {
+            "n": "MiMo-V2.6-Pro",
+            "v": "Xiaomi",
+            "k": "MiMo-V2.6-Pro"
+          },
+          {
+            "n": "Motif 3",
+            "v": "Motif Technologies",
+            "k": "Motif 3"
+          },
+          {
+            "n": "K2 Horizon 375B A23B",
+            "v": "Institute of Foundation Models",
+            "k": "K2 Horizon 375B A23B"
+          }
+        ]
       },
-      "k": "llama.cpp"
-     },
-     {
-      "n": "vLLM",
-      "v": "Serving",
-      "k": "vLLM"
-     },
-     {
-      "n": "SGLang",
-      "v": "Serving",
-      "k": "SGLang"
-     },
-     {
-      "n": "AnythingLLM",
-      "v": {
-       "de": "Dokumente · lokal",
-       "en": "Documents · local"
+      {
+        "label": {
+          "de": "Lokal betreiben",
+          "en": "Run locally"
+        },
+        "items": [
+          {
+            "n": "LM Studio",
+            "v": "GUI",
+            "k": "LM Studio"
+          },
+          {
+            "n": "Ollama",
+            "v": {
+              "de": "CLI/Server",
+              "en": "CLI/server"
+            },
+            "k": "Ollama"
+          },
+          {
+            "n": "llama.cpp",
+            "v": {
+              "de": "Basis",
+              "en": "Core"
+            },
+            "k": "llama.cpp"
+          },
+          {
+            "n": "vLLM",
+            "v": "Serving",
+            "k": "vLLM"
+          },
+          {
+            "n": "SGLang",
+            "v": "Serving",
+            "k": "SGLang"
+          },
+          {
+            "n": "AnythingLLM",
+            "v": {
+              "de": "Dokumente · lokal",
+              "en": "Documents · local"
+            },
+            "k": "AnythingLLM"
+          },
+          {
+            "n": "Open WebUI",
+            "v": {
+              "de": "Oberfläche",
+              "en": "Interface"
+            },
+            "k": "Open WebUI"
+          }
+        ]
       },
-      "k": "AnythingLLM"
-     },
-     {
-      "n": "Open WebUI",
-      "v": {
-       "de": "Oberfläche",
-       "en": "Interface"
+      {
+        "label": {
+          "de": "Entscheidungsmodelle · nur API",
+          "en": "Decision models · API only"
+        },
+        "items": [
+          {
+            "n": "Jev",
+            "v": "TypeSafe AI",
+            "k": "Jev"
+          }
+        ]
+      }
+    ],
+    "insight": {
+      "text": {
+        "de": "<b>2026</b> laufen offene Modelle erstmals fast auf Frontier-Niveau. Die Wahl: <b>Kontrolle</b> oder <b>Bequemlichkeit</b>.",
+        "en": "In <b>2026</b>, open models reach near-frontier quality for the first time. The choice: <b>control</b> or <b>convenience</b>."
       },
-      "k": "Open WebUI"
-     }
-    ]
-   },
-   {
-    "label": {
-     "de": "Entscheidungsmodelle · nur API",
-     "en": "Decision models · API only"
+      "warn": false
     },
-    "items": [
-     {
-      "n": "Jev",
-      "v": "TypeSafe AI",
-      "k": "Jev"
-     }
-    ]
-   }
-  ],
-  "insight": {
-   "text": {
-    "de": "<b>2026</b> laufen offene Modelle erstmals fast auf Frontier-Niveau. Die Wahl: <b>Kontrolle</b> oder <b>Bequemlichkeit</b>.",
-    "en": "In <b>2026</b>, open models reach near-frontier quality for the first time. The choice: <b>control</b> or <b>convenience</b>."
-   },
-   "warn": false
+    "note": {
+      "de": "Ein Abo kauft Kontingente, ein API-Schluessel zahlt pro Nutzung. App-Abos gelten meist nur im eigenen Programm des Anbieters; Coding-Abos wie Kimi For Coding und GLM Coding Plan reisen im Schluessel mit in fremde Tools.",
+      "en": "A subscription buys quotas, an API key pays per use. App subscriptions usually apply only inside the vendor's own program; coding subscriptions like Kimi For Coding and GLM Coding Plan travel with the key into third-party tools."
+    }
   },
-  "note": {
-   "de": "Ein Abo kauft Kontingente, ein API-Schluessel zahlt pro Nutzung. App-Abos gelten meist nur im eigenen Programm des Anbieters; Coding-Abos wie Kimi For Coding und GLM Coding Plan reisen im Schluessel mit in fremde Tools.",
-   "en": "A subscription buys quotas, an API key pays per use. App subscriptions usually apply only inside the vendor's own program; coding subscriptions like Kimi For Coding and GLM Coding Plan travel with the key into third-party tools."
+  {
+    "id": "harness",
+    "n": "02",
+    "name": "Harness",
+    "tag": {
+      "de": "Der Motor",
+      "en": "The engine"
+    },
+    "color": "var(--ember)",
+    "glyph": "M8 15.4V8.6C8 8.26863 8.26863 8 8.6 8H15.4C15.7314 8 16 8.26863 16 8.6V15.4C16 15.7314 15.7314 16 15.4 16H8.6C8.26863 16 8 15.7314 8 15.4Z M20 4.6V19.4C20 19.7314 19.7314 20 19.4 20H4.6C4.26863 20 4 19.7314 4 19.4V4.6C4 4.26863 4.26863 4 4.6 4H19.4C19.7314 4 20 4.26863 20 4.6Z M17 4V2 M12 4V2 M7 4V2 M7 20V22 M12 20V22 M17 20V22 M20 17H22 M20 12H22 M20 7H22 M4 17H2 M4 12H2 M4 7H2",
+    "lede": {
+      "de": "Der Harness ist die Schleife: Er ruft das Modell auf, merkt sich den Kontext, entscheidet den nächsten Schritt und führt Werkzeugaufrufe aus. Erst er macht aus einem Modell einen Agenten. Es gibt ihn in zwei Sorten: fertige Programme, die du installierst und benutzt — und Baukästen, mit denen Programmierer:innen eigene bauen.",
+      "en": "The harness is the loop: it calls the model, keeps the context, decides the next step, and runs tool calls. It is what turns a model into an agent. It comes in two kinds: finished programs you install and use — and toolkits developers build their own with."
+    },
+    "groups": [
+      {
+        "label": {
+          "de": "Agenten-Umgebungen",
+          "en": "Agent environments"
+        },
+        "items": [
+          {
+            "n": "Claude Code",
+            "v": "Anthropic",
+            "k": "Claude Code"
+          },
+          {
+            "n": "Agent SDK",
+            "v": "Anthropic",
+            "k": "Agent SDK"
+          },
+          {
+            "n": "ChatGPT",
+            "v": "OpenAI",
+            "k": "ChatGPT"
+          },
+          {
+            "n": "OpenAI Codex",
+            "v": "OpenAI",
+            "k": "OpenAI Codex"
+          },
+          {
+            "n": "Agents SDK",
+            "v": "OpenAI",
+            "k": "Agents SDK"
+          },
+          {
+            "n": "Kimi Code",
+            "v": "Moonshot AI",
+            "k": "Kimi Code"
+          },
+          {
+            "n": "ZCode",
+            "v": "Z.AI",
+            "k": "ZCode"
+          },
+          {
+            "n": "Grok Build",
+            "v": "xAI",
+            "k": "Grok Build"
+          },
+          {
+            "n": "DeepSeek Harness",
+            "v": {
+              "de": "offen · Vorschau",
+              "en": "open · preview"
+            },
+            "k": "DeepSeek Harness"
+          },
+          {
+            "n": "DeepSeek-Reasonix",
+            "v": {
+              "de": "Terminal · offen",
+              "en": "terminal · open"
+            },
+            "k": "DeepSeek-Reasonix"
+          },
+          {
+            "n": "Zed",
+            "v": "Editor",
+            "k": "Zed"
+          },
+          {
+            "n": "Cursor",
+            "v": "Anysphere",
+            "k": "Cursor"
+          },
+          {
+            "n": "Augment Code",
+            "v": {
+              "de": "grosse Codebasen",
+              "en": "large codebases"
+            },
+            "k": "Augment Code"
+          },
+          {
+            "n": "Muse Code",
+            "v": {
+              "de": "Meta · Terminal",
+              "en": "Meta · terminal"
+            },
+            "k": "Muse Code"
+          },
+          {
+            "n": "OpenCode",
+            "v": {
+              "de": "offen · jedes Modell",
+              "en": "open · any model"
+            },
+            "k": "OpenCode"
+          },
+          {
+            "n": "Devin CLI",
+            "v": {
+              "de": "zwei Modelle je Sitzung",
+              "en": "two models per session"
+            },
+            "k": "Devin CLI"
+          },
+          {
+            "n": "Osaurus",
+            "v": {
+              "de": "Mac · lokal",
+              "en": "Mac · local"
+            },
+            "k": "Osaurus"
+          },
+          {
+            "n": "Berd",
+            "v": "Block",
+            "k": "Berd"
+          },
+          {
+            "n": "Conductor",
+            "v": "Melty Labs",
+            "k": "Conductor"
+          },
+          {
+            "n": "Goose",
+            "v": {
+              "de": "Terminal · App · API",
+              "en": "terminal · app · API"
+            },
+            "k": "Goose"
+          },
+          {
+            "n": "Aider",
+            "v": {
+              "de": "Terminal · Git",
+              "en": "terminal · Git"
+            },
+            "k": "Aider"
+          },
+          {
+            "n": "Pi",
+            "v": {
+              "de": "Terminal · erweiterbar",
+              "en": "terminal · extensible"
+            },
+            "k": "Pi"
+          },
+          {
+            "n": "Hermes Agent",
+            "v": "Nous Research",
+            "k": "Hermes Agent"
+          },
+          {
+            "n": "Odysseus",
+            "v": "self-hosted",
+            "k": "Odysseus"
+          },
+          {
+            "n": "Bionic",
+            "v": "LM Studio",
+            "k": "Bionic"
+          },
+          {
+            "n": "OpenClaw",
+            "v": {
+              "de": "persönlicher Agent",
+              "en": "personal agent"
+            },
+            "k": "OpenClaw"
+          },
+          {
+            "n": "Nod",
+            "v": {
+              "de": "n8n · persönlicher Agent",
+              "en": "n8n · personal agent"
+            },
+            "k": "Nod"
+          },
+          {
+            "n": "Manus",
+            "v": {
+              "de": "Cloud · eigenständig",
+              "en": "cloud · autonomous"
+            },
+            "k": "Manus"
+          }
+        ]
+      },
+      {
+        "label": "Frameworks",
+        "items": [
+          {
+            "n": "LangGraph",
+            "v": "LangChain",
+            "k": "LangGraph"
+          },
+          {
+            "n": "LangChain",
+            "v": "Framework",
+            "k": "LangChain"
+          },
+          {
+            "n": "CrewAI",
+            "v": {
+              "de": "Multi-Agent",
+              "en": "Multi-agent"
+            },
+            "k": "CrewAI"
+          },
+          {
+            "n": "Paperclip",
+            "v": {
+              "de": "Plattform",
+              "en": "Platform"
+            },
+            "k": "Paperclip"
+          },
+          {
+            "n": "MS Agent Framework",
+            "v": "Microsoft",
+            "k": "MS Agent Framework"
+          },
+          {
+            "n": "Google ADK",
+            "v": "Google",
+            "k": "Google ADK"
+          }
+        ]
+      }
+    ],
+    "insight": {
+      "text": {
+        "de": "Ohne Harness ist ein LLM nur ein <b>sehr schneller Plauderer</b>. Die Schleife macht den Unterschied.",
+        "en": "Without a harness, an LLM is just a <b>very fast talker</b>. The loop makes the difference."
+      },
+      "warn": false
+    }
+  },
+  {
+    "id": "skills",
+    "n": "03",
+    "name": "Skills",
+    "tag": {
+      "de": "Das Wissen",
+      "en": "The knowledge"
+    },
+    "color": "var(--lime)",
+    "glyph": "M22 14V6C22 4.34315 20.6569 3 19 3H9C7.34315 3 6 4.34315 6 6V13 M12 21H6C3.79086 21 2 19.2091 2 17C2 14.7909 3.79086 13 6 13H17H18C15.7909 13 14 14.7909 14 17C14 19.2091 15.7909 21 18 21C20.2091 21 22 19.2091 22 17V14",
+    "lede": {
+      "de": "So bringst du deinem Agenten etwas einmal bei, statt es bei jeder Anfrage neu zu erklären: Ein Skill ist eine Textdatei mit Fachwissen, Abläufen und Stilregeln. Der Agent lädt sie nur, wenn die Aufgabe dazu passt — das hält seinen Kopf frei und spart Kosten.",
+      "en": "This is how you teach your agent something once instead of explaining it with every request: a skill is a text file holding know-how, procedures and style rules. The agent loads it only when the task calls for it — which keeps its head clear and saves cost."
+    },
+    "groups": [
+      {
+        "label": {
+          "de": "Wo es Skills gibt",
+          "en": "Where to find skills"
+        },
+        "items": [
+          {
+            "n": "Anthropic Agent Skills",
+            "v": "Office & PDF",
+            "k": "Anthropic Agent Skills"
+          },
+          {
+            "n": "agentskills.io",
+            "v": {
+              "de": "offener Standard",
+              "en": "open standard"
+            },
+            "k": "agentskills.io"
+          },
+          {
+            "n": "skills.sh",
+            "v": {
+              "de": "Marktplatz",
+              "en": "Marketplace"
+            },
+            "k": "skills.sh"
+          },
+          {
+            "n": "find-skills",
+            "v": {
+              "de": "Agent sucht lassen",
+              "en": "let the agent search"
+            },
+            "k": "find-skills"
+          },
+          {
+            "n": "Agents CLI",
+            "v": {
+              "de": "Google-Agenten bauen",
+              "en": "build Google agents"
+            },
+            "k": "Agents CLI"
+          },
+          {
+            "n": "Impeccable",
+            "v": {
+              "de": "Design",
+              "en": "design"
+            },
+            "k": "Impeccable"
+          },
+          {
+            "n": "Bauhaus Digital",
+            "v": {
+              "de": "Design-Methode",
+              "en": "design method"
+            },
+            "k": "bauhaus-digital"
+          },
+          {
+            "n": "unslop",
+            "v": {
+              "de": "Optik reparieren",
+              "en": "repair the look"
+            },
+            "k": "unslop"
+          },
+          {
+            "n": "skill-creator",
+            "v": {
+              "de": "eigene bauen",
+              "en": "build your own"
+            },
+            "k": "skill-creator"
+          },
+          {
+            "n": "archify",
+            "v": {
+              "de": "Diagramme",
+              "en": "diagrams"
+            },
+            "k": "archify"
+          },
+          {
+            "n": "Distilly",
+            "v": {
+              "de": "Persona",
+              "en": "persona"
+            },
+            "k": "Distilly"
+          },
+          {
+            "n": {
+              "de": "Unternehmens-Skills",
+              "en": "Team skills"
+            },
+            "v": {
+              "de": "eigenes Know-how",
+              "en": "your own know-how"
+            },
+            "k": "eigene-skills"
+          },
+          {
+            "n": "customer-research",
+            "v": {
+              "de": "Kundenforschung",
+              "en": "customer research"
+            },
+            "k": "customer-research"
+          },
+          {
+            "n": "cro",
+            "v": {
+              "de": "Conversion",
+              "en": "conversion"
+            },
+            "k": "cro"
+          },
+          {
+            "n": "copywriting",
+            "v": {
+              "de": "Werbetexte",
+              "en": "page copy"
+            },
+            "k": "copywriting"
+          },
+          {
+            "n": "video",
+            "v": {
+              "de": "Videoproduktion",
+              "en": "video production"
+            },
+            "k": "video"
+          },
+          {
+            "n": "Story Bible Builder",
+            "v": {
+              "de": "Serien-Bibel",
+              "en": "story bible"
+            },
+            "k": "story-bible-builder"
+          },
+          {
+            "n": "Castkit",
+            "v": {
+              "de": "Figuren-Referenzen",
+              "en": "character references"
+            },
+            "k": "castkit"
+          },
+          {
+            "n": "Scenecraft",
+            "v": {
+              "de": "Szenen-Plates",
+              "en": "scene plates"
+            },
+            "k": "scenecraft"
+          },
+          {
+            "n": "Shotcaller",
+            "v": {
+              "de": "Seedance-Prompts",
+              "en": "Seedance prompts"
+            },
+            "k": "shotcaller"
+          },
+          {
+            "n": "Motiondojo",
+            "v": "Motion Transfer",
+            "k": "motiondojo"
+          },
+          {
+            "n": "grill-with-docs",
+            "v": {
+              "de": "Interview",
+              "en": "interview"
+            },
+            "k": "grill-with-docs"
+          },
+          {
+            "n": "premortem",
+            "v": {
+              "de": "Risiko",
+              "en": "risk"
+            },
+            "k": "premortem"
+          },
+          {
+            "n": "research",
+            "v": "Matt Pocock",
+            "k": "research"
+          },
+          {
+            "n": "literature-review",
+            "v": {
+              "de": "Literatur & Zitate",
+              "en": "literature & citations"
+            },
+            "k": "literature-review"
+          },
+          {
+            "n": "qa",
+            "v": "Matt Pocock",
+            "k": "qa"
+          },
+          {
+            "n": "to-questionnaire",
+            "v": "Matt Pocock",
+            "k": "to-questionnaire"
+          },
+          {
+            "n": "BRAIN.md",
+            "v": "MindMux",
+            "k": "BRAIN.md"
+          },
+          {
+            "n": "Excalidraw",
+            "v": {
+              "de": "Diagramme",
+              "en": "diagrams"
+            },
+            "k": "excalidraw-skill"
+          },
+          {
+            "n": "NotebookLM",
+            "v": {
+              "de": "Quellen & Podcasts",
+              "en": "sources & podcasts"
+            },
+            "k": "notebooklm-py"
+          },
+          {
+            "n": "Remotion",
+            "v": {
+              "de": "Video aus Code",
+              "en": "video from code"
+            },
+            "k": "remotion-skill"
+          },
+          {
+            "n": "Obsidian",
+            "v": {
+              "de": "Notizen",
+              "en": "notes"
+            },
+            "k": "obsidian-skills"
+          },
+          {
+            "n": "Feature Dev",
+            "v": {
+              "de": "Workflow-Plugin",
+              "en": "workflow plugin"
+            },
+            "k": "feature-dev"
+          },
+          {
+            "n": "Superpowers",
+            "v": {
+              "de": "TDD-Methodik",
+              "en": "TDD methodology"
+            },
+            "k": "superpowers"
+          },
+          {
+            "n": "CLAUDE.md",
+            "v": {
+              "de": "Projektgedächtnis",
+              "en": "project memory"
+            },
+            "k": "claude-md-management"
+          },
+          {
+            "n": "humanizer",
+            "v": {
+              "de": "KI-Muster raus, englisch",
+              "en": "AI patterns out, English"
+            },
+            "k": "humanizer"
+          },
+          {
+            "n": "vermenschlichen",
+            "v": {
+              "de": "KI-Muster raus, deutsch",
+              "en": "AI patterns out, German"
+            },
+            "k": "vermenschlichen"
+          },
+          {
+            "n": "scroll-craft",
+            "v": {
+              "de": "Scroll-Landingpages",
+              "en": "scroll landing pages"
+            },
+            "k": "scroll-craft"
+          },
+          {
+            "n": "security-audit",
+            "v": {
+              "de": "Sicherheitsprüfung",
+              "en": "security audit"
+            },
+            "k": "security-audit"
+          },
+          {
+            "n": "teach",
+            "v": {
+              "de": "Kurs statt Chat",
+              "en": "a course, not a chat"
+            },
+            "k": "teach"
+          },
+          {
+            "n": "grill-me",
+            "v": {
+              "de": "Verhör vor dem Bauen",
+              "en": "interrogation before building"
+            },
+            "k": "grill-me"
+          },
+          {
+            "n": "watch",
+            "v": {
+              "de": "Videos sehen",
+              "en": "watch video"
+            },
+            "k": "watch"
+          },
+          {
+            "n": "meeting-notes",
+            "v": {
+              "de": "Protokolle",
+              "en": "meeting minutes"
+            },
+            "k": "meeting-notes"
+          },
+          {
+            "n": "higgsfield-soul-id",
+            "v": {
+              "de": "Figur behalten",
+              "en": "keep a character"
+            },
+            "k": "higgsfield-soul-id"
+          },
+          {
+            "n": "social",
+            "v": {
+              "de": "Redaktionsplan",
+              "en": "editorial plan"
+            },
+            "k": "social"
+          },
+          {
+            "n": "offers",
+            "v": {
+              "de": "Angebot bauen",
+              "en": "offer design"
+            },
+            "k": "offers"
+          },
+          {
+            "n": "seo-audit",
+            "v": {
+              "de": "SEO-Prüfung",
+              "en": "SEO check"
+            },
+            "k": "seo-audit"
+          },
+          {
+            "n": "n8n Skills",
+            "v": {
+              "de": "Abläufe & Fehler",
+              "en": "workflows & errors"
+            },
+            "k": "n8n-skills"
+          },
+          {
+            "n": "Azure Skills",
+            "v": {
+              "de": "Microsoft · mit MCP",
+              "en": "Microsoft · with MCP"
+            },
+            "k": "azure-skills"
+          },
+          {
+            "n": "Lark/Feishu CLI",
+            "v": {
+              "de": "Büro-Suite",
+              "en": "office suite"
+            },
+            "k": "lark-cli"
+          }
+        ]
+      }
+    ],
+    "insight": {
+      "text": {
+        "de": "<b>Faustregel:</b> Skills liefern Wissen, MCP liefert Zugriff.",
+        "en": "<b>Rule of thumb:</b> skills deliver knowledge, MCP delivers access."
+      },
+      "warn": false
+    }
+  },
+  {
+    "id": "mcp",
+    "n": "04",
+    "name": "MCP",
+    "tag": {
+      "de": "Der Anschluss",
+      "en": "The connector"
+    },
+    "color": "var(--violet)",
+    "glyph": "M12 13.1538V21 M17 8.38452V11.1538C17 12.2583 16.1046 13.1538 15 13.1538H9C7.89543 13.1538 7 12.2583 7 11.1538V8.38452C7 7.27995 7.89543 6.38452 9 6.38452H15C16.1046 6.38452 17 7.27995 17 8.38452Z M15.3334 6.38462V3 M8.66663 6.38462V3",
+    "lede": {
+      "de": "Das Model Context Protocol ist das USB-C der KI: ein offener Standard der Linux Foundation. Darüber erreicht jeder Agent jedes Werkzeug auf dieselbe Weise. Über 40.000 Server im offiziellen Register.",
+      "en": "The Model Context Protocol is the USB-C of AI: an open standard from the Linux Foundation. Through it, every agent reaches every tool the same way. Over 40,000 servers in the official registry."
+    },
+    "groups": [
+      {
+        "label": {
+          "de": "Standard & bekannte Server",
+          "en": "Standard & well-known servers"
+        },
+        "items": [
+          {
+            "n": "Model Context Protocol",
+            "v": "Standard",
+            "k": "Model Context Protocol"
+          },
+          {
+            "n": "Playwright",
+            "v": "Browser",
+            "k": "Playwright-mcp"
+          },
+          {
+            "n": "GitHub",
+            "v": "Repos/PRs",
+            "k": "github-mcp"
+          },
+          {
+            "n": "Filesystem",
+            "v": {
+              "de": "Dateien",
+              "en": "Files"
+            },
+            "k": "filesystem-mcp"
+          },
+          {
+            "n": "Slack",
+            "v": {
+              "de": "Nachrichten",
+              "en": "Messages"
+            },
+            "k": "slack-mcp"
+          },
+          {
+            "n": "Postgres",
+            "v": {
+              "de": "Datenbank",
+              "en": "Database"
+            },
+            "k": "postgres-mcp"
+          },
+          {
+            "n": "Supabase",
+            "v": {
+              "de": "Datenbank",
+              "en": "Database"
+            },
+            "k": "supabase-mcp"
+          },
+          {
+            "n": "Google Drive",
+            "v": {
+              "de": "Docs & Kalender",
+              "en": "Docs & calendar"
+            },
+            "k": "gdrive-mcp"
+          },
+          {
+            "n": "Gmail",
+            "v": {
+              "de": "Postfach",
+              "en": "Inbox"
+            },
+            "k": "gmail-mcp"
+          },
+          {
+            "n": {
+              "de": "Websuche",
+              "en": "Web search"
+            },
+            "v": "Tavily",
+            "k": "tavily-mcp"
+          },
+          {
+            "n": "PDF",
+            "v": "PyMuPDF",
+            "k": "pdf-mcp"
+          },
+          {
+            "n": "Excel",
+            "v": {
+              "de": "Tabellen",
+              "en": "spreadsheets"
+            },
+            "k": "excel-mcp"
+          },
+          {
+            "n": "Statista",
+            "v": {
+              "de": "Marktdaten · lizenzpflichtig",
+              "en": "market data · licensed"
+            },
+            "k": "Statista Connect"
+          },
+          {
+            "n": {
+              "de": "Gedächtnis",
+              "en": "Memory"
+            },
+            "v": {
+              "de": "Wissensgraph",
+              "en": "knowledge graph"
+            },
+            "k": "memory-mcp"
+          },
+          {
+            "n": "OpenViking",
+            "v": {
+              "de": "Kontext",
+              "en": "context"
+            },
+            "k": "OpenViking"
+          },
+          {
+            "n": "gbrain",
+            "v": {
+              "de": "Gehirn · lokal",
+              "en": "brain · local"
+            },
+            "k": "gbrain"
+          },
+          {
+            "n": "DaVinci Resolve",
+            "v": {
+              "de": "Videoschnitt",
+              "en": "video editing"
+            },
+            "k": "davinci-resolve-mcp"
+          },
+          {
+            "n": "Buffer",
+            "v": {
+              "de": "Soziale Netzwerke",
+              "en": "Social networks"
+            },
+            "k": "buffer-mcp"
+          },
+          {
+            "n": "Higgsfield",
+            "v": {
+              "de": "Medien-Modelle",
+              "en": "media models"
+            },
+            "k": "higgsfield-mcp"
+          },
+          {
+            "n": "Context7",
+            "v": {
+              "de": "aktuelle Doku",
+              "en": "current docs"
+            },
+            "k": "context7"
+          },
+          {
+            "n": "Firecrawl",
+            "v": {
+              "de": "Web als Markdown",
+              "en": "web as markdown"
+            },
+            "k": "firecrawl"
+          },
+          {
+            "n": "Playwright CLI",
+            "v": {
+              "de": "Browser · CLI",
+              "en": "browser · CLI"
+            },
+            "k": "playwright-cli"
+          }
+        ]
+      }
+    ],
+    "insight": {
+      "text": {
+        "de": "<b>Achtung:</b> Nur vertrauenswürdige Server installieren. Ein bösartiger Server kann den Agenten manipulieren.",
+        "en": "<b>Caution:</b> install only trusted servers. A malicious server can manipulate the agent."
+      },
+      "warn": true
+    }
+  },
+  {
+    "id": "tools",
+    "n": "05",
+    "name": "Tools",
+    "tag": {
+      "de": "Die Ausführung",
+      "en": "The hands"
+    },
+    "color": "var(--pink)",
+    "glyph": "M10.0503 10.6066L2.97923 17.6777C2.19818 18.4587 2.19818 19.725 2.97923 20.5061V20.5061C3.76027 21.2871 5.0266 21.2871 5.80765 20.5061L12.8787 13.435 M10.0502 10.6066C9.20638 8.45358 9.37134 5.6286 11.1109 3.88909C12.8504 2.14957 16.0606 1.76777 17.8284 2.82843L14.7877 5.8691L14.5051 8.98014L17.6161 8.69753L20.6568 5.65685C21.7175 7.42462 21.3357 10.6349 19.5961 12.3744C17.8566 14.1139 15.0316 14.2789 12.8786 13.435",
+    "lede": {
+      "de": "Werkzeuge führen aus, was das Modell beschließt: suchen, rechnen, lesen, schreiben, Nachrichten verschicken. Alles, was eine API hat, kann ein Werkzeug sein.",
+      "en": "Tools carry out what the model decides: search, calculate, read, write, send messages. Anything with an API can be a tool."
+    },
+    "groups": [
+      {
+        "label": {
+          "de": "Was der Agent darf",
+          "en": "What the agent may do"
+        },
+        "items": [
+          {
+            "n": {
+              "de": "Websuche",
+              "en": "Web search"
+            },
+            "v": {
+              "de": "nachschlagen",
+              "en": "look things up"
+            },
+            "k": "tool-suche"
+          },
+          {
+            "n": {
+              "de": "Code-Ausführung",
+              "en": "Code execution"
+            },
+            "v": {
+              "de": "rechnen lassen",
+              "en": "let it compute"
+            },
+            "k": "tool-code"
+          },
+          {
+            "n": {
+              "de": "Dateisystem",
+              "en": "File system"
+            },
+            "v": {
+              "de": "lesen und schreiben",
+              "en": "read and write"
+            },
+            "k": "tool-dateien"
+          },
+          {
+            "n": {
+              "de": "Browser",
+              "en": "Browser"
+            },
+            "v": {
+              "de": "Seiten bedienen",
+              "en": "operate pages"
+            },
+            "k": "tool-browser"
+          },
+          {
+            "n": {
+              "de": "Datenbanken",
+              "en": "Databases"
+            },
+            "v": {
+              "de": "abfragen",
+              "en": "query"
+            },
+            "k": "tool-datenbank"
+          },
+          {
+            "n": {
+              "de": "Kommunikation",
+              "en": "Communication"
+            },
+            "v": {
+              "de": "Mail, Kalender, Chat",
+              "en": "mail, calendar, chat"
+            },
+            "k": "tool-kommunikation"
+          },
+          {
+            "n": {
+              "de": "Medien-Generierung",
+              "en": "Media generation"
+            },
+            "v": {
+              "de": "Bild, Video, Ton",
+              "en": "image, video, sound"
+            },
+            "k": "tool-medien"
+          }
+        ]
+      },
+      {
+        "label": {
+          "de": "Werkzeuge auf dem Rechner",
+          "en": "Tools on the machine"
+        },
+        "items": [
+          {
+            "n": "FFmpeg",
+            "v": {
+              "de": "Schnitt und Formate · CLI",
+              "en": "cutting and formats · CLI"
+            },
+            "k": "FFmpeg"
+          },
+          {
+            "n": "MarkItDown",
+            "v": {
+              "de": "Dateien zu Markdown · CLI",
+              "en": "files to Markdown · CLI"
+            },
+            "k": "MarkItDown"
+          },
+          {
+            "n": "Pandoc",
+            "v": {
+              "de": "Dokumente und Formate · CLI",
+              "en": "documents and formats · CLI"
+            },
+            "k": "Pandoc"
+          },
+          {
+            "n": "SearXNG",
+            "v": {
+              "de": "Metasuche · selbst betrieben",
+              "en": "metasearch · self-hosted"
+            },
+            "k": "SearXNG"
+          },
+          {
+            "n": "Zotero",
+            "v": {
+              "de": "Quellen und Zitate",
+              "en": "sources and citations"
+            },
+            "k": "Zotero"
+          }
+        ]
+      },
+      {
+        "label": {
+          "de": "Ausführung in der Cloud",
+          "en": "Execution in the cloud"
+        },
+        "items": [
+          {
+            "n": "E2B",
+            "v": {
+              "de": "Sandbox pro Sitzung",
+              "en": "sandbox per session"
+            },
+            "k": "E2B"
+          },
+          {
+            "n": "Browserbase",
+            "v": {
+              "de": "Browser in der Cloud · MCP und SDK",
+              "en": "browsers in the cloud · MCP and SDK"
+            },
+            "k": "Browserbase"
+          }
+        ]
+      },
+      {
+        "label": {
+          "de": "Ausliefern",
+          "en": "Shipping"
+        },
+        "items": [
+          {
+            "n": "Railway",
+            "v": {
+              "de": "Apps und Datenbanken · MCP und CLI",
+              "en": "apps and databases · MCP and CLI"
+            },
+            "k": "Railway"
+          }
+        ]
+      }
+    ],
+    "insight": {
+      "text": {
+        "de": "<b>Grundsatz minimaler Rechte:</b> Gib dem Agenten nur die Werkzeuge, die die Aufgabe wirklich braucht.",
+        "en": "<b>Least privilege:</b> give the agent only the tools the task actually needs."
+      },
+      "warn": false
+    }
+  },
+  {
+    "id": "media",
+    "n": "06",
+    "name": {
+      "de": "Medien-Modelle",
+      "en": "Media models"
+    },
+    "tag": {
+      "de": "Die Sinne",
+      "en": "The senses"
+    },
+    "color": "var(--sky)",
+    "glyph": "M2 19V9C2 7.89543 2.89543 7 4 7H4.5C5.12951 7 5.72229 6.70361 6.1 6.2L8.32 3.24C8.43331 3.08892 8.61115 3 8.8 3H15.2C15.3889 3 15.5667 3.08892 15.68 3.24L17.9 6.2C18.2777 6.70361 18.8705 7 19.5 7H20C21.1046 7 22 7.89543 22 9V19C22 20.1046 21.1046 21 20 21H4C2.89543 21 2 20.1046 2 19Z M12 17C14.2091 17 16 15.2091 16 13C16 10.7909 14.2091 9 12 9C9.79086 9 8 10.7909 8 13C8 15.2091 9.79086 17 12 17Z",
+    "lede": {
+      "de": "Für Bild, Video und Stimme gibt es Spezialisten. Der Agent schreibt das Skript. Diese Modelle setzen es in Pixel und Schall um. Solches Erschaffen nennt man generative KI — der Baustein umfasst daneben die Sinne, die zuhören.",
+      "en": "For image, video, and voice there are specialists. The agent writes the script. These models turn it into pixels and sound. The creating counts as generative AI — the block also includes the senses that listen."
+    },
+    "groups": [
+      {
+        "label": {
+          "de": "Bild",
+          "en": "Image"
+        },
+        "items": [
+          {
+            "n": "GPT Image 2",
+            "v": "OpenAI",
+            "k": "GPT Image 2"
+          },
+          {
+            "n": "Midjourney V8.2",
+            "v": "Midjourney",
+            "k": "Midjourney V8.2"
+          },
+          {
+            "n": "FLUX.2",
+            "v": "Black Forest Labs",
+            "k": "FLUX.2"
+          },
+          {
+            "n": "Qwen-Image",
+            "v": "Alibaba",
+            "k": "Qwen-Image"
+          },
+          {
+            "n": "ComfyUI",
+            "v": {
+              "de": "Bild & Video · lokal",
+              "en": "image & video · local"
+            },
+            "k": "ComfyUI"
+          },
+          {
+            "n": "Nano Banana",
+            "v": "Google",
+            "k": "Nano Banana"
+          },
+          {
+            "n": "Ideogram",
+            "v": {
+              "de": "Bild+Text",
+              "en": "Image+text"
+            },
+            "k": "Ideogram"
+          },
+          {
+            "n": "Recraft",
+            "v": {
+              "de": "Vektor+Foto",
+              "en": "Vector+photo"
+            },
+            "k": "Recraft"
+          },
+          {
+            "n": "Seedream",
+            "v": "ByteDance",
+            "k": "Seedream"
+          }
+        ]
+      },
+      {
+        "label": "Video",
+        "items": [
+          {
+            "n": "Veo 3.1",
+            "v": "Google",
+            "k": "Veo 3.1"
+          },
+          {
+            "n": "Kling 3.0",
+            "v": "Kuaishou",
+            "k": "Kling 3.0"
+          },
+          {
+            "n": "Seedance 2.5",
+            "v": "ByteDance",
+            "k": "Seedance 2.5"
+          },
+          {
+            "n": "Wan 3.0",
+            "v": {
+              "de": "Alibaba · API",
+              "en": "Alibaba · API"
+            },
+            "k": "Wan 3.0"
+          },
+          {
+            "n": "Runway",
+            "v": "Gen-4",
+            "k": "Runway"
+          },
+          {
+            "n": "Luma",
+            "v": "Dream Machine",
+            "k": "Luma"
+          },
+          {
+            "n": "Higgsfield",
+            "v": {
+              "de": "Kamera",
+              "en": "Camera"
+            },
+            "k": "Higgsfield"
+          },
+          {
+            "n": "HyperFrames",
+            "v": {
+              "de": "HTML → Video",
+              "en": "HTML → video"
+            },
+            "k": "HyperFrames"
+          }
+        ]
+      },
+      {
+        "label": "Audio",
+        "items": [
+          {
+            "n": "ElevenLabs Eleven v3",
+            "v": {
+              "de": "Stimme (TTS)",
+              "en": "Voice (TTS)"
+            },
+            "k": "ElevenLabs Eleven v3"
+          },
+          {
+            "n": "Suno v5.5",
+            "v": {
+              "de": "Musik",
+              "en": "Music"
+            },
+            "k": "Suno v5.5"
+          },
+          {
+            "n": "Stable Audio 3",
+            "v": {
+              "de": "Sound · offen",
+              "en": "Sound · open"
+            },
+            "k": "Stable Audio 3"
+          },
+          {
+            "n": "Whisper",
+            "v": {
+              "de": "STT · offen",
+              "en": "STT · open"
+            },
+            "k": "Whisper"
+          },
+          {
+            "n": "Kokoro",
+            "v": {
+              "de": "TTS · offen",
+              "en": "TTS · open"
+            },
+            "k": "Kokoro"
+          },
+          {
+            "n": "Voxtral",
+            "v": {
+              "de": "Audio-LLM",
+              "en": "Audio LLM"
+            },
+            "k": "Voxtral"
+          },
+          {
+            "n": "Wispr Flow",
+            "v": {
+              "de": "Diktieren",
+              "en": "Dictation"
+            },
+            "k": "Wispr Flow"
+          },
+          {
+            "n": "OpenWhispr",
+            "v": {
+              "de": "Diktieren · offen",
+              "en": "Dictation · open"
+            },
+            "k": "OpenWhispr"
+          },
+          {
+            "n": "FreeFlow",
+            "v": {
+              "de": "Diktieren · offen",
+              "en": "Dictation · open"
+            },
+            "k": "FreeFlow"
+          },
+          {
+            "n": "Anarlog",
+            "v": {
+              "de": "Meetings · offen",
+              "en": "Meetings · open"
+            },
+            "k": "Anarlog"
+          }
+        ]
+      }
+    ],
+    "insight": {
+      "text": {
+        "de": "Der Agent <b>schreibt das Drehbuch</b>. Diese Modelle sind Bühne und Orchester zugleich.",
+        "en": "The agent <b>writes the screenplay</b>. These models are stage and orchestra at once."
+      },
+      "warn": false
+    }
+  },
+  {
+    "id": "design",
+    "n": "07",
+    "name": {
+      "de": "Arbeitsumgebung",
+      "en": "Workspace"
+    },
+    "tag": {
+      "de": "Der Ort",
+      "en": "The place"
+    },
+    "color": "var(--amber)",
+    "glyph": "M4 7L4 17 M1 7L23 7 M4 10L20 10 M14 14H20 M20 7L20 17 M14 7L14 17 M17 10L17 11 M17 14L17 15",
+    "lede": {
+      "de": "Die Anwendung, in der dein Ergebnis Gestalt annimmt: ein Entwurfswerkzeug, ein Notizsystem, ein Editor. Agenten lesen und verändern sie per MCP. Damit steht das Werkzeug nicht mehr am Ende der Kette, sondern an ihrem Anfang.",
+      "en": "The application where your result takes shape: a design tool, a notes system, an editor. Agents read and modify them via MCP. That puts the tool at the start of the chain, not the end."
+    },
+    "groups": [
+      {
+        "label": {
+          "de": "Entwerfen und bauen",
+          "en": "Design and build"
+        },
+        "items": [
+          {
+            "n": "Figma",
+            "v": "Standard + MCP",
+            "k": "Figma"
+          },
+          {
+            "n": "pencil.dev",
+            "v": {
+              "de": "KI-nativ",
+              "en": "AI-native"
+            },
+            "k": "pencil.dev"
+          },
+          {
+            "n": "Penpot",
+            "v": {
+              "de": "offen",
+              "en": "open"
+            },
+            "k": "Penpot"
+          },
+          {
+            "n": "Paper",
+            "v": {
+              "de": "HTML/CSS-Canvas",
+              "en": "HTML/CSS canvas"
+            },
+            "k": "Paper"
+          },
+          {
+            "n": "Antigravity 2.0",
+            "v": "Google",
+            "k": "Antigravity 2.0"
+          },
+          {
+            "n": "Google Stitch",
+            "v": {
+              "de": "Skizze→UI",
+              "en": "Sketch to UI"
+            },
+            "k": "Google Stitch"
+          },
+          {
+            "n": "v0",
+            "v": "Vercel",
+            "k": "v0"
+          },
+          {
+            "n": "Glaze",
+            "v": {
+              "de": "Mac-Apps",
+              "en": "Mac apps"
+            },
+            "k": "Glaze"
+          },
+          {
+            "n": "Lovable",
+            "v": {
+              "de": "App-Gen",
+              "en": "App gen"
+            },
+            "k": "Lovable"
+          },
+          {
+            "n": "Bolt.new",
+            "v": "StackBlitz",
+            "k": "Bolt.new"
+          },
+          {
+            "n": "Onlook",
+            "v": {
+              "de": "auf echtem Code",
+              "en": "on real code"
+            },
+            "k": "Onlook"
+          },
+          {
+            "n": "Claude Design",
+            "v": "Anthropic",
+            "k": "Claude Design"
+          },
+          {
+            "n": "OpenDesign",
+            "v": {
+              "de": "offen · lokal",
+              "en": "open · local"
+            },
+            "k": "OpenDesign"
+          },
+          {
+            "n": "OpenPencil",
+            "v": {
+              "de": "offen · Vektor",
+              "en": "open · vector"
+            },
+            "k": "OpenPencil"
+          },
+          {
+            "n": "Doop",
+            "v": {
+              "de": "offen · Leinwand",
+              "en": "open · canvas"
+            },
+            "k": "Doop"
+          },
+          {
+            "n": "Uizard",
+            "v": {
+              "de": "UI-Gen",
+              "en": "UI gen"
+            },
+            "k": "Uizard"
+          },
+          {
+            "n": "Relume",
+            "v": "Sitemap",
+            "k": "Relume"
+          },
+          {
+            "n": "Xcode",
+            "v": "Apple · iOS",
+            "k": "Xcode"
+          }
+        ]
+      },
+      {
+        "label": {
+          "de": "Sammeln und notieren",
+          "en": "Collect and note"
+        },
+        "items": [
+          {
+            "n": "Gemini Notebook",
+            "v": "Google",
+            "k": "Gemini Notebook"
+          },
+          {
+            "n": "Perplexity",
+            "v": {
+              "de": "Recherche",
+              "en": "research"
+            },
+            "k": "Perplexity"
+          },
+          {
+            "n": "Obsidian",
+            "v": {
+              "de": "Notizen",
+              "en": "notes"
+            },
+            "k": "Obsidian"
+          },
+          {
+            "n": "Internxt",
+            "v": {
+              "de": "Speicher",
+              "en": "storage"
+            },
+            "k": "Internxt"
+          },
+          {
+            "n": "Notion",
+            "v": "Team-Wissen",
+            "k": "Notion"
+          },
+          {
+            "n": "Rows",
+            "v": {
+              "de": "Tabellen",
+              "en": "spreadsheets"
+            },
+            "k": "Rows"
+          }
+        ]
+      },
+      {
+        "id": "schnitt",
+        "label": {
+          "de": "Schneiden und montieren",
+          "en": "Edit and assemble"
+        },
+        "items": [
+          {
+            "n": {
+              "de": "iMovie",
+              "en": "iMovie"
+            },
+            "v": {
+              "de": "Apple · gratis",
+              "en": "Apple · free"
+            },
+            "k": "iMovie"
+          },
+          {
+            "n": {
+              "de": "Final Cut Pro",
+              "en": "Final Cut Pro"
+            },
+            "v": {
+              "de": "Apple · Kauf",
+              "en": "Apple · one-time purchase"
+            },
+            "k": "Final Cut Pro"
+          },
+          {
+            "n": {
+              "de": "Premiere Pro",
+              "en": "Premiere Pro"
+            },
+            "v": {
+              "de": "Adobe · Abo",
+              "en": "Adobe · subscription"
+            },
+            "k": "Premiere Pro"
+          },
+          {
+            "n": {
+              "de": "DaVinci Resolve",
+              "en": "DaVinci Resolve"
+            },
+            "v": {
+              "de": "Blackmagic · Gratisfassung",
+              "en": "Blackmagic · free edition"
+            },
+            "k": "DaVinci Resolve"
+          },
+          {
+            "n": {
+              "de": "Avid Media Composer",
+              "en": "Avid Media Composer"
+            },
+            "v": {
+              "de": "Avid · Abo",
+              "en": "Avid · subscription"
+            },
+            "k": "Avid Media Composer"
+          },
+          {
+            "n": {
+              "de": "CapCut",
+              "en": "CapCut"
+            },
+            "v": {
+              "de": "ByteDance · gratis",
+              "en": "ByteDance · free"
+            },
+            "k": "CapCut"
+          },
+          {
+            "n": "Edits",
+            "v": {
+              "de": "Instagram · gratis",
+              "en": "Instagram · free"
+            },
+            "k": "Edits"
+          },
+          {
+            "n": {
+              "de": "Shotcut",
+              "en": "Shotcut"
+            },
+            "v": {
+              "de": "quelloffen · gratis",
+              "en": "open source · free"
+            },
+            "k": "Shotcut"
+          },
+          {
+            "n": {
+              "de": "OpenShot",
+              "en": "OpenShot"
+            },
+            "v": {
+              "de": "quelloffen · gratis",
+              "en": "open source · free"
+            },
+            "k": "OpenShot"
+          }
+        ]
+      },
+      {
+        "id": "hosting",
+        "label": {
+          "de": "Veröffentlichen",
+          "en": "Publish"
+        },
+        "items": [
+          {
+            "n": "Hostinger",
+            "v": {
+              "de": "Paket · günstig",
+              "en": "Package · cheap"
+            },
+            "k": "Hostinger"
+          },
+          {
+            "n": "Strato",
+            "v": {
+              "de": "Paket · Server in DE",
+              "en": "Package · servers in DE"
+            },
+            "k": "Strato"
+          },
+          {
+            "n": "IONOS",
+            "v": {
+              "de": "Paket bis Server",
+              "en": "Package to server"
+            },
+            "k": "IONOS"
+          },
+          {
+            "n": "Netlify",
+            "v": {
+              "de": "aus Git · Gratisstufe",
+              "en": "from Git · free tier"
+            },
+            "k": "Netlify"
+          },
+          {
+            "n": "Vercel",
+            "v": {
+              "de": "aus Git · Next.js",
+              "en": "from Git · Next.js"
+            },
+            "k": "Vercel"
+          },
+          {
+            "n": "Cloudflare Pages",
+            "v": {
+              "de": "weltweit · Gratisstufe",
+              "en": "worldwide · free tier"
+            },
+            "k": "Cloudflare Pages"
+          },
+          {
+            "n": "Render",
+            "v": {
+              "de": "Anwendungen · Datenbank",
+              "en": "applications · database"
+            },
+            "k": "Render"
+          },
+          {
+            "n": "Coolify",
+            "v": {
+              "de": "eigener Server · quelloffen",
+              "en": "own server · open source"
+            },
+            "k": "Coolify"
+          }
+        ]
+      },
+      {
+        "label": {
+          "de": "Zusammenarbeiten",
+          "en": "Collaborate"
+        },
+        "items": [
+          {
+            "n": "Buzz",
+            "v": {
+              "de": "Menschen + Agenten",
+              "en": "humans + agents"
+            },
+            "k": "Buzz"
+          }
+        ]
+      },
+      {
+        "label": {
+          "de": "Abläufe automatisieren",
+          "en": "Automate processes"
+        },
+        "items": [
+          {
+            "n": "n8n",
+            "v": {
+              "de": "Workflow-Canvas",
+              "en": "workflow canvas"
+            },
+            "k": "n8n"
+          }
+        ]
+      },
+      {
+        "label": {
+          "de": "Modelle betreiben",
+          "en": "Run models"
+        },
+        "items": [
+          {
+            "n": "OpenRouter",
+            "v": "Aggregator",
+            "k": "OpenRouter"
+          },
+          {
+            "n": "Abacus.AI",
+            "v": "Aggregator",
+            "k": "Abacus.AI"
+          },
+          {
+            "n": "Together AI",
+            "v": "Managed API",
+            "k": "Together AI"
+          },
+          {
+            "n": "Fireworks AI",
+            "v": "Managed API",
+            "k": "Fireworks AI"
+          },
+          {
+            "n": "Groq",
+            "v": "Managed API",
+            "k": "Groq"
+          },
+          {
+            "n": "Replicate",
+            "v": {
+              "de": "Modelle via API",
+              "en": "models via API"
+            },
+            "k": "Replicate"
+          },
+          {
+            "n": "Modal",
+            "v": "Serverless",
+            "k": "Modal"
+          },
+          {
+            "n": "RunPod",
+            "v": "GPU-Stunden",
+            "k": "RunPod"
+          },
+          {
+            "n": "Lambda",
+            "v": "GPU-Stunden",
+            "k": "Lambda"
+          },
+          {
+            "n": "Vast.ai",
+            "v": {
+              "de": "GPU-Marktplatz",
+              "en": "GPU marketplace"
+            },
+            "k": "Vast.ai"
+          },
+          {
+            "n": "Hetzner",
+            "v": {
+              "de": "Server",
+              "en": "servers"
+            },
+            "k": "Hetzner"
+          },
+          {
+            "n": "kie.ai",
+            "v": {
+              "de": "Medien-Modelle gebündelt",
+              "en": "media models bundled"
+            },
+            "k": "kie.ai"
+          }
+        ]
+      }
+    ],
+    "insight": {
+      "text": {
+        "de": "<b>Design</b> ist kein Endprodukt mehr. Es ist der <b>Anfang des Codes</b>.",
+        "en": "<b>Design</b> is no longer a final product. It is the <b>start of the code</b>."
+      },
+      "warn": false
+    }
   }
- },
- {
-  "id": "harness",
-  "n": "02",
-  "name": "Harness",
-  "tag": {
-   "de": "Der Motor",
-   "en": "The engine"
-  },
-  "color": "var(--ember)",
-  "glyph": "M8 15.4V8.6C8 8.26863 8.26863 8 8.6 8H15.4C15.7314 8 16 8.26863 16 8.6V15.4C16 15.7314 15.7314 16 15.4 16H8.6C8.26863 16 8 15.7314 8 15.4Z M20 4.6V19.4C20 19.7314 19.7314 20 19.4 20H4.6C4.26863 20 4 19.7314 4 19.4V4.6C4 4.26863 4.26863 4 4.6 4H19.4C19.7314 4 20 4.26863 20 4.6Z M17 4V2 M12 4V2 M7 4V2 M7 20V22 M12 20V22 M17 20V22 M20 17H22 M20 12H22 M20 7H22 M4 17H2 M4 12H2 M4 7H2",
-  "lede": {
-   "de": "Der Harness ist die Schleife: Er ruft das Modell auf, merkt sich den Kontext, entscheidet den nächsten Schritt und führt Werkzeugaufrufe aus. Erst er macht aus einem Modell einen Agenten. Es gibt ihn in zwei Sorten: fertige Programme, die du installierst und benutzt — und Baukästen, mit denen Programmierer:innen eigene bauen.",
-   "en": "The harness is the loop: it calls the model, keeps the context, decides the next step, and runs tool calls. It is what turns a model into an agent. It comes in two kinds: finished programs you install and use — and toolkits developers build their own with."
-  },
-  "groups": [
-   {
-    "label": {
-     "de": "Agenten-Umgebungen",
-     "en": "Agent environments"
-    },
-    "items": [
-     {
-      "n": "Claude Code",
-      "v": "Anthropic",
-      "k": "Claude Code"
-     },
-     {
-      "n": "Agent SDK",
-      "v": "Anthropic",
-      "k": "Agent SDK"
-     },
-     {
-      "n": "ChatGPT",
-      "v": "OpenAI",
-      "k": "ChatGPT"
-     },
-     {
-      "n": "OpenAI Codex",
-      "v": "OpenAI",
-      "k": "OpenAI Codex"
-     },
-     {
-      "n": "Agents SDK",
-      "v": "OpenAI",
-      "k": "Agents SDK"
-     },
-     {
-      "n": "Kimi Code",
-      "v": "Moonshot AI",
-      "k": "Kimi Code"
-     },
-     {
-      "n": "ZCode",
-      "v": "Z.AI",
-      "k": "ZCode"
-     },
-     {
-      "n": "Grok Build",
-      "v": "xAI",
-      "k": "Grok Build"
-     },
-     {
-      "n": "DeepSeek Harness",
-      "v": {
-       "de": "offen · Vorschau",
-       "en": "open · preview"
-      },
-      "k": "DeepSeek Harness"
-     },
-     {
-      "n": "DeepSeek-Reasonix",
-      "v": {
-       "de": "Terminal · offen",
-       "en": "terminal · open"
-      },
-      "k": "DeepSeek-Reasonix"
-     },
-     {
-      "n": "Zed",
-      "v": "Editor",
-      "k": "Zed"
-     },
-     {
-      "n": "Cursor",
-      "v": "Anysphere",
-      "k": "Cursor"
-     },
-     {
-      "n": "Augment Code",
-      "v": {
-       "de": "grosse Codebasen",
-       "en": "large codebases"
-      },
-      "k": "Augment Code"
-     },
-     {
-      "n": "Muse Code",
-      "v": {
-       "de": "Meta · Terminal",
-       "en": "Meta · terminal"
-      },
-      "k": "Muse Code"
-     },
-     {
-      "n": "OpenCode",
-      "v": {
-       "de": "offen · jedes Modell",
-       "en": "open · any model"
-      },
-      "k": "OpenCode"
-     },
-     {
-      "n": "Devin CLI",
-      "v": {
-       "de": "zwei Modelle je Sitzung",
-       "en": "two models per session"
-      },
-      "k": "Devin CLI"
-     },
-     {
-      "n": "Osaurus",
-      "v": {
-       "de": "Mac · lokal",
-       "en": "Mac · local"
-      },
-      "k": "Osaurus"
-     },
-     {
-      "n": "Berd",
-      "v": "Block",
-      "k": "Berd"
-     },
-     {
-      "n": "Conductor",
-      "v": "Melty Labs",
-      "k": "Conductor"
-     },
-     {
-      "n": "Goose",
-      "v": {
-       "de": "Terminal · App · API",
-       "en": "terminal · app · API"
-      },
-      "k": "Goose"
-     },
-     {
-      "n": "Aider",
-      "v": {
-       "de": "Terminal · Git",
-       "en": "terminal · Git"
-      },
-      "k": "Aider"
-     },
-     {
-      "n": "Pi",
-      "v": {
-       "de": "Terminal · erweiterbar",
-       "en": "terminal · extensible"
-      },
-      "k": "Pi"
-     },
-     {
-      "n": "Hermes Agent",
-      "v": "Nous Research",
-      "k": "Hermes Agent"
-     },
-     {
-      "n": "Odysseus",
-      "v": "self-hosted",
-      "k": "Odysseus"
-     },
-     {
-      "n": "Bionic",
-      "v": "LM Studio",
-      "k": "Bionic"
-     },
-     {
-      "n": "OpenClaw",
-      "v": {
-       "de": "persönlicher Agent",
-       "en": "personal agent"
-      },
-      "k": "OpenClaw"
-     },
-     {
-      "n": "Nod",
-      "v": {
-       "de": "n8n · persönlicher Agent",
-       "en": "n8n · personal agent"
-      },
-      "k": "Nod"
-     },
-     {
-      "n": "Manus",
-      "v": {
-       "de": "Cloud · eigenständig",
-       "en": "cloud · autonomous"
-      },
-      "k": "Manus"
-     }
-    ]
-   },
-   {
-    "label": "Frameworks",
-    "items": [
-     {
-      "n": "LangGraph",
-      "v": "LangChain",
-      "k": "LangGraph"
-     },
-     {
-      "n": "LangChain",
-      "v": "Framework",
-      "k": "LangChain"
-     },
-     {
-      "n": "CrewAI",
-      "v": {
-       "de": "Multi-Agent",
-       "en": "Multi-agent"
-      },
-      "k": "CrewAI"
-     },
-     {
-      "n": "Paperclip",
-      "v": {
-       "de": "Plattform",
-       "en": "Platform"
-      },
-      "k": "Paperclip"
-     },
-     {
-      "n": "MS Agent Framework",
-      "v": "Microsoft",
-      "k": "MS Agent Framework"
-     },
-     {
-      "n": "Google ADK",
-      "v": "Google",
-      "k": "Google ADK"
-     }
-    ]
-   }
-  ],
-  "insight": {
-   "text": {
-    "de": "Ohne Harness ist ein LLM nur ein <b>sehr schneller Plauderer</b>. Die Schleife macht den Unterschied.",
-    "en": "Without a harness, an LLM is just a <b>very fast talker</b>. The loop makes the difference."
-   },
-   "warn": false
-  }
- },
- {
-  "id": "skills",
-  "n": "03",
-  "name": "Skills",
-  "tag": {
-   "de": "Das Wissen",
-   "en": "The knowledge"
-  },
-  "color": "var(--lime)",
-  "glyph": "M22 14V6C22 4.34315 20.6569 3 19 3H9C7.34315 3 6 4.34315 6 6V13 M12 21H6C3.79086 21 2 19.2091 2 17C2 14.7909 3.79086 13 6 13H17H18C15.7909 13 14 14.7909 14 17C14 19.2091 15.7909 21 18 21C20.2091 21 22 19.2091 22 17V14",
-  "lede": {
-   "de": "So bringst du deinem Agenten etwas einmal bei, statt es bei jeder Anfrage neu zu erklären: Ein Skill ist eine Textdatei mit Fachwissen, Abläufen und Stilregeln. Der Agent lädt sie nur, wenn die Aufgabe dazu passt — das hält seinen Kopf frei und spart Kosten.",
-   "en": "This is how you teach your agent something once instead of explaining it with every request: a skill is a text file holding know-how, procedures and style rules. The agent loads it only when the task calls for it — which keeps its head clear and saves cost."
-  },
-  "groups": [
-   {
-    "label": {
-     "de": "Wo es Skills gibt",
-     "en": "Where to find skills"
-    },
-    "items": [
-     {
-      "n": "Anthropic Agent Skills",
-      "v": "Office & PDF",
-      "k": "Anthropic Agent Skills"
-     },
-     {
-      "n": "agentskills.io",
-      "v": {
-       "de": "offener Standard",
-       "en": "open standard"
-      },
-      "k": "agentskills.io"
-     },
-     {
-      "n": "skills.sh",
-      "v": {
-       "de": "Marktplatz",
-       "en": "Marketplace"
-      },
-      "k": "skills.sh"
-     },
-     {
-      "n": "find-skills",
-      "v": {
-       "de": "Agent sucht lassen",
-       "en": "let the agent search"
-      },
-      "k": "find-skills"
-     },
-     {
-      "n": "Agents CLI",
-      "v": {
-       "de": "Google-Agenten bauen",
-       "en": "build Google agents"
-      },
-      "k": "Agents CLI"
-     },
-     {
-      "n": "Impeccable",
-      "v": {
-       "de": "Design",
-       "en": "design"
-      },
-      "k": "Impeccable"
-     },
-     {
-      "n": "Bauhaus Digital",
-      "v": {
-       "de": "Design-Methode",
-       "en": "design method"
-      },
-      "k": "bauhaus-digital"
-     },
-     {
-      "n": "unslop",
-      "v": {
-       "de": "Optik reparieren",
-       "en": "repair the look"
-      },
-      "k": "unslop"
-     },
-     {
-      "n": "skill-creator",
-      "v": {
-       "de": "eigene bauen",
-       "en": "build your own"
-      },
-      "k": "skill-creator"
-     },
-     {
-      "n": "archify",
-      "v": {
-       "de": "Diagramme",
-       "en": "diagrams"
-      },
-      "k": "archify"
-     },
-     {
-      "n": "Distilly",
-      "v": {
-       "de": "Persona",
-       "en": "persona"
-      },
-      "k": "Distilly"
-     },
-     {
-      "n": {
-       "de": "Unternehmens-Skills",
-       "en": "Team skills"
-      },
-      "v": {
-       "de": "eigenes Know-how",
-       "en": "your own know-how"
-      },
-      "k": "eigene-skills"
-     },
-     {
-      "n": "customer-research",
-      "v": {
-       "de": "Kundenforschung",
-       "en": "customer research"
-      },
-      "k": "customer-research"
-     },
-     {
-      "n": "cro",
-      "v": {
-       "de": "Conversion",
-       "en": "conversion"
-      },
-      "k": "cro"
-     },
-     {
-      "n": "copywriting",
-      "v": {
-       "de": "Werbetexte",
-       "en": "page copy"
-      },
-      "k": "copywriting"
-     },
-     {
-      "n": "video",
-      "v": {
-       "de": "Videoproduktion",
-       "en": "video production"
-      },
-      "k": "video"
-     },
-     {
-      "n": "Story Bible Builder",
-      "v": {
-       "de": "Serien-Bibel",
-       "en": "story bible"
-      },
-      "k": "story-bible-builder"
-     },
-     {
-      "n": "Castkit",
-      "v": {
-       "de": "Figuren-Referenzen",
-       "en": "character references"
-      },
-      "k": "castkit"
-     },
-     {
-      "n": "Scenecraft",
-      "v": {
-       "de": "Szenen-Plates",
-       "en": "scene plates"
-      },
-      "k": "scenecraft"
-     },
-     {
-      "n": "Shotcaller",
-      "v": {
-       "de": "Seedance-Prompts",
-       "en": "Seedance prompts"
-      },
-      "k": "shotcaller"
-     },
-     {
-      "n": "Motiondojo",
-      "v": "Motion Transfer",
-      "k": "motiondojo"
-     },
-     {
-      "n": "grill-with-docs",
-      "v": {
-       "de": "Interview",
-       "en": "interview"
-      },
-      "k": "grill-with-docs"
-     },
-     {
-      "n": "premortem",
-      "v": {
-       "de": "Risiko",
-       "en": "risk"
-      },
-      "k": "premortem"
-     },
-     {
-      "n": "research",
-      "v": "Matt Pocock",
-      "k": "research"
-     },
-     {
-      "n": "literature-review",
-      "v": {
-       "de": "Literatur & Zitate",
-       "en": "literature & citations"
-      },
-      "k": "literature-review"
-     },
-     {
-      "n": "qa",
-      "v": "Matt Pocock",
-      "k": "qa"
-     },
-     {
-      "n": "to-questionnaire",
-      "v": "Matt Pocock",
-      "k": "to-questionnaire"
-     },
-     {
-      "n": "BRAIN.md",
-      "v": "MindMux",
-      "k": "BRAIN.md"
-     },
-     {
-      "n": "Excalidraw",
-      "v": {
-       "de": "Diagramme",
-       "en": "diagrams"
-      },
-      "k": "excalidraw-skill"
-     },
-     {
-      "n": "NotebookLM",
-      "v": {
-       "de": "Quellen & Podcasts",
-       "en": "sources & podcasts"
-      },
-      "k": "notebooklm-py"
-     },
-     {
-      "n": "Remotion",
-      "v": {
-       "de": "Video aus Code",
-       "en": "video from code"
-      },
-      "k": "remotion-skill"
-     },
-     {
-      "n": "Obsidian",
-      "v": {
-       "de": "Notizen",
-       "en": "notes"
-      },
-      "k": "obsidian-skills"
-     },
-     {
-      "n": "Feature Dev",
-      "v": {
-       "de": "Workflow-Plugin",
-       "en": "workflow plugin"
-      },
-      "k": "feature-dev"
-     },
-     {
-      "n": "Superpowers",
-      "v": {
-       "de": "TDD-Methodik",
-       "en": "TDD methodology"
-      },
-      "k": "superpowers"
-     },
-     {
-      "n": "CLAUDE.md",
-      "v": {
-       "de": "Projektgedächtnis",
-       "en": "project memory"
-      },
-      "k": "claude-md-management"
-     },
-     {
-      "n": "humanizer",
-      "v": {
-       "de": "KI-Muster raus, englisch",
-       "en": "AI patterns out, English"
-      },
-      "k": "humanizer"
-     },
-     {
-      "n": "vermenschlichen",
-      "v": {
-       "de": "KI-Muster raus, deutsch",
-       "en": "AI patterns out, German"
-      },
-      "k": "vermenschlichen"
-     },
-     {
-      "n": "scroll-craft",
-      "v": {
-       "de": "Scroll-Landingpages",
-       "en": "scroll landing pages"
-      },
-      "k": "scroll-craft"
-     },
-     {
-      "n": "security-audit",
-      "v": {
-       "de": "Sicherheitsprüfung",
-       "en": "security audit"
-      },
-      "k": "security-audit"
-     },
-     {
-      "n": "teach",
-      "v": {
-       "de": "Kurs statt Chat",
-       "en": "a course, not a chat"
-      },
-      "k": "teach"
-     },
-     {
-      "n": "grill-me",
-      "v": {
-       "de": "Verhör vor dem Bauen",
-       "en": "interrogation before building"
-      },
-      "k": "grill-me"
-     },
-     {
-      "n": "watch",
-      "v": {
-       "de": "Videos sehen",
-       "en": "watch video"
-      },
-      "k": "watch"
-     },
-     {
-      "n": "meeting-notes",
-      "v": {
-       "de": "Protokolle",
-       "en": "meeting minutes"
-      },
-      "k": "meeting-notes"
-     },
-     {
-      "n": "higgsfield-soul-id",
-      "v": {
-       "de": "Figur behalten",
-       "en": "keep a character"
-      },
-      "k": "higgsfield-soul-id"
-     },
-     {
-      "n": "social",
-      "v": {
-       "de": "Redaktionsplan",
-       "en": "editorial plan"
-      },
-      "k": "social"
-     },
-     {
-      "n": "offers",
-      "v": {
-       "de": "Angebot bauen",
-       "en": "offer design"
-      },
-      "k": "offers"
-     },
-     {
-      "n": "n8n Skills",
-      "v": {
-       "de": "Abläufe & Fehler",
-       "en": "workflows & errors"
-      },
-      "k": "n8n-skills"
-     },
-     {
-      "n": "Azure Skills",
-      "v": {
-       "de": "Microsoft · mit MCP",
-       "en": "Microsoft · with MCP"
-      },
-      "k": "azure-skills"
-     },
-     {
-      "n": "Lark/Feishu CLI",
-      "v": {
-       "de": "Büro-Suite",
-       "en": "office suite"
-      },
-      "k": "lark-cli"
-     }
-    ]
-   }
-  ],
-  "insight": {
-   "text": {
-    "de": "<b>Faustregel:</b> Skills liefern Wissen, MCP liefert Zugriff.",
-    "en": "<b>Rule of thumb:</b> skills deliver knowledge, MCP delivers access."
-   },
-   "warn": false
-  }
- },
- {
-  "id": "mcp",
-  "n": "04",
-  "name": "MCP",
-  "tag": {
-   "de": "Der Anschluss",
-   "en": "The connector"
-  },
-  "color": "var(--violet)",
-  "glyph": "M12 13.1538V21 M17 8.38452V11.1538C17 12.2583 16.1046 13.1538 15 13.1538H9C7.89543 13.1538 7 12.2583 7 11.1538V8.38452C7 7.27995 7.89543 6.38452 9 6.38452H15C16.1046 6.38452 17 7.27995 17 8.38452Z M15.3334 6.38462V3 M8.66663 6.38462V3",
-  "lede": {
-   "de": "Das Model Context Protocol ist das USB-C der KI: ein offener Standard der Linux Foundation. Darüber erreicht jeder Agent jedes Werkzeug auf dieselbe Weise. Über 40.000 Server im offiziellen Register.",
-   "en": "The Model Context Protocol is the USB-C of AI: an open standard from the Linux Foundation. Through it, every agent reaches every tool the same way. Over 40,000 servers in the official registry."
-  },
-  "groups": [
-   {
-    "label": {
-     "de": "Standard & bekannte Server",
-     "en": "Standard & well-known servers"
-    },
-    "items": [
-     {
-      "n": "Model Context Protocol",
-      "v": "Standard",
-      "k": "Model Context Protocol"
-     },
-     {
-      "n": "Playwright",
-      "v": "Browser",
-      "k": "Playwright-mcp"
-     },
-     {
-      "n": "GitHub",
-      "v": "Repos/PRs",
-      "k": "github-mcp"
-     },
-     {
-      "n": "Filesystem",
-      "v": {
-       "de": "Dateien",
-       "en": "Files"
-      },
-      "k": "filesystem-mcp"
-     },
-     {
-      "n": "Slack",
-      "v": {
-       "de": "Nachrichten",
-       "en": "Messages"
-      },
-      "k": "slack-mcp"
-     },
-     {
-      "n": "Postgres",
-      "v": {
-       "de": "Datenbank",
-       "en": "Database"
-      },
-      "k": "postgres-mcp"
-     },
-     {
-      "n": "Supabase",
-      "v": {
-       "de": "Datenbank",
-       "en": "Database"
-      },
-      "k": "supabase-mcp"
-     },
-     {
-      "n": "Google Drive",
-      "v": {
-       "de": "Docs & Kalender",
-       "en": "Docs & calendar"
-      },
-      "k": "gdrive-mcp"
-     },
-     {
-      "n": "Gmail",
-      "v": {
-       "de": "Postfach",
-       "en": "Inbox"
-      },
-      "k": "gmail-mcp"
-     },
-     {
-      "n": {
-       "de": "Websuche",
-       "en": "Web search"
-      },
-      "v": "Tavily",
-      "k": "tavily-mcp"
-     },
-     {
-      "n": "PDF",
-      "v": "PyMuPDF",
-      "k": "pdf-mcp"
-     },
-     {
-      "n": "Excel",
-      "v": {
-       "de": "Tabellen",
-       "en": "spreadsheets"
-      },
-      "k": "excel-mcp"
-     },
-     {
-      "n": "Statista",
-      "v": {
-       "de": "Marktdaten · lizenzpflichtig",
-       "en": "market data · licensed"
-      },
-      "k": "Statista Connect"
-     },
-     {
-      "n": {
-       "de": "Gedächtnis",
-       "en": "Memory"
-      },
-      "v": {
-       "de": "Wissensgraph",
-       "en": "knowledge graph"
-      },
-      "k": "memory-mcp"
-     },
-     {
-      "n": "OpenViking",
-      "v": {
-       "de": "Kontext",
-       "en": "context"
-      },
-      "k": "OpenViking"
-     },
-     {
-      "n": "gbrain",
-      "v": {
-       "de": "Gehirn · lokal",
-       "en": "brain · local"
-      },
-      "k": "gbrain"
-     },
-     {
-      "n": "DaVinci Resolve",
-      "v": {
-       "de": "Videoschnitt",
-       "en": "video editing"
-      },
-      "k": "davinci-resolve-mcp"
-     },
-     {
-      "n": "Buffer",
-      "v": {
-       "de": "Soziale Netzwerke",
-       "en": "Social networks"
-      },
-      "k": "buffer-mcp"
-     },
-     {
-      "n": "Higgsfield",
-      "v": {
-       "de": "Medien-Modelle",
-       "en": "media models"
-      },
-      "k": "higgsfield-mcp"
-     },
-     {
-      "n": "Context7",
-      "v": {
-       "de": "aktuelle Doku",
-       "en": "current docs"
-      },
-      "k": "context7"
-     },
-     {
-      "n": "Firecrawl",
-      "v": {
-       "de": "Web als Markdown",
-       "en": "web as markdown"
-      },
-      "k": "firecrawl"
-     },
-     {
-      "n": "Playwright CLI",
-      "v": {
-       "de": "Browser · CLI",
-       "en": "browser · CLI"
-      },
-      "k": "playwright-cli"
-     }
-    ]
-   }
-  ],
-  "insight": {
-   "text": {
-    "de": "<b>Achtung:</b> Nur vertrauenswürdige Server installieren. Ein bösartiger Server kann den Agenten manipulieren.",
-    "en": "<b>Caution:</b> install only trusted servers. A malicious server can manipulate the agent."
-   },
-   "warn": true
-  }
- },
- {
-  "id": "tools",
-  "n": "05",
-  "name": "Tools",
-  "tag": {
-   "de": "Die Ausführung",
-   "en": "The hands"
-  },
-  "color": "var(--pink)",
-  "glyph": "M10.0503 10.6066L2.97923 17.6777C2.19818 18.4587 2.19818 19.725 2.97923 20.5061V20.5061C3.76027 21.2871 5.0266 21.2871 5.80765 20.5061L12.8787 13.435 M10.0502 10.6066C9.20638 8.45358 9.37134 5.6286 11.1109 3.88909C12.8504 2.14957 16.0606 1.76777 17.8284 2.82843L14.7877 5.8691L14.5051 8.98014L17.6161 8.69753L20.6568 5.65685C21.7175 7.42462 21.3357 10.6349 19.5961 12.3744C17.8566 14.1139 15.0316 14.2789 12.8786 13.435",
-  "lede": {
-   "de": "Werkzeuge führen aus, was das Modell beschließt: suchen, rechnen, lesen, schreiben, Nachrichten verschicken. Alles, was eine API hat, kann ein Werkzeug sein.",
-   "en": "Tools carry out what the model decides: search, calculate, read, write, send messages. Anything with an API can be a tool."
-  },
-  "groups": [
-   {
-    "label": {
-     "de": "Was der Agent darf",
-     "en": "What the agent may do"
-    },
-    "items": [
-     {
-      "n": {
-       "de": "Websuche",
-       "en": "Web search"
-      },
-      "v": {
-       "de": "nachschlagen",
-       "en": "look things up"
-      },
-      "k": "tool-suche"
-     },
-     {
-      "n": {
-       "de": "Code-Ausführung",
-       "en": "Code execution"
-      },
-      "v": {
-       "de": "rechnen lassen",
-       "en": "let it compute"
-      },
-      "k": "tool-code"
-     },
-     {
-      "n": {
-       "de": "Dateisystem",
-       "en": "File system"
-      },
-      "v": {
-       "de": "lesen und schreiben",
-       "en": "read and write"
-      },
-      "k": "tool-dateien"
-     },
-     {
-      "n": {
-       "de": "Browser",
-       "en": "Browser"
-      },
-      "v": {
-       "de": "Seiten bedienen",
-       "en": "operate pages"
-      },
-      "k": "tool-browser"
-     },
-     {
-      "n": {
-       "de": "Datenbanken",
-       "en": "Databases"
-      },
-      "v": {
-       "de": "abfragen",
-       "en": "query"
-      },
-      "k": "tool-datenbank"
-     },
-     {
-      "n": {
-       "de": "Kommunikation",
-       "en": "Communication"
-      },
-      "v": {
-       "de": "Mail, Kalender, Chat",
-       "en": "mail, calendar, chat"
-      },
-      "k": "tool-kommunikation"
-     },
-     {
-      "n": {
-       "de": "Medien-Generierung",
-       "en": "Media generation"
-      },
-      "v": {
-       "de": "Bild, Video, Ton",
-       "en": "image, video, sound"
-      },
-      "k": "tool-medien"
-     }
-    ]
-   },
-   {
-    "label": {
-     "de": "Werkzeuge auf dem Rechner",
-     "en": "Tools on the machine"
-    },
-    "items": [
-     {
-      "n": "FFmpeg",
-      "v": {
-       "de": "Schnitt und Formate · CLI",
-       "en": "cutting and formats · CLI"
-      },
-      "k": "FFmpeg"
-     },
-     {
-      "n": "MarkItDown",
-      "v": {
-       "de": "Dateien zu Markdown · CLI",
-       "en": "files to Markdown · CLI"
-      },
-      "k": "MarkItDown"
-     },
-     {
-      "n": "Pandoc",
-      "v": {
-       "de": "Dokumente und Formate · CLI",
-       "en": "documents and formats · CLI"
-      },
-      "k": "Pandoc"
-     },
-     {
-      "n": "SearXNG",
-      "v": {
-       "de": "Metasuche · selbst betrieben",
-       "en": "metasearch · self-hosted"
-      },
-      "k": "SearXNG"
-     },
-     {
-      "n": "Zotero",
-      "v": {
-       "de": "Quellen und Zitate",
-       "en": "sources and citations"
-      },
-      "k": "Zotero"
-     }
-    ]
-   },
-   {
-    "label": {
-     "de": "Ausführung in der Cloud",
-     "en": "Execution in the cloud"
-    },
-    "items": [
-     {
-      "n": "E2B",
-      "v": {
-       "de": "Sandbox pro Sitzung",
-       "en": "sandbox per session"
-      },
-      "k": "E2B"
-     },
-     {
-      "n": "Browserbase",
-      "v": {
-       "de": "Browser in der Cloud · MCP und SDK",
-       "en": "browsers in the cloud · MCP and SDK"
-      },
-      "k": "Browserbase"
-     }
-    ]
-   },
-   {
-    "label": {
-     "de": "Ausliefern",
-     "en": "Shipping"
-    },
-    "items": [
-     {
-      "n": "Railway",
-      "v": {
-       "de": "Apps und Datenbanken · MCP und CLI",
-       "en": "apps and databases · MCP and CLI"
-      },
-      "k": "Railway"
-     }
-    ]
-   }
-  ],
-  "insight": {
-   "text": {
-    "de": "<b>Grundsatz minimaler Rechte:</b> Gib dem Agenten nur die Werkzeuge, die die Aufgabe wirklich braucht.",
-    "en": "<b>Least privilege:</b> give the agent only the tools the task actually needs."
-   },
-   "warn": false
-  }
- },
- {
-  "id": "media",
-  "n": "06",
-  "name": {
-   "de": "Medien-Modelle",
-   "en": "Media models"
-  },
-  "tag": {
-   "de": "Die Sinne",
-   "en": "The senses"
-  },
-  "color": "var(--sky)",
-  "glyph": "M2 19V9C2 7.89543 2.89543 7 4 7H4.5C5.12951 7 5.72229 6.70361 6.1 6.2L8.32 3.24C8.43331 3.08892 8.61115 3 8.8 3H15.2C15.3889 3 15.5667 3.08892 15.68 3.24L17.9 6.2C18.2777 6.70361 18.8705 7 19.5 7H20C21.1046 7 22 7.89543 22 9V19C22 20.1046 21.1046 21 20 21H4C2.89543 21 2 20.1046 2 19Z M12 17C14.2091 17 16 15.2091 16 13C16 10.7909 14.2091 9 12 9C9.79086 9 8 10.7909 8 13C8 15.2091 9.79086 17 12 17Z",
-  "lede": {
-   "de": "Für Bild, Video und Stimme gibt es Spezialisten. Der Agent schreibt das Skript. Diese Modelle setzen es in Pixel und Schall um. Solches Erschaffen nennt man generative KI — der Baustein umfasst daneben die Sinne, die zuhören.",
-   "en": "For image, video, and voice there are specialists. The agent writes the script. These models turn it into pixels and sound. The creating counts as generative AI — the block also includes the senses that listen."
-  },
-  "groups": [
-   {
-    "label": {
-     "de": "Bild",
-     "en": "Image"
-    },
-    "items": [
-     {
-      "n": "GPT Image 2",
-      "v": "OpenAI",
-      "k": "GPT Image 2"
-     },
-     {
-      "n": "Midjourney V8.2",
-      "v": "Midjourney",
-      "k": "Midjourney V8.2"
-     },
-     {
-      "n": "FLUX.2",
-      "v": "Black Forest Labs",
-      "k": "FLUX.2"
-     },
-     {
-      "n": "Qwen-Image",
-      "v": "Alibaba",
-      "k": "Qwen-Image"
-     },
-     {
-      "n": "ComfyUI",
-      "v": {
-       "de": "Bild & Video · lokal",
-       "en": "image & video · local"
-      },
-      "k": "ComfyUI"
-     },
-     {
-      "n": "Nano Banana",
-      "v": "Google",
-      "k": "Nano Banana"
-     },
-     {
-      "n": "Ideogram",
-      "v": {
-       "de": "Bild+Text",
-       "en": "Image+text"
-      },
-      "k": "Ideogram"
-     },
-     {
-      "n": "Recraft",
-      "v": {
-       "de": "Vektor+Foto",
-       "en": "Vector+photo"
-      },
-      "k": "Recraft"
-     },
-     {
-      "n": "Seedream",
-      "v": "ByteDance",
-      "k": "Seedream"
-     }
-    ]
-   },
-   {
-    "label": "Video",
-    "items": [
-     {
-      "n": "Veo 3.1",
-      "v": "Google",
-      "k": "Veo 3.1"
-     },
-     {
-      "n": "Kling 3.0",
-      "v": "Kuaishou",
-      "k": "Kling 3.0"
-     },
-     {
-      "n": "Seedance 2.5",
-      "v": "ByteDance",
-      "k": "Seedance 2.5"
-     },
-     {
-      "n": "Wan 3.0",
-      "v": {
-       "de": "Alibaba · API",
-       "en": "Alibaba · API"
-      },
-      "k": "Wan 3.0"
-     },
-     {
-      "n": "Runway",
-      "v": "Gen-4",
-      "k": "Runway"
-     },
-     {
-      "n": "Luma",
-      "v": "Dream Machine",
-      "k": "Luma"
-     },
-     {
-      "n": "Higgsfield",
-      "v": {
-       "de": "Kamera",
-       "en": "Camera"
-      },
-      "k": "Higgsfield"
-     },
-     {
-      "n": "HyperFrames",
-      "v": {
-       "de": "HTML → Video",
-       "en": "HTML → video"
-      },
-      "k": "HyperFrames"
-     }
-    ]
-   },
-   {
-    "label": "Audio",
-    "items": [
-     {
-      "n": "ElevenLabs Eleven v3",
-      "v": {
-       "de": "Stimme (TTS)",
-       "en": "Voice (TTS)"
-      },
-      "k": "ElevenLabs Eleven v3"
-     },
-     {
-      "n": "Suno v5.5",
-      "v": {
-       "de": "Musik",
-       "en": "Music"
-      },
-      "k": "Suno v5.5"
-     },
-     {
-      "n": "Stable Audio 3",
-      "v": {
-       "de": "Sound · offen",
-       "en": "Sound · open"
-      },
-      "k": "Stable Audio 3"
-     },
-     {
-      "n": "Whisper",
-      "v": {
-       "de": "STT · offen",
-       "en": "STT · open"
-      },
-      "k": "Whisper"
-     },
-     {
-      "n": "Kokoro",
-      "v": {
-       "de": "TTS · offen",
-       "en": "TTS · open"
-      },
-      "k": "Kokoro"
-     },
-     {
-      "n": "Voxtral",
-      "v": {
-       "de": "Audio-LLM",
-       "en": "Audio LLM"
-      },
-      "k": "Voxtral"
-     },
-     {
-      "n": "Wispr Flow",
-      "v": {
-       "de": "Diktieren",
-       "en": "Dictation"
-      },
-      "k": "Wispr Flow"
-     },
-     {
-      "n": "OpenWhispr",
-      "v": {
-       "de": "Diktieren · offen",
-       "en": "Dictation · open"
-      },
-      "k": "OpenWhispr"
-     },
-     {
-      "n": "FreeFlow",
-      "v": {
-       "de": "Diktieren · offen",
-       "en": "Dictation · open"
-      },
-      "k": "FreeFlow"
-     },
-     {
-      "n": "Anarlog",
-      "v": {
-       "de": "Meetings · offen",
-       "en": "Meetings · open"
-      },
-      "k": "Anarlog"
-     }
-    ]
-   }
-  ],
-  "insight": {
-   "text": {
-    "de": "Der Agent <b>schreibt das Drehbuch</b>. Diese Modelle sind Bühne und Orchester zugleich.",
-    "en": "The agent <b>writes the screenplay</b>. These models are stage and orchestra at once."
-   },
-   "warn": false
-  }
- },
- {
-  "id": "design",
-  "n": "07",
-  "name": {
-   "de": "Arbeitsumgebung",
-   "en": "Workspace"
-  },
-  "tag": {
-   "de": "Der Ort",
-   "en": "The place"
-  },
-  "color": "var(--amber)",
-  "glyph": "M4 7L4 17 M1 7L23 7 M4 10L20 10 M14 14H20 M20 7L20 17 M14 7L14 17 M17 10L17 11 M17 14L17 15",
-  "lede": {
-   "de": "Die Anwendung, in der dein Ergebnis Gestalt annimmt: ein Entwurfswerkzeug, ein Notizsystem, ein Editor. Agenten lesen und verändern sie per MCP. Damit steht das Werkzeug nicht mehr am Ende der Kette, sondern an ihrem Anfang.",
-   "en": "The application where your result takes shape: a design tool, a notes system, an editor. Agents read and modify them via MCP. That puts the tool at the start of the chain, not the end."
-  },
-  "groups": [
-   {
-    "label": {
-     "de": "Entwerfen und bauen",
-     "en": "Design and build"
-    },
-    "items": [
-     {
-      "n": "Figma",
-      "v": "Standard + MCP",
-      "k": "Figma"
-     },
-     {
-      "n": "pencil.dev",
-      "v": {
-       "de": "KI-nativ",
-       "en": "AI-native"
-      },
-      "k": "pencil.dev"
-     },
-     {
-      "n": "Penpot",
-      "v": {
-       "de": "offen",
-       "en": "open"
-      },
-      "k": "Penpot"
-     },
-     {
-      "n": "Paper",
-      "v": {
-       "de": "HTML/CSS-Canvas",
-       "en": "HTML/CSS canvas"
-      },
-      "k": "Paper"
-     },
-     {
-      "n": "Antigravity 2.0",
-      "v": "Google",
-      "k": "Antigravity 2.0"
-     },
-     {
-      "n": "Google Stitch",
-      "v": {
-       "de": "Skizze→UI",
-       "en": "Sketch to UI"
-      },
-      "k": "Google Stitch"
-     },
-     {
-      "n": "v0",
-      "v": "Vercel",
-      "k": "v0"
-     },
-     {
-      "n": "Glaze",
-      "v": {
-       "de": "Mac-Apps",
-       "en": "Mac apps"
-      },
-      "k": "Glaze"
-     },
-     {
-      "n": "Lovable",
-      "v": {
-       "de": "App-Gen",
-       "en": "App gen"
-      },
-      "k": "Lovable"
-     },
-     {
-      "n": "Bolt.new",
-      "v": "StackBlitz",
-      "k": "Bolt.new"
-     },
-     {
-      "n": "Onlook",
-      "v": {
-       "de": "auf echtem Code",
-       "en": "on real code"
-      },
-      "k": "Onlook"
-     },
-     {
-      "n": "Claude Design",
-      "v": "Anthropic",
-      "k": "Claude Design"
-     },
-     {
-      "n": "OpenDesign",
-      "v": {
-       "de": "offen · lokal",
-       "en": "open · local"
-      },
-      "k": "OpenDesign"
-     },
-     {
-      "n": "OpenPencil",
-      "v": {
-       "de": "offen · Vektor",
-       "en": "open · vector"
-      },
-      "k": "OpenPencil"
-     },
-     {
-      "n": "Doop",
-      "v": {
-       "de": "offen · Leinwand",
-       "en": "open · canvas"
-      },
-      "k": "Doop"
-     },
-     {
-      "n": "Uizard",
-      "v": {
-       "de": "UI-Gen",
-       "en": "UI gen"
-      },
-      "k": "Uizard"
-     },
-     {
-      "n": "Relume",
-      "v": "Sitemap",
-      "k": "Relume"
-     },
-     {
-      "n": "Xcode",
-      "v": "Apple · iOS",
-      "k": "Xcode"
-     }
-    ]
-   },
-   {
-    "label": {
-     "de": "Sammeln und notieren",
-     "en": "Collect and note"
-    },
-    "items": [
-     {
-      "n": "Gemini Notebook",
-      "v": "Google",
-      "k": "Gemini Notebook"
-     },
-     {
-      "n": "Perplexity",
-      "v": {
-       "de": "Recherche",
-       "en": "research"
-      },
-      "k": "Perplexity"
-     },
-     {
-      "n": "Obsidian",
-      "v": {
-       "de": "Notizen",
-       "en": "notes"
-      },
-      "k": "Obsidian"
-     },
-     {
-      "n": "Internxt",
-      "v": {
-       "de": "Speicher",
-       "en": "storage"
-      },
-      "k": "Internxt"
-     },
-     {
-      "n": "Notion",
-      "v": "Team-Wissen",
-      "k": "Notion"
-     },
-     {
-      "n": "Rows",
-      "v": {
-       "de": "Tabellen",
-       "en": "spreadsheets"
-      },
-      "k": "Rows"
-     }
-    ]
-   },
-   {
-    "id": "schnitt",
-    "label": {
-     "de": "Schneiden und montieren",
-     "en": "Edit and assemble"
-    },
-    "items": [
-     {
-      "n": {
-       "de": "iMovie",
-       "en": "iMovie"
-      },
-      "v": {
-       "de": "Apple · gratis",
-       "en": "Apple · free"
-      },
-      "k": "iMovie"
-     },
-     {
-      "n": {
-       "de": "Final Cut Pro",
-       "en": "Final Cut Pro"
-      },
-      "v": {
-       "de": "Apple · Kauf",
-       "en": "Apple · one-time purchase"
-      },
-      "k": "Final Cut Pro"
-     },
-     {
-      "n": {
-       "de": "Premiere Pro",
-       "en": "Premiere Pro"
-      },
-      "v": {
-       "de": "Adobe · Abo",
-       "en": "Adobe · subscription"
-      },
-      "k": "Premiere Pro"
-     },
-     {
-      "n": {
-       "de": "DaVinci Resolve",
-       "en": "DaVinci Resolve"
-      },
-      "v": {
-       "de": "Blackmagic · Gratisfassung",
-       "en": "Blackmagic · free edition"
-      },
-      "k": "DaVinci Resolve"
-     },
-     {
-      "n": {
-       "de": "Avid Media Composer",
-       "en": "Avid Media Composer"
-      },
-      "v": {
-       "de": "Avid · Abo",
-       "en": "Avid · subscription"
-      },
-      "k": "Avid Media Composer"
-     },
-     {
-      "n": {
-       "de": "CapCut",
-       "en": "CapCut"
-      },
-      "v": {
-       "de": "ByteDance · gratis",
-       "en": "ByteDance · free"
-      },
-      "k": "CapCut"
-     },
-     {
-      "n": "Edits",
-      "v": {
-       "de": "Instagram · gratis",
-       "en": "Instagram · free"
-      },
-      "k": "Edits"
-     },
-     {
-      "n": {
-       "de": "Shotcut",
-       "en": "Shotcut"
-      },
-      "v": {
-       "de": "quelloffen · gratis",
-       "en": "open source · free"
-      },
-      "k": "Shotcut"
-     },
-     {
-      "n": {
-       "de": "OpenShot",
-       "en": "OpenShot"
-      },
-      "v": {
-       "de": "quelloffen · gratis",
-       "en": "open source · free"
-      },
-      "k": "OpenShot"
-     }
-    ]
-   },
-   {
-    "id": "hosting",
-    "label": {
-     "de": "Veröffentlichen",
-     "en": "Publish"
-    },
-    "items": [
-     {
-      "n": "Hostinger",
-      "v": {
-       "de": "Paket · günstig",
-       "en": "Package · cheap"
-      },
-      "k": "Hostinger"
-     },
-     {
-      "n": "Strato",
-      "v": {
-       "de": "Paket · Server in DE",
-       "en": "Package · servers in DE"
-      },
-      "k": "Strato"
-     },
-     {
-      "n": "IONOS",
-      "v": {
-       "de": "Paket bis Server",
-       "en": "Package to server"
-      },
-      "k": "IONOS"
-     },
-     {
-      "n": "Netlify",
-      "v": {
-       "de": "aus Git · Gratisstufe",
-       "en": "from Git · free tier"
-      },
-      "k": "Netlify"
-     },
-     {
-      "n": "Vercel",
-      "v": {
-       "de": "aus Git · Next.js",
-       "en": "from Git · Next.js"
-      },
-      "k": "Vercel"
-     },
-     {
-      "n": "Cloudflare Pages",
-      "v": {
-       "de": "weltweit · Gratisstufe",
-       "en": "worldwide · free tier"
-      },
-      "k": "Cloudflare Pages"
-     },
-     {
-      "n": "Render",
-      "v": {
-       "de": "Anwendungen · Datenbank",
-       "en": "applications · database"
-      },
-      "k": "Render"
-     },
-     {
-      "n": "Coolify",
-      "v": {
-       "de": "eigener Server · quelloffen",
-       "en": "own server · open source"
-      },
-      "k": "Coolify"
-     }
-    ]
-   },
-   {
-    "label": {
-     "de": "Zusammenarbeiten",
-     "en": "Collaborate"
-    },
-    "items": [
-     {
-      "n": "Buzz",
-      "v": {
-       "de": "Menschen + Agenten",
-       "en": "humans + agents"
-      },
-      "k": "Buzz"
-     }
-    ]
-   },
-   {
-    "label": {
-     "de": "Abläufe automatisieren",
-     "en": "Automate processes"
-    },
-    "items": [
-     {
-      "n": "n8n",
-      "v": {
-       "de": "Workflow-Canvas",
-       "en": "workflow canvas"
-      },
-      "k": "n8n"
-     }
-    ]
-   },
-   {
-    "label": {
-     "de": "Modelle betreiben",
-     "en": "Run models"
-    },
-    "items": [
-     {
-      "n": "OpenRouter",
-      "v": "Aggregator",
-      "k": "OpenRouter"
-     },
-     {
-      "n": "Abacus.AI",
-      "v": "Aggregator",
-      "k": "Abacus.AI"
-     },
-     {
-      "n": "Together AI",
-      "v": "Managed API",
-      "k": "Together AI"
-     },
-     {
-      "n": "Fireworks AI",
-      "v": "Managed API",
-      "k": "Fireworks AI"
-     },
-     {
-      "n": "Groq",
-      "v": "Managed API",
-      "k": "Groq"
-     },
-     {
-      "n": "Replicate",
-      "v": {
-       "de": "Modelle via API",
-       "en": "models via API"
-      },
-      "k": "Replicate"
-     },
-     {
-      "n": "Modal",
-      "v": "Serverless",
-      "k": "Modal"
-     },
-     {
-      "n": "RunPod",
-      "v": "GPU-Stunden",
-      "k": "RunPod"
-     },
-     {
-      "n": "Lambda",
-      "v": "GPU-Stunden",
-      "k": "Lambda"
-     },
-     {
-      "n": "Vast.ai",
-      "v": {
-       "de": "GPU-Marktplatz",
-       "en": "GPU marketplace"
-      },
-      "k": "Vast.ai"
-     },
-     {
-      "n": "Hetzner",
-      "v": {
-       "de": "Server",
-       "en": "servers"
-      },
-      "k": "Hetzner"
-     },
-     {
-      "n": "kie.ai",
-      "v": {
-       "de": "Medien-Modelle gebündelt",
-       "en": "media models bundled"
-      },
-      "k": "kie.ai"
-     }
-    ]
-   }
-  ],
-  "insight": {
-   "text": {
-    "de": "<b>Design</b> ist kein Endprodukt mehr. Es ist der <b>Anfang des Codes</b>.",
-    "en": "<b>Design</b> is no longer a final product. It is the <b>start of the code</b>."
-   },
-   "warn": false
-  }
- }
 ]

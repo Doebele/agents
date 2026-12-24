@@ -375,7 +375,7 @@
    "home": "https://rows.com/",
    "docs": "https://rows.com/docs"
   },
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-11-24"
  },
  "Claude Code": {
@@ -1309,7 +1309,7 @@
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-11-10"
  },
  "Mistral Large 3": {
@@ -1520,7 +1520,7 @@
    "de": "Kostenlos, Open Source (MIT)",
    "en": "Free, open source (MIT)"
   },
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-12-12"
  },
  "vLLM": {
@@ -1992,7 +1992,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-24",
   "plansJahr": {
    "de": "Gratis 125 Credits · Standard 12 $/Mo. bei Jahreszahlung · Pro 28 $/Mo. · Max 76 $/Mo. · Gen-4.5 kostet 12 Credits je Sekunde",
    "en": "Free 125 credits · Standard $12/mo billed annually · Pro $28/mo · Max $76/mo · Gen-4.5 costs 12 credits per second"
@@ -2738,7 +2738,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-10-13"
  },
  "DeepSeek V4": {
@@ -3627,7 +3627,7 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-10-20"
  },
  "Antigravity 2.0": {
@@ -4623,7 +4623,7 @@
   "links": {
    "home": "https://www.strato.de"
   },
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-24",
   "plansJahr": {
    "de": "12-Monats-Tarife: Starter erster Monat 0 €, dann 5 €/Mo. · Basic 1 €/Mo. für 12 Monate, dann 9 € · Plus erster Monat 0 €, dann 12 € · Pro erster Monat 0 €, dann 22 €/Mo. · Einrichtung 0 €",
    "en": "12-month terms: Starter first month €0, then €5/mo · Basic €1/mo for 12 months, then €9 · Plus first month €0, then €12 · Pro first month €0, then €22/mo · setup €0"
@@ -4751,7 +4751,7 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-24",
   "links": {
    "home": "https://www.cloudflare.com/products/pages/"
   },
@@ -5519,7 +5519,7 @@
    "en": "Free (MIT)"
   },
   "billing": ["abo", "api"],
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-10-24"
  },
  "ComfyUI": {
@@ -5660,7 +5660,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-10-20"
  },
  "Goose": {
@@ -5862,7 +5862,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-10-24"
  },
  "research": {
@@ -5895,7 +5895,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-10-24"
  },
  "qa": {
@@ -5928,7 +5928,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-10-24"
  },
  "to-questionnaire": {
@@ -6090,7 +6090,7 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-09-28",
+  "plansChecked": "2026-12-24",
   "icon": "notion",
   "plansJahr": {
    "de": "Gratis · Plus 10 $/Mitglied/Mo. (120 $/Jahr) · Business 20 $/Mitglied/Mo. (240 $/Jahr) · eigene Agenten nach Credits (10 $/1.000)",
@@ -6910,7 +6910,7 @@
   "links": {
    "home": "https://higgsfield.ai/@joeysnoisygroup/blogs/all-my-claude-skills-for-better-prompting"
   },
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-11-02"
  },
  "castkit": {
@@ -6941,7 +6941,7 @@
   "links": {
    "home": "https://higgsfield.ai/@joeysnoisygroup/blogs/all-my-claude-skills-for-better-prompting"
   },
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-11-02"
  },
  "scenecraft": {
@@ -6972,7 +6972,7 @@
   "links": {
    "home": "https://higgsfield.ai/@joeysnoisygroup/blogs/all-my-claude-skills-for-better-prompting"
   },
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-11-02"
  },
  "shotcaller": {
@@ -7002,7 +7002,7 @@
   "links": {
    "home": "https://higgsfield.ai/@joeysnoisygroup/blogs/all-my-claude-skills-for-better-prompting"
   },
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-11-02"
  },
  "motiondojo": {
@@ -7032,7 +7032,7 @@
   "links": {
    "home": "https://higgsfield.ai/@joeysnoisygroup/blogs/all-my-claude-skills-for-better-prompting"
   },
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-11-02"
  },
  "social": {
@@ -7242,7 +7242,7 @@
     }
    ]
   },
-  "plansChecked": "2026-11-02",
+  "plansChecked": "2026-12-24",
   "contentChecked": "2026-11-03"
  },
  "OpenCode": {

@@ -544,7 +544,7 @@
   ],
   "links": {
    "home": "https://chatgpt.com/",
-   "docs": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+   "docs": "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt",
    "code": null
   },
   "contentChecked": "2026-11-10",
@@ -5347,8 +5347,8 @@
    "en": "The open answer to the vendors' design tools — design as a file (.op, JSON-based) instead of a cloud document, including a built-in MCP server for agents from the terminal."
   },
   "links": {
-   "home": "https://github.com/ZSeven-W/openpencil",
-   "code": "https://github.com/ZSeven-W/openpencil"
+   "home": "https://github.com/ZSeven-W/op-studio",
+   "code": "https://github.com/ZSeven-W/op-studio"
   },
   "plans": {
    "de": "Kostenlos (MIT)",
@@ -5721,7 +5721,7 @@
   },
   "links": {
    "home": "https://pi.dev",
-   "docs": "https://docs.pi.dev/latest",
+   "docs": "https://docs.earendil.com/pi/latest",
    "code": "https://github.com/earendil-works/pi"
   },
   "plans": {

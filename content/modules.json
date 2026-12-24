@@ -24,14 +24,14 @@
     },
     "items": [
      {
-      "n": "GPT-6.2 Astra / 6.2 Sol",
+      "n": "GPT-6.3 Astra / 6.2 Sol",
       "v": "OpenAI",
-      "k": "GPT-6.2 Astra / 6.2 Sol"
+      "k": "GPT-6.3 Astra / 6.2 Sol"
      },
      {
-      "n": "Claude Opus 5.5 / Sonnet 5.5",
+      "n": "Claude Opus 5.6 / Sonnet 5.6",
       "v": "Anthropic",
-      "k": "Claude Opus 5.5 / Sonnet 5.5"
+      "k": "Claude Opus 5.6 / Sonnet 5.6"
      },
      {
       "n": "Claude Fable 5.2",

@@ -45,7 +45,7 @@
   {
    "v": "Anthropic",
    "m": "Claude Opus 5.5",
-   "key": "Claude Opus 5.5 / Sonnet 5.5"
+   "key": "Claude Opus 5.6 / Sonnet 5.6"
   },
   {
    "v": "Anthropic",
@@ -55,7 +55,7 @@
   {
    "v": "OpenAI",
    "m": "GPT-6.2 Astra",
-   "key": "GPT-6.2 Astra / 6.2 Sol"
+   "key": "GPT-6.3 Astra / 6.2 Sol"
   },
   {
    "v": "Meta",

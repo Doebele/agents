@@ -2386,8 +2386,8 @@
   "plansChecked": "2026-11-30",
   "contentChecked": "2026-11-10"
  },
- "GPT-6.2 Astra / 6.2 Sol": {
-  "name": "GPT-6.2 Astra / 6.2 Sol",
+ "GPT-6.3 Astra / 6.2 Sol": {
+  "name": "GPT-6.3 Astra / 6.2 Sol",
   "vendor": "OpenAI",
   "cat": {
    "de": "Frontier-Modell · Baustein 01",
@@ -2396,12 +2396,12 @@
   "accent": "var(--cyan)",
   "open": false,
   "blurb": {
-   "de": "OpenAIs Spitzenmodelle, seit November in der Generation 6.2: Astra für die harten Fälle, Sol für den Alltag. Beider stärkstes Feld ist die Agentenarbeit am Bildschirm, also Formulare ausfüllen, im Netz recherchieren, Software selbst installieren. Der Unterschied liegt weniger in der Intelligenz als im Preis: Sol kostet ein Viertel von Astra und liegt im Index von Artificial Analysis fünf Punkte dahinter (57 zu 62).",
-   "en": "OpenAI's frontier models, since November in the 6.2 generation: Astra for the hard cases, Sol for everyday work. Both are at their strongest doing agent work on screen: filling in forms, researching on the web, installing software themselves. The difference is less about intelligence than about price: Sol costs a quarter of Astra and sits five points behind it on the Artificial Analysis index (57 to 62)."
+   "de": "OpenAIs Spitzenmodelle: Astra, seit Dezember in der Generation 6.3, für die harten Fälle, Sol für den Alltag. Beider stärkstes Feld ist die Agentenarbeit am Bildschirm, also Formulare ausfüllen, im Netz recherchieren, Software selbst installieren. Der Unterschied liegt weniger in der Intelligenz als im Preis: Sol kostet ein Viertel von Astra und liegt im Index von Artificial Analysis sieben Punkte dahinter (54 zu 61).",
+   "en": "OpenAI's frontier models: Astra, in the 6.3 generation since December, for the hard cases, Sol for everyday work. Both are at their strongest doing agent work on screen: filling in forms, researching on the web, installing software themselves. The difference is less about intelligence than about price: Sol costs a quarter of Astra and sits seven points behind it on the Artificial Analysis index (54 to 61)."
   },
   "tip": {
-   "de": "Fang mit Sol an. Astra lohnt erst, wenn eine Aufgabe daran scheitert, denn es kostet das Vierfache. Noch billiger ist 6 Luna, dafür fällt es im Index deutlich ab (28 statt 57). Ein Haken bei allen drei: Ab 272.000 Token im Prompt verdoppelt sich der Satz, und die Geschwindigkeitsstufen Fast und Ultrafast kosten das Doppelte beziehungsweise das Sechsfache.",
-   "en": "Start with Sol. Astra is worth it once a task fails on Sol, because it costs four times as much. Cheaper still is 6 Luna, which drops off noticeably on the index (28 instead of 57). One catch on all three: past 272,000 tokens in the prompt the rate doubles, and the Fast and Ultrafast speed tiers cost double and six times respectively."
+   "de": "Fang mit Sol an. Astra lohnt erst, wenn eine Aufgabe daran scheitert, denn es kostet das Vierfache. Noch billiger sind 6.1 Terra und 6 Luna, dafür fallen beide im Index deutlich ab. Ein Haken: Über der Kurz-Kontextgrenze steigen die Sätze — bei Astra auf das Doppelte der Eingabe und das Anderthalbfache der Ausgabe.",
+   "en": "Start with Sol. Astra is worth it once a task fails on Sol, because it costs four times as much. Cheaper still are 6.1 Terra and 6 Luna, both of which drop off noticeably on the index. One catch: past the short-context boundary the rates climb — on Astra to double the input and one and a half times the output."
   },
   "links": {
    "home": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
@@ -2410,28 +2410,28 @@
   },
   "free": false,
   "aa": {
-   "url": "https://artificialanalysis.ai/models/gpt-6-2-astra",
+   "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
    "intel": {
-    "v": "62",
-    "rank": "#5/111",
+    "v": "61",
+    "rank": "#4/73",
     "u": 4
    },
    "speed": {
-    "v": "13.2",
-    "rank": "#67/110",
+    "v": "17.5",
+    "rank": "#53/73",
     "u": 3
    },
    "cost": {
-    "v": "$4.00",
-    "rank": "#78/110",
-    "u": 3
+    "v": "$8.71",
+    "rank": "#63/73",
+    "u": 4
    },
    "verb": {
-    "v": "41k",
-    "rank": "#39/110",
+    "v": "52.6k",
+    "rank": "#32/73",
     "u": 2
    },
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   "plans": {
    "de": "API je 1M Token, Stufe Standard: Astra 8 $/40 $ · Sol 2 $/10 $ · 6 Luna 0,10 $/0,50 $ · ab 272k Token im Prompt doppelte Eingabe, 1,5× Ausgabe · gecachte Eingabe Astra 0,40 $, Sol 0,10 $ · Batch halbiert den Satz, Fast verdoppelt ihn, Ultrafast (nur Astra und Sol, nicht Luna) kostet bis 28.2.2027 das Dreifache, ab 1.3.2027 das Sechsfache · im ChatGPT-Abo ab Plus ohne Aufpreis in den Kontingenten enthalten (Plus 20 $/Mo., Pro 100 $/Mo.), GPT-6 Astra Pro zusätzlich in Pro, Business und Enterprise",
@@ -2444,8 +2444,8 @@
   "plansChecked": "2026-12-04",
   "contentChecked": "2026-10-06"
  },
- "Claude Opus 5.5 / Sonnet 5.5": {
-  "name": "Claude Opus 5.5 / Sonnet 5.5",
+ "Claude Opus 5.6 / Sonnet 5.6": {
+  "name": "Claude Opus 5.6 / Sonnet 5.6",
   "vendor": "Anthropic",
   "cat": {
    "de": "Frontier-Modell · Baustein 01",
@@ -2454,43 +2454,43 @@
   "accent": "var(--cyan)",
   "open": false,
   "blurb": {
-   "de": "Anthropics Modellfamilie, die bei Agentenarbeit besonders stark ist: also dann, wenn das Modell nicht nur antwortet, sondern über viele Schritte Werkzeuge benutzt und ein Ziel verfolgt. Zwei Größen auf derselben Grundlage, Opus für die harten Fälle, Sonnet für alles, was schnell gehen soll. Seit September steht auch Sonnet auf 5.5, und im Index von Artificial Analysis liegen die beiden nur vier Punkte auseinander (59 zu 55). Sonnet 5 bleibt als Vorgänger abrufbar, zum selben Preis.",
-   "en": "Anthropic's model family, particularly strong at agent work: when the model doesn't just answer but uses tools across many steps toward a goal. Two sizes on the same foundation, Opus for the hard cases, Sonnet for anything that should be quick. Since September Sonnet is on 5.5 as well, and on the Artificial Analysis index the two sit four points apart (59 to 55). Sonnet 5 remains available as the predecessor, at the same price."
+   "de": "Anthropics Modellfamilie, die bei Agentenarbeit besonders stark ist: also dann, wenn das Modell nicht nur antwortet, sondern über viele Schritte Werkzeuge benutzt und ein Ziel verfolgt. Zwei Größen auf derselben Grundlage, Opus für die harten Fälle, Sonnet für alles, was schnell gehen soll. Seit Dezember stehen beide auf 5.6, und im Index von Artificial Analysis liegen sie sechs Punkte auseinander (65 zu 59). Die Vorgänger Opus 5.5 und Sonnet 5.5 bleiben abrufbar, zum selben Preis.",
+   "en": "Anthropic's model family, particularly strong at agent work: when the model doesn't just answer but uses tools across many steps toward a goal. Two sizes on the same foundation, Opus for the hard cases, Sonnet for anything that should be quick. Since December both are on 5.6, and on the Artificial Analysis index they sit six points apart (65 to 59). The predecessors Opus 5.5 and Sonnet 5.5 remain available, at the same price."
   },
   "tip": {
-   "de": "Nimm Sonnet als Standard und schalte auf Opus, wenn eine Aufgabe hakt. Bei einfachen Dingen ist der Unterschied kaum spürbar, bei kniffligen deutlich. Mehr Punkte heißt dabei nicht weniger Kosten: In den Coding-Agenten-Messungen von Artificial Analysis liegt Sonnet 5.5 im Index vor Opus 5.5, braucht dafür aber mehr Zeit und mehr Geld je Aufgabe, weil es länger arbeitet.",
-   "en": "Use Sonnet as your default and switch to Opus when a task stalls. On easy work the difference is barely noticeable, on tricky work it is clear. More points does not mean less money here: in the Artificial Analysis coding-agent measurements Sonnet 5.5 beats Opus 5.5 on the index, but takes more time and more money per task because it works longer."
+   "de": "Nimm Sonnet als Standard und schalte auf Opus, wenn eine Aufgabe hakt. Bei einfachen Dingen ist der Unterschied kaum spürbar, bei kniffligen deutlich. Reicht auch Opus nicht, liegt mit Fable 5.2 noch eine Stufe darüber — zum doppelten Tokenpreis. Wer mit den Vorgängern 5.5 weiterarbeitet, zahlt dasselbe je Token.",
+   "en": "Use Sonnet as your default and switch to Opus when a task stalls. On easy work the difference is barely noticeable, on tricky work it is clear. When even Opus falls short, Fable 5.2 sits one tier above — at twice the token price. Anyone staying on the 5.5 predecessors pays the same per token."
   },
   "links": {
-   "home": "https://www.anthropic.com/claude-opus-5-5",
+   "home": "https://www.anthropic.com/claude-opus-5-6",
    "docs": "https://platform.claude.com/docs/en/models/overview",
    "code": null
   },
   "icon": "anthropic",
   "free": false,
   "aa": {
-   "url": "https://artificialanalysis.ai/models/claude-opus-5-5",
+   "url": "https://artificialanalysis.ai/models/claude-opus-5-6",
    "intel": {
-    "v": "59",
-    "rank": "#14/111",
+    "v": "65",
+    "rank": "#1/73",
     "u": 4
    },
    "speed": {
-    "v": "25.6",
-    "rank": "#100/110",
+    "v": "26.4",
+    "rank": "#65/73",
     "u": 4
    },
    "cost": {
-    "v": "$10.04",
-    "rank": "#103/110",
+    "v": "$11.54",
+    "rank": "#66/73",
     "u": 4
    },
    "verb": {
-    "v": "173k",
-    "rank": "#108/110",
+    "v": "200k",
+    "rank": "#69/73",
     "u": 4
    },
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   "plans": {
    "de": "API je 1M Token: Opus 5.5 4 $/20 $ · Sonnet 5.5 2 $/10 $ · Haiku 4.5 1 $/5 $ · gecachte Eingabe 0,20 $ bei Opus, 0,10 $ bei Sonnet und Haiku · in den Cache schreiben 5 $ (Opus) bzw. 2,50 $ (Sonnet) für fünf Minuten, 8 $ bzw. 4 $ für eine Stunde · die Vorgänger Opus 5 (5 $/25 $) und Sonnet 5 (2 $/10 $) bleiben in der Preisliste",
@@ -2512,12 +2512,12 @@
   "accent": "var(--cyan)",
   "open": false,
   "blurb": {
-   "de": "Googles stärkstes Denkmodell, laut eigenem Datenblatt gebaut für komplexe Software-Entwicklung, tiefe mathematische und naturwissenschaftliche Probleme, eigenständige mehrstufige Agenten und lange Ausgaben bis zu einer Million Token. Im Intelligenzindex von Artificial Analysis liegt Carbon mit 60 Punkten vor allen anderen Gemini-Modellen. Es braucht seine Zeit — fast 33 Minuten je Aufgabe gehören zu den langsamsten Messungen überhaupt — und es redet viel: 205 Millionen Token je Aufgabe, mehr als das Doppelte des Medians. Mit 5,48 $ je Aufgabe bleibt es für diese Klasse günstig. Der Einführungspreis von 2 $/10 $ je Million Token gilt nur bis zum 30. November 2026 und verdoppelt sich danach; eine Gratisstufe gibt es nicht.",
-   "en": "Google’s most capable reasoning model, built — by its own spec sheet — for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents, and long generation runs of up to a million tokens. On the Artificial Analysis intelligence index Carbon scores 60, ahead of every other Gemini. It takes its time — nearly 33 minutes per task is among the slowest readings there are — and it talks: 205 million tokens per task, more than twice the median. At $5.48 per task it stays reasonably priced for its class. The introductory price of $2/$10 per million tokens holds only until 30 November 2026 and doubles after that; there is no free tier."
+   "de": "Googles stärkstes Denkmodell, laut eigenem Datenblatt gebaut für komplexe Software-Entwicklung, tiefe mathematische und naturwissenschaftliche Probleme, eigenständige mehrstufige Agenten und lange Ausgaben bis zu einer Million Token. Im Intelligenzindex von Artificial Analysis liegt Carbon mit 55 Punkten im vorderen Drittel, hinter dem neueren Gemini 4 Neon. Es braucht seine Zeit — 26 Minuten je Aufgabe gehören zu den langsameren Messungen — und es redet viel: 134.000 Ausgabetoken je Aufgabe, mehr als das Doppelte des Medians. Mit 8,75 $ je Aufgabe bleibt es für diese Klasse günstig. Der Tokenpreis liegt bei 4 $ Eingang und 20 $ Ausgang je Million Token; eine Gratisstufe gibt es nicht.",
+   "en": "Google’s most capable reasoning model, built — by its own spec sheet — for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents, and long generation runs of up to a million tokens. On the Artificial Analysis intelligence index Carbon scores 55, in the front third but behind the newer Gemini 4 Neon. It takes its time — 26 minutes per task is among the slower readings — and it talks: 134,000 output tokens per task, more than twice the median. At $8.75 per task it stays reasonably priced for its class. The token rate is $4 input and $20 output per million tokens; there is no free tier."
   },
   "tip": {
-   "de": "Wenn ein Auftrag nicht ausdrücklich Carbon verlangt, ist Gemini 4 Argon im selben Haus die schnellere Wahl — Google selbst sagt, Argon liefere Gemini-4-Intelligenz mit schnelleren Antworten und weniger Token je Runde, zum selben Preis. Wer wenig zahlen will, nimmt 3.8 Flash. Zwei Fallen: Ab dem 1. Dezember 2026 kostet Carbon 4 $/20 $ je Million Token, und es zählt jeder Token, auch das Nachdenken; eine Gratisstufe gibt es nicht.",
-   "en": "When a job does not expressly need Carbon, Gemini 4 Argon in the same house is the faster choice — Google itself says Argon delivers Gemini 4 intelligence with faster responses and lower token spend per turn, at the same price. For low cost, 3.8 Flash remains the pick. Two traps: from 1 December 2026 Carbon costs $4/$20 per million tokens, and every token is billed, thinking included; there is no free tier."
+   "de": "Wenn ein Auftrag nicht ausdrücklich Carbon verlangt, ist Gemini 4 Neon im selben Haus die stärkere Wahl — im Index von Artificial Analysis liegt es vier Punkte vorn, bei niedrigerem Tokenpreis (3 $/15 $ je Million). Wer wenig zahlen will, nimmt Helium oder Hydrogen für 1,50 $/7,50 $, mit Gratisstufe. Zwei Fallen bei Carbon: Es zählt jeder Token, auch das Nachdenken, und eine Gratisstufe gibt es nicht.",
+   "en": "When a job does not expressly need Carbon, Gemini 4 Neon in the same house is the stronger choice — it sits four points ahead on the Artificial Analysis index at a lower token rate ($3/$15 per million). For low cost, Helium or Hydrogen come in at $1.50/$7.50, with a free tier. Two traps on Carbon: every token is billed, thinking included, and there is no free tier."
   },
   "links": {
    "home": "https://aistudio.google.com/docs/models/gemini-4-carbon",
@@ -2529,26 +2529,26 @@
   "aa": {
    "url": "https://artificialanalysis.ai/models/gemini-4-carbon",
    "intel": {
-    "v": "60",
-    "rank": "#12/111",
+    "v": "55",
+    "rank": "#17/73",
     "u": 4
    },
    "speed": {
-    "v": "24.5",
-    "rank": "#98/110",
+    "v": "26.0",
+    "rank": "#64/73",
     "u": 4
    },
    "cost": {
-    "v": "$7.76",
-    "rank": "#97/110",
+    "v": "$8.75",
+    "rank": "#64/73",
     "u": 4
    },
    "verb": {
-    "v": "123k",
-    "rank": "#97/110",
+    "v": "134k",
+    "rank": "#61/73",
     "u": 4
    },
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   "plans": {
    "de": "API je 1M Token: 3.1 Pro 2 $/12 $, ab 200k Token im Prompt 4 $/18 $ · 3.8 Flash 0,75 $/3,75 $ bis 31.12.2026, ab 1.1.2027 1,50 $/7,50 $ · Kontext-Cache 0,20 $ (Pro) bzw. 0,075 $ (Flash), Speicherung 4,50 $ (Pro) bzw. 0,50 $ (Flash, ab 1.1.2027 1 $) je 1M Token und Stunde · Gratisstufe für 3.8 Flash, für 3.1 Pro nicht · Google AI Pro 19,99 $/Mo.",

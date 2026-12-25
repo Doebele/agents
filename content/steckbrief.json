@@ -7101,6 +7101,39 @@
   "plansChecked": "2026-11-19",
   "contentChecked": "2026-10-31"
  },
+ "emails": {
+  "name": "emails",
+  "vendor": "Corey Haines",
+  "cat": {
+   "de": "Skill · Baustein 03",
+   "en": "Skill · Block 03"
+  },
+  "accent": "var(--lime)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "E-Mail-Folgen als Skill: Willkommens-, Einarbeitungs-, Pflege- und Rückholserien. Er baut jede Serie aus Anlass, Ziel, Länge und Takt auf — eine Willkommensreihe läuft fünf bis sieben Mails über zwei Wochen, eine Rückholreihe drei bis vier — und gibt jeder Mail genau eine Aufgabe und einen Knopf. Für die einzelne Mail lädt er eine eigene Vorlage mit Ton, Länge und Aufbau, dazu eine ausdrückliche Liste von Formulierungen, nach denen man eine Maschine erkennt: kein falsches „Re:“ in der Betreffzeile, kein „Ich hoffe, diese Mail erreicht dich wohl“.",
+   "en": "Email sequences as a skill: welcome, onboarding, nurture and win-back flows. It builds each sequence from trigger, goal, length and cadence — a welcome series runs five to seven mails over two weeks, a win-back three to four — and gives every mail exactly one job and one button. For the individual mail it loads a separate template for tone, length and structure, plus an explicit list of phrasings that give a machine away: no fake \"Re:\" in the subject line, no \"I hope this email finds you well\"."
+  },
+  "tip": {
+   "de": "Der Skill schreibt die Mails, verschickt sie aber nicht: Für den Versand braucht es einen Dienst wie Mailchimp oder Resend, von denen er einige nennt, ohne einen zu empfehlen. Und er setzt voraus, dass die Leute auf der Liste sich angemeldet haben — für kalte Anschreiben liegt im selben Paket cold-email, das der Katalog nicht führt.",
+   "en": "The skill writes the mails but does not send them: for delivery you need a service like Mailchimp or Resend, several of which it names without recommending one. And it assumes the people on the list signed up — for cold outreach the same pack carries cold-email, which this catalogue does not carry."
+  },
+  "plans": {
+   "de": "Kostenlos, Textdatei (MIT)",
+   "en": "Free, a text file (MIT)"
+  },
+  "billing": [
+   "abo",
+   "api"
+  ],
+  "links": {
+   "home": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/emails",
+   "code": "https://github.com/coreyhaines31/marketingskills"
+  },
+  "plansChecked": "2026-12-25",
+  "contentChecked": "2026-12-25"
+ },
  "Claude Fable 5.1": {
   "name": "Claude Fable 5.2",
   "vendor": "Anthropic",

@@ -836,6 +836,14 @@
       "k": "offers"
      },
      {
+      "n": "emails",
+      "v": {
+       "de": "E-Mail-Serien",
+       "en": "email sequences"
+      },
+      "k": "emails"
+     },
+     {
       "n": "n8n Skills",
       "v": {
        "de": "Abläufe & Fehler",

@@ -408,6 +408,14 @@
        "en": "cloud · autonomous"
       },
       "k": "Manus"
+     },
+     {
+      "n": "Opensky",
+      "v": {
+       "de": "Desktop · offen",
+       "en": "desktop · open"
+      },
+      "k": "Opensky"
      }
     ]
    },

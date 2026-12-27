@@ -7547,5 +7547,39 @@
   },
   "plansChecked": "2026-12-13",
   "contentChecked": "2026-12-13"
+ },
+ "Opensky": {
+  "name": "Opensky",
+  "vendor": "Saad Kamal",
+  "cat": {
+   "de": "Agent Harness · Baustein 02",
+   "en": "Agent harness · Block 02"
+  },
+  "accent": "var(--ember)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "Ein Desktop-Agent, der den eigenen Rechner bedient: Du sagst oder tippst, was zu tun ist, und Opensky öffnet Programme, zeigt auf Knöpfe, klickt, scrollt und tippt über mehrere Fenster hinweg. Das Modell bringst du selbst mit, und die Einrichtung bietet vier Wege: das eigene ChatGPT-Konto (die Anfragen zählen gegen das Kontingent des Abos), ein API-Schlüssel von OpenAI, Google, OpenRouter, DeepSeek und anderen, ein kleines Modell, das vollständig auf dem eigenen Rechner läuft (einmal 1,9 GB Download, nur Mac und Windows), oder ein eigener Server wie Ollama, LM Studio oder vLLM. Eingebaute Befehle wie „open downloads“ oder „scroll down“ laufen ganz ohne KI und ohne Konto. Bevor Opensky etwas sendet, kauft, löscht, verschiebt oder aufnimmt, zeigt es genau, was es vorhat, und wartet auf Allow; Bezahlen und Löschen verlangen immer einen Klick oder eine Taste. Für macOS (nur Apple Silicon), Windows und Linux. Opensky nennt sich selbst die quelloffene Alternative zu OpenAI Skydive — das steckt in der ChatGPT-App und ist Pro- und Business-Premium-Konten vorbehalten.",
+   "en": "A desktop agent that operates your own computer: say or type what needs doing, and Opensky opens apps, points at buttons, clicks, scrolls and types across windows. You bring the model yourself, and setup offers four routes: your ChatGPT account (requests count against your plan's allowance), an API key from OpenAI, Google, OpenRouter, DeepSeek and others, a small model that runs entirely on your own machine (a one-time 1.9 GB download, Mac and Windows only), or a server of your own such as Ollama, LM Studio or vLLM. Built-in commands like “open downloads” or “scroll down” run without any AI and without an account. Before Opensky sends, buys, deletes, moves or records anything, it shows exactly what it is about to do and waits for Allow; paying and deleting always need a click or a key. For macOS (Apple Silicon only), Windows and Linux. Opensky calls itself the open-source alternative to OpenAI Skydive, which sits inside the ChatGPT app and is reserved for Pro and Business Premium accounts."
+  },
+  "tip": {
+   "de": "Der Haken ist das Alter: Das Projekt existiert erst seit dem 14. Dezember 2026, steht bei Version 0.9.x und bringt fast täglich neue Versionen heraus; die eigene Seite sagt offen, dass das neue Design noch auf wenigen Windows- und Linux-Rechnern getestet wurde. Wer die „Live conversation“ einschaltet, teilt Mikrofon und Bildschirm durchgehend mit dem KI-Anbieter — auch solange man schweigt. Unter Linux fehlt die Spracherkennung bisher (Whisper selbst nachrüsten oder tippen), und ein Virenschutz kann die App vor allem direkt nach einer neuen Version anschlagen — Signatur oder Prüfsumme kontrollieren und den Schutz eingeschaltet lassen. Auf dem Mac läuft es nur auf Apple Silicon.",
+   "en": "The catch is its age: the project has existed only since 14 December 2026, sits at version 0.9.x and ships new releases almost daily; its own site says plainly that the new design has not been tested on many Windows and Linux machines yet. Switch on “Live conversation” and you share microphone and screen with the AI provider the whole time — even while you stay silent. On Linux speech recognition is missing so far (add Whisper yourself or type), and an antivirus program may flag the app, most often right after a new version — check the signature or checksum and leave your protection on. On the Mac it runs on Apple Silicon only."
+  },
+  "links": {
+   "home": "https://saadkamal.github.io/opensky/",
+   "docs": "https://github.com/saadkamal/opensky/tree/main/docs",
+   "code": "https://github.com/saadkamal/opensky"
+  },
+  "plans": {
+   "de": "Kostenlos, Open Source (MIT) · eingebaute Befehle und lokale Modelle kosten nichts; ChatGPT zählt gegen das Kontingent des eigenen Abos, ein API-Schlüssel zahlt pro Nutzung beim jeweiligen Anbieter",
+   "en": "Free, open source (MIT) · built-in commands and local models cost nothing; ChatGPT draws on your plan's allowance, an API key is paid per use to that provider"
+  },
+  "billing": [
+   "abo",
+   "api"
+  ],
+  "plansChecked": "2026-12-27",
+  "contentChecked": "2026-12-27"
  }
 }

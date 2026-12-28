@@ -7083,8 +7083,8 @@
    "en": "Builds the offer, not the sales page. At its core a value equation of four terms: dream outcome and perceived likelihood up, time delay and the buyer's own effort down. From that the skill argues that most requests for a lower price are asking for something else. Plus the six parts a complete offer has (deliverable, bonuses, guarantee, reason to act now, name, price and payment structure), and a section on the tactics it explicitly refuses: invented scarcity, inflated bonuses, discounting to acquire."
   },
   "tip": {
-   "de": "Die Antwort auf die Frage, warum jemand für ein Digitalprodukt zahlt, das es als Gratis-PDF auch gibt: weil es ihn durch etwas hindurchführt, statt ihn zu informieren. Über den Preis selbst redet der Skill wenig, dafür liegt im selben Ordner ein zweiter namens pricing, den der Katalog nicht führt. Und er macht aus einem dünnen Angebot kein gutes, er zeigt nur, wo es dünn ist.",
-   "en": "The answer to why anyone pays for a digital product that also exists as a free PDF: because it walks them through something instead of informing them. About price itself the skill says little; a second one called pricing sits in the same folder, which this catalogue does not carry. And it does not turn a thin offer into a good one, it only shows you where it is thin."
+   "de": "Die Antwort auf die Frage, warum jemand für ein Digitalprodukt zahlt, das es als Gratis-PDF auch gibt: weil es ihn durch etwas hindurchführt, statt ihn zu informieren. Über den Preis selbst redet der Skill wenig — dafür liegt im selben Paket pricing, das der Katalog ebenfalls führt. Und er macht aus einem dünnen Angebot kein gutes, er zeigt nur, wo es dünn ist.",
+   "en": "The answer to why anyone pays for a digital product that also exists as a free PDF: because it walks them through something instead of informing them. About price itself the skill says little — the same pack carries pricing for that, which this catalogue carries too. And it does not turn a thin offer into a good one, it only shows you where it is thin."
   },
   "plans": {
    "de": "Kostenlos, Textdatei",
@@ -7100,6 +7100,39 @@
   },
   "plansChecked": "2026-11-19",
   "contentChecked": "2026-10-31"
+ },
+ "pricing": {
+  "name": "pricing",
+  "vendor": "Corey Haines",
+  "cat": {
+   "de": "Skill · Baustein 03",
+   "en": "Skill · Block 03"
+  },
+  "accent": "var(--lime)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "Preisgestaltung als Skill: Was verlange ich, in welchen Stufen, und wann erhöhe ich. Er trennt die drei Größen, über die ein Preis entscheidet — was in der Stufe steckt, wonach abgerechnet wird (pro Platz, pro Verbrauch, pauschal), und wie hoch der Betrag ist — und verlangt, den Preis am Wert für den Kunden auszurichten, nicht an den eigenen Kosten und nicht am Nachbarn. Für den ersten Preis überhaupt hat er eine Faustregel nach Zielgruppe (etwa 10, 100 oder 1.000 $ im Monat) und warnt vor der 9-$-Falle: Billig lockt die falschen Kunden an, und der Weg zurück nach oben ist weit. Für Erhöhungen legt er eine Reihenfolge fest: erst bei Neukunden testen, dann in Wellen von fünf bis zehn Prozent durch den Bestand ziehen, monatelang vorher ankündigen.",
+   "en": "Pricing as a skill: what to charge, in which tiers, and when to raise it. It separates the three terms a price decides — what a tier includes, what you charge by (per seat, per usage, flat), and how high the number is — and insists the price follows the value to the customer, not your own costs and not the neighbour's. For a first price it has a rule of thumb by audience (roughly $10, $100 or $1,000 a month) and warns against the $9 trap: cheap attracts the wrong customers, and the way back up is long. For increases it sets an order: test on new customers first, then move the existing base in waves of five to ten percent, announced months ahead."
+  },
+  "tip": {
+   "de": "Der Skill rechnet dir keinen Preis aus — er ordnet die Entscheidung und liefert die Fragen, die du vorher beantwortet haben musst (Zielgruppe, Wert, Konkurrenz, eigene Zahlen). Für das Angebot dahinter liegt im selben Paket offers, für die Verkaufsseite cro; beide führt der Katalog. Die Zusatzdateien mit Preismodellen und Stufenbeispielen habe ich nicht einzeln gelesen.",
+   "en": "The skill does not compute a price for you — it structures the decision and hands you the questions you need answered first (audience, value, competition, your own numbers). For the offer behind it the same pack carries offers, for the sales page cro; this catalogue carries both. I did not read the extra files with pricing models and tier examples individually."
+  },
+  "plans": {
+   "de": "Kostenlos, Textdatei (MIT)",
+   "en": "Free, a text file (MIT)"
+  },
+  "billing": [
+   "abo",
+   "api"
+  ],
+  "links": {
+   "home": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing",
+   "code": "https://github.com/coreyhaines31/marketingskills"
+  },
+  "plansChecked": "2026-12-28",
+  "contentChecked": "2026-12-28"
  },
  "Claude Fable 5.1": {
   "name": "Claude Fable 5.2",

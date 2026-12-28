@@ -836,6 +836,14 @@
       "k": "offers"
      },
      {
+      "n": "pricing",
+      "v": {
+       "de": "Preis & Stufen",
+       "en": "price & tiers"
+      },
+      "k": "pricing"
+     },
+     {
       "n": "n8n Skills",
       "v": {
        "de": "Abläufe & Fehler",

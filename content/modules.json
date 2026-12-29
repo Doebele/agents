@@ -24,7 +24,7 @@
     },
     "items": [
      {
-      "n": "GPT-6.2 Astra / 6.2 Sol",
+      "n": "GPT-6.3 Astra / 6.2 Sol",
       "v": "OpenAI",
       "k": "GPT-6.2 Astra / 6.2 Sol"
      },
@@ -416,6 +416,14 @@
        "en": "desktop · open"
       },
       "k": "Opensky"
+     },
+     {
+      "n": "Gemini Agent",
+      "v": {
+       "de": "Google · persönlicher Agent",
+       "en": "Google · personal agent"
+      },
+      "k": "Gemini Agent"
      }
     ]
    },
@@ -842,6 +850,14 @@
        "en": "offer design"
       },
       "k": "offers"
+     },
+     {
+      "n": "emails",
+      "v": {
+       "de": "E-Mail-Serien",
+       "en": "email sequences"
+      },
+      "k": "emails"
      },
      {
       "n": "n8n Skills",

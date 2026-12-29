@@ -7613,6 +7613,39 @@
   "plansChecked": "2026-12-13",
   "contentChecked": "2026-12-13"
  },
+ "seo-audit": {
+  "name": "seo-audit",
+  "vendor": "Corey Haines",
+  "cat": {
+   "de": "Skill · Baustein 03",
+   "en": "Skill · Block 03"
+  },
+  "accent": "var(--lime)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "Ein SEO-Gutachter als Skill: Er geht eine Seite in fester Reihenfolge durch — erst die technische Grundlage (findet Google die Seite, ist sie schnell, läuft sie auf dem Handy), dann die Texte auf der Seite, dann die inhaltliche Qualität. Für jede Stelle lädt er eine eigene Referenzdatei mit den einzelnen Prüfpunkten, etwa für hreflang bei mehrsprachigen Seiten oder für lokale Firmen mit Google-Profil. Am Ende steht ein Bericht mit den Befunden nach Wichtigkeit sortiert und einem Aktionsplan: was sofort zu reparieren ist, was schnelle Erfolge bringt, was langfristig ansteht.",
+   "en": "An SEO examiner as a skill: it walks a site in a fixed order — first the technical foundation (can Google find the page, is it fast, does it work on mobile), then the on-page copy, then content quality. For each area it loads its own reference file with the individual checks, such as hreflang for multilingual sites or Google Business Profile for local firms. It ends with a report of findings sorted by weight and an action plan: what to fix at once, what brings quick wins, what is long-term."
+  },
+  "tip": {
+   "de": "Der Einstieg, wenn jemand nur sagt „meine SEO ist schlecht“ — der Skill stellt zuerst die drei Fragen, die die Richtung vorgeben (Seitentyp, Conversion-Ziel, Herkunft der Besucher). Eine ehrliche Einschränkung steht gleich am Anfang: Mit dem bloßen Abholen der Seite (web_fetch, curl) erkennt er kein strukturiertes Datenschema, weil viele Systeme das per JavaScript nachladen. Dafür verweist er auf den Rich-Results-Test oder einen echten Browser. Für die Frage, ob Google die Seite überhaupt kennt, schickt er zur Search Console — die ist kostenlos und gehört Google selbst.",
+   "en": "The starting point when someone just says \"my SEO is bad\" — the skill first asks the three questions that set the direction (site type, conversion goal, where visitors come from). An honest limit sits right at the top: fetching the page alone (web_fetch, curl) cannot detect structured data markup, because many systems inject it with JavaScript. For that it points to the Rich Results Test or a real browser. For whether Google knows the page at all, it sends you to Search Console — which is free and belongs to Google itself."
+  },
+  "plans": {
+   "de": "Kostenlos, Textdatei",
+   "en": "Free, a text file"
+  },
+  "billing": [
+   "abo",
+   "api"
+  ],
+  "links": {
+   "home": "https://github.com/coreyhaines31/marketingskills",
+   "code": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit"
+  },
+  "plansChecked": "2026-12-22",
+  "contentChecked": "2026-12-22"
+ },
  "Gemini Agent": {
   "name": "Gemini Agent",
   "vendor": "Google",

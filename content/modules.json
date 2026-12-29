@@ -410,6 +410,14 @@
       "k": "Manus"
      },
      {
+      "n": "Opensky",
+      "v": {
+       "de": "Desktop · offen",
+       "en": "desktop · open"
+      },
+      "k": "Opensky"
+     },
+     {
       "n": "Gemini Agent",
       "v": {
        "de": "Google · persönlicher Agent",

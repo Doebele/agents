@@ -3548,7 +3548,7 @@
    "docs": "https://docs.pencil.dev/",
    "code": null
   },
-  "contentChecked": "2026-10-17"
+  "contentChecked": "2026-12-29"
  },
  "Penpot": {
   "name": "Penpot",
@@ -5706,7 +5706,7 @@
    "api"
   ],
   "plansChecked": "2026-11-09",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-29"
  },
  "Pi": {
   "name": "Pi",
@@ -7466,7 +7466,7 @@
    ]
   },
   "plansChecked": "2026-12-04",
-  "contentChecked": "2026-10-06"
+  "contentChecked": "2026-12-29"
  },
  "Nod": {
   "name": "Nod",

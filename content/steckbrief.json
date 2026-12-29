@@ -69,7 +69,10 @@
    "de": "Kostenlos, Textdatei (MIT)",
    "en": "Free, a text file (MIT)"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/lucasgpinheiro-rgb/bauhaus-digital",
    "code": "https://github.com/lucasgpinheiro-rgb/bauhaus-digital"
@@ -99,7 +102,10 @@
    "de": "Kostenlos, Textdatei (CC BY 4.0) · erzeugte Bilder über einen Bild-Dienst",
    "en": "Free, a text file (CC BY 4.0) · generated images through an image service"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/heydamir/unslop",
    "code": "https://github.com/heydamir/unslop"
@@ -544,7 +550,7 @@
   ],
   "links": {
    "home": "https://chatgpt.com/",
-   "docs": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+   "docs": "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt",
    "code": null
   },
   "contentChecked": "2026-11-10",
@@ -855,7 +861,7 @@
    "api"
   ],
   "plansChecked": "2026-12-07",
-  "contentChecked": "2026-10-13"
+  "contentChecked": "2026-12-22"
  },
  "Cursor": {
   "name": "Cursor",
@@ -891,7 +897,7 @@
   "contentChecked": "2026-11-10"
  },
  "Hermes Agent": {
-  "contentChecked": "2026-12-05",
+  "contentChecked": "2026-12-08",
   "name": "Hermes Agent",
   "vendor": "Nous Research",
   "cat": {
@@ -922,8 +928,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-09",
-  "contentChecked": "2026-12-08"
+  "plansChecked": "2026-11-09"
  },
  "Odysseus": {
   "name": "Odysseus",
@@ -2387,7 +2392,7 @@
   "contentChecked": "2026-11-10"
  },
  "GPT-6.2 Astra / 6.2 Sol": {
-  "name": "GPT-6.2 Astra / 6.2 Sol",
+  "name": "GPT-6.3 Astra / 6.2 Sol",
   "vendor": "OpenAI",
   "cat": {
    "de": "Frontier-Modell · Baustein 01",
@@ -2396,42 +2401,42 @@
   "accent": "var(--cyan)",
   "open": false,
   "blurb": {
-   "de": "OpenAIs Spitzenmodelle, seit November in der Generation 6.2: Astra für die harten Fälle, Sol für den Alltag. Beider stärkstes Feld ist die Agentenarbeit am Bildschirm, also Formulare ausfüllen, im Netz recherchieren, Software selbst installieren. Der Unterschied liegt weniger in der Intelligenz als im Preis: Sol kostet ein Viertel von Astra und liegt im Index von Artificial Analysis fünf Punkte dahinter (57 zu 62).",
-   "en": "OpenAI's frontier models, since November in the 6.2 generation: Astra for the hard cases, Sol for everyday work. Both are at their strongest doing agent work on screen: filling in forms, researching on the web, installing software themselves. The difference is less about intelligence than about price: Sol costs a quarter of Astra and sits five points behind it on the Artificial Analysis index (57 to 62)."
+   "de": "OpenAIs Spitzenmodell für die harten Fälle heißt jetzt GPT-6.3 Astra; GPT-6.2 Sol bleibt die Wahl für den Alltag. Astra ist ein Reasoning-Modell für komplexe Programmierung, visuelles Design und Recherche, verarbeitet neben Text und Bild auch Ton und Video und kann im Persistent Mode von Codex Stunden an einem Auftrag arbeiten, teils über einen Tag. Der Unterschied liegt weniger in der Intelligenz als im Preis: Sol kostet ein Viertel von Astra und liegt im Index von Artificial Analysis sieben Punkte dahinter (54 zu 61). Und Astra braucht Geduld: Auf der Stufe Max misst Artificial Analysis 16 Minuten je Aufgabe, für Sol 11.",
+   "en": "OpenAI's flagship for the hardest work is now GPT-6.3 Astra; GPT-6.2 Sol stays the pick for everyday jobs. Astra is a reasoning model for complex coding, visual design and research, takes audio and video as well as text and images, and in Codex's persistent mode it can work on one request for hours, sometimes more than a day. The difference is less about intelligence than about price: Sol costs a quarter of Astra and sits seven points behind it on the Artificial Analysis index (54 to 61). And Astra takes its time: at Max effort Artificial Analysis measures 16 minutes per task for it, 11 for Sol."
   },
   "tip": {
-   "de": "Fang mit Sol an. Astra lohnt erst, wenn eine Aufgabe daran scheitert, denn es kostet das Vierfache. Noch billiger ist 6 Luna, dafür fällt es im Index deutlich ab (28 statt 57). Ein Haken bei allen drei: Ab 272.000 Token im Prompt verdoppelt sich der Satz, und die Geschwindigkeitsstufen Fast und Ultrafast kosten das Doppelte beziehungsweise das Sechsfache.",
-   "en": "Start with Sol. Astra is worth it once a task fails on Sol, because it costs four times as much. Cheaper still is 6 Luna, which drops off noticeably on the index (28 instead of 57). One catch on all three: past 272,000 tokens in the prompt the rate doubles, and the Fast and Ultrafast speed tiers cost double and six times respectively."
+   "de": "Fang mit Sol an. Astra lohnt erst, wenn eine Aufgabe daran scheitert oder über Stunden laufen soll, denn es kostet das Vierfache. Noch billiger ist 6 Luna, dafür fällt es im Index deutlich ab (24 statt 54). Ein Haken bei allen dreien: Ab 272.000 Token im Prompt kostet die Eingabe das Doppelte und die Ausgabe das 1,5-Fache. Die Stufe Fast kostet bei allen dreien das Doppelte; Ultrafast gibt es nur bei Sol und bei Astras Vorgänger GPT-6.2 Astra.",
+   "en": "Start with Sol. Astra is worth it once a task fails on Sol or has to run for hours, because it costs four times as much. Cheaper still is 6 Luna, which drops off noticeably on the index (24 instead of 54). One catch on all three: past 272,000 tokens in the prompt, input costs double and output 1.5×. The Fast tier costs double on all three; Ultrafast exists only for Sol and for Astra's predecessor, GPT-6.2 Astra."
   },
   "links": {
-   "home": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-   "docs": "https://developers.openai.com/api/docs/models",
+   "home": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "docs": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
    "code": null
   },
   "free": false,
   "aa": {
-   "url": "https://artificialanalysis.ai/models/gpt-6-2-astra",
+   "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
    "intel": {
-    "v": "62",
-    "rank": "#5/111",
+    "v": "61",
+    "rank": "#2/62",
     "u": 4
    },
    "speed": {
-    "v": "13.2",
-    "rank": "#67/110",
+    "v": "16.0",
+    "rank": "#43/62",
     "u": 3
    },
    "cost": {
-    "v": "$4.00",
-    "rank": "#78/110",
-    "u": 3
+    "v": "$8.06",
+    "rank": "#54/62",
+    "u": 4
    },
    "verb": {
-    "v": "41k",
-    "rank": "#39/110",
+    "v": "52.6k",
+    "rank": "#27/62",
     "u": 2
    },
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   "plans": {
    "de": "API je 1M Token, Stufe Standard: Astra 8 $/40 $ · Sol 2 $/10 $ · 6 Luna 0,10 $/0,50 $ · ab 272k Token im Prompt doppelte Eingabe, 1,5× Ausgabe · gecachte Eingabe Astra 0,40 $, Sol 0,10 $ · Batch halbiert den Satz, Fast verdoppelt ihn, Ultrafast (nur Astra und Sol, nicht Luna) kostet bis 28.2.2027 das Dreifache, ab 1.3.2027 das Sechsfache · im ChatGPT-Abo ab Plus ohne Aufpreis in den Kontingenten enthalten (Plus 20 $/Mo., Pro 100 $/Mo.), GPT-6 Astra Pro zusätzlich in Pro, Business und Enterprise",
@@ -2471,26 +2476,26 @@
   "aa": {
    "url": "https://artificialanalysis.ai/models/claude-opus-5-5",
    "intel": {
-    "v": "59",
-    "rank": "#14/111",
+    "v": "55",
+    "rank": "#9/62",
     "u": 4
    },
    "speed": {
-    "v": "25.6",
-    "rank": "#100/110",
+    "v": "28.2",
+    "rank": "#57/62",
     "u": 4
    },
    "cost": {
-    "v": "$10.04",
-    "rank": "#103/110",
+    "v": "$12.22",
+    "rank": "#58/62",
     "u": 4
    },
    "verb": {
-    "v": "173k",
-    "rank": "#108/110",
+    "v": "202k",
+    "rank": "#60/62",
     "u": 4
    },
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   "plans": {
    "de": "API je 1M Token: Opus 5.5 4 $/20 $ · Sonnet 5.5 2 $/10 $ · Haiku 4.5 1 $/5 $ · gecachte Eingabe 0,20 $ bei Opus, 0,10 $ bei Sonnet und Haiku · in den Cache schreiben 5 $ (Opus) bzw. 2,50 $ (Sonnet) für fünf Minuten, 8 $ bzw. 4 $ für eine Stunde · die Vorgänger Opus 5 (5 $/25 $) und Sonnet 5 (2 $/10 $) bleiben in der Preisliste",
@@ -2529,26 +2534,26 @@
   "aa": {
    "url": "https://artificialanalysis.ai/models/gemini-4-carbon",
    "intel": {
-    "v": "60",
-    "rank": "#12/111",
+    "v": "55",
+    "rank": "#10/62",
     "u": 4
    },
    "speed": {
-    "v": "24.5",
-    "rank": "#98/110",
+    "v": "23.9",
+    "rank": "#54/62",
     "u": 4
    },
    "cost": {
-    "v": "$7.76",
-    "rank": "#97/110",
+    "v": "$8.80",
+    "rank": "#55/62",
     "u": 4
    },
    "verb": {
-    "v": "123k",
-    "rank": "#97/110",
+    "v": "134k",
+    "rank": "#52/62",
     "u": 4
    },
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   "plans": {
    "de": "API je 1M Token: 3.1 Pro 2 $/12 $, ab 200k Token im Prompt 4 $/18 $ · 3.8 Flash 0,75 $/3,75 $ bis 31.12.2026, ab 1.1.2027 1,50 $/7,50 $ · Kontext-Cache 0,20 $ (Pro) bzw. 0,075 $ (Flash), Speicherung 4,50 $ (Pro) bzw. 0,50 $ (Flash, ab 1.1.2027 1 $) je 1M Token und Stunde · Gratisstufe für 3.8 Flash, für 3.1 Pro nicht · Google AI Pro 19,99 $/Mo.",
@@ -3186,15 +3191,17 @@
    "de": "Kostenlos, Textdatei (MIT) · Suche und Installation laufen über die Skills-CLI (Node.js 22.20 oder neuer)",
    "en": "Free, a text file (MIT) · search and install go through the Skills CLI (Node.js 22.20 or later)"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://www.skills.sh/vercel-labs/skills/find-skills",
    "code": "https://github.com/vercel-labs/skills/tree/main/skills/find-skills"
   },
   "plansChecked": "2026-12-03",
   "contentChecked": "2026-12-03"
- }
-,
+ },
  "Model Context Protocol": {
   "name": "Model Context Protocol",
   "vendor": "Linux Foundation",
@@ -3701,7 +3708,7 @@
   "contentChecked": "2026-11-10"
  },
  "v0": {
-  "contentChecked": "2026-12-05",
+  "contentChecked": "2026-12-08",
   "name": "v0",
   "vendor": "Vercel",
   "cat": {
@@ -3723,8 +3730,7 @@
    "docs": "https://v0.app/docs/",
    "code": null
   },
-  "icon": "v0",
-  "contentChecked": "2026-12-08"
+  "icon": "v0"
  },
  "Lovable": {
   "name": "Lovable",
@@ -3772,8 +3778,7 @@
    "home": "https://bolt.new/",
    "docs": "https://support.bolt.new/",
    "code": "https://github.com/stackblitz-labs/bolt.diy"
-  },
-  "contentChecked": "2026-12-05"
+  }
  },
  "Onlook": {
   "name": "Onlook",
@@ -4248,8 +4253,8 @@
   "open": true,
   "free": true,
   "blurb": {
-   "de": "Websuche ohne eigenen Schlüssel bei einem Suchdienst: SearXNG ist eine Metasuche, die eine Anfrage an viele Suchdienste gleichzeitig weitergibt und die Treffer bündelt — die Dokumentation nennt bis zu 264 davon. Nutzer werden dabei nicht verfolgt und nicht profiliert. Für den Agenten ist die Suchschnittstelle der entscheidende Teil: Ein Aufruf von /search mit der Frage als Parameter q liefert die Treffer, auf Wunsch als JSON, CSV oder RSS statt als Webseite. Damit bekommt der Agent aktuelle Fundstellen zum Weiterlesen, statt nur auf seinen Trainingsstand zurückzufallen. Öffentliche Instanzen stehen auf searx.space; wer niemandem vertrauen will, betreibt eine eigene, etwa als Docker-Container. Open Source unter AGPL-3.0.",
-   "en": "Web search without your own key at a search provider: SearXNG is a metasearch engine that forwards one query to many search services at once and bundles the results — the documentation names up to 264 of them. Users are neither tracked nor profiled. For an agent the search interface is the decisive part: a call to /search with the question as parameter q returns the results, on request as JSON, CSV or RSS instead of a web page. That gives the agent current findings to read on from, instead of falling back on its training cut-off. Public instances are listed at searx.space; if you trust no one, you run your own, for instance as a Docker container. Open source under AGPL-3.0."
+   "de": "Websuche ohne eigenen Schlüssel bei einem Suchdienst: SearXNG ist eine Metasuche, die eine Anfrage an viele Suchdienste gleichzeitig weitergibt und die Treffer bündelt — die Dokumentation nennt bis zu 262 davon. Nutzer werden dabei nicht verfolgt und nicht profiliert. Für den Agenten ist die Suchschnittstelle der entscheidende Teil: Ein Aufruf von /search mit der Frage als Parameter q liefert die Treffer, auf Wunsch als JSON, CSV oder RSS statt als Webseite. Damit bekommt der Agent aktuelle Fundstellen zum Weiterlesen, statt nur auf seinen Trainingsstand zurückzufallen. Öffentliche Instanzen stehen auf searx.space; wer niemandem vertrauen will, betreibt eine eigene, etwa als Docker-Container. Open Source unter AGPL-3.0.",
+   "en": "Web search without your own key at a search provider: SearXNG is a metasearch engine that forwards one query to many search services at once and bundles the results — the documentation names up to 262 of them. Users are neither tracked nor profiled. For an agent the search interface is the decisive part: a call to /search with the question as parameter q returns the results, on request as JSON, CSV or RSS instead of a web page. That gives the agent current findings to read on from, instead of falling back on its training cut-off. Public instances are listed at searx.space; if you trust no one, you run your own, for instance as a Docker container. Open source under AGPL-3.0."
   },
   "tip": {
    "de": "Der Haken steht in der eigenen Anleitung: Maschinenlesbare Formate sind standardmäßig abgeschaltet — in settings.yml steht unter search: nur formats: [html]. Wer JSON will, muss es dort erst freischalten, sonst antwortet die Schnittstelle mit 403; viele öffentliche Instanzen lassen es deshalb aus. Für den Agenten heißt das meist: eigene Instanz per Docker oder Podman, und das will Grundwissen über Container. Wer das nicht betreiben will, ist mit dem gehosteten Tavily-Schlüssel aus Baustein 04 schneller am Ziel. Und eine Metasuche ist nur so gut wie die Suchdienste dahinter — sie ersetzt nicht das Prüfen der Quelle.",
@@ -4265,7 +4270,7 @@
    "en": "Free, open source (AGPL-3.0); your own instance on your own hardware or server"
   },
   "plansChecked": "2026-11-16",
-  "contentChecked": "2026-10-17"
+  "contentChecked": "2026-12-22"
  },
  "Zotero": {
   "name": "Zotero",
@@ -4945,7 +4950,7 @@
   "links": {
    "home": "https://groq.com"
   },
-  "contentChecked": "2026-10-17"
+  "contentChecked": "2026-12-22"
  },
  "RunPod": {
   "name": "RunPod",
@@ -5102,7 +5107,7 @@
    "home": "https://modal.com"
   },
   "plansChecked": "2026-11-30",
-  "contentChecked": "2026-10-17"
+  "contentChecked": "2026-12-22"
  },
  "Replicate": {
   "name": "Replicate",
@@ -5134,7 +5139,7 @@
    "home": "https://replicate.com"
   },
   "plansChecked": "2026-12-07",
-  "contentChecked": "2026-10-17"
+  "contentChecked": "2026-12-22"
  },
  "OpenRouter": {
   "name": "OpenRouter",
@@ -5259,7 +5264,10 @@
    "de": "Kostenlos (Apache 2.0)",
    "en": "Free (Apache 2.0)"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "plansChecked": "2026-12-10",
   "contentChecked": "2026-10-20"
  },
@@ -5347,8 +5355,8 @@
    "en": "The open answer to the vendors' design tools — design as a file (.op, JSON-based) instead of a cloud document, including a built-in MCP server for agents from the terminal."
   },
   "links": {
-   "home": "https://github.com/ZSeven-W/openpencil",
-   "code": "https://github.com/ZSeven-W/openpencil"
+   "home": "https://github.com/ZSeven-W/op-studio",
+   "code": "https://github.com/ZSeven-W/op-studio"
   },
   "plans": {
    "de": "Kostenlos (MIT)",
@@ -5518,7 +5526,10 @@
    "de": "Kostenlos (MIT)",
    "en": "Free (MIT)"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "plansChecked": "2026-11-05",
   "contentChecked": "2026-10-24"
  },
@@ -5721,7 +5732,7 @@
   },
   "links": {
    "home": "https://pi.dev",
-   "docs": "https://docs.pi.dev/latest",
+   "docs": "https://docs.earendil.com/pi/latest",
    "code": "https://github.com/earendil-works/pi"
   },
   "plans": {
@@ -5830,7 +5841,7 @@
    "api"
   ],
   "plansChecked": "2026-11-19",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-22"
  },
  "grill-with-docs": {
   "name": "grill-with-docs",
@@ -6056,7 +6067,10 @@
    "de": "Kostenlos (Apache-2.0)",
    "en": "Free (Apache-2.0)"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "plansChecked": "2026-11-19",
   "contentChecked": "2026-10-24"
  },
@@ -6264,7 +6278,10 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/coleam00/excalidraw-diagram-skill"
   },
@@ -6293,7 +6310,10 @@
    "de": "Kostenlos, Open Source",
    "en": "Free, open source"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/teng-lin/notebooklm-py"
   },
@@ -6321,7 +6341,10 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
    "docs": "https://www.remotion.dev/docs/agents/skills"
@@ -6429,7 +6452,10 @@
    "de": "Kostenlos, Textdatei",
    "en": "Free, a text file"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/obsidianmd/obsidian-skills"
   },
@@ -6554,7 +6580,10 @@
    "de": "Kostenlos, Textdatei (MIT)",
    "en": "Free, a text file (MIT)"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/blader/humanizer",
    "docs": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing"
@@ -6584,7 +6613,10 @@
    "de": "Kostenlos, Textdatei (MIT)",
    "en": "Free, a text file (MIT)"
   },
-  "billing": ["abo", "api"],
+  "billing": [
+   "abo",
+   "api"
+  ],
   "links": {
    "home": "https://github.com/LOGIN-TB/claude-skills",
    "docs": "https://de.wikipedia.org/wiki/Wikipedia:Anzeichen_f%C3%BCr_KI-generierte_Inhalte"
@@ -7134,6 +7166,39 @@
   "plansChecked": "2026-12-28",
   "contentChecked": "2026-12-28"
  },
+ "emails": {
+  "name": "emails",
+  "vendor": "Corey Haines",
+  "cat": {
+   "de": "Skill · Baustein 03",
+   "en": "Skill · Block 03"
+  },
+  "accent": "var(--lime)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "E-Mail-Folgen als Skill: Willkommens-, Einarbeitungs-, Pflege- und Rückholserien. Er baut jede Serie aus Anlass, Ziel, Länge und Takt auf — eine Willkommensreihe läuft fünf bis sieben Mails über zwei Wochen, eine Rückholreihe drei bis vier — und gibt jeder Mail genau eine Aufgabe und einen Knopf. Für die einzelne Mail lädt er eine eigene Vorlage mit Ton, Länge und Aufbau, dazu eine ausdrückliche Liste von Formulierungen, nach denen man eine Maschine erkennt: kein falsches „Re:“ in der Betreffzeile, kein „Ich hoffe, diese Mail erreicht dich wohl“.",
+   "en": "Email sequences as a skill: welcome, onboarding, nurture and win-back flows. It builds each sequence from trigger, goal, length and cadence — a welcome series runs five to seven mails over two weeks, a win-back three to four — and gives every mail exactly one job and one button. For the individual mail it loads a separate template for tone, length and structure, plus an explicit list of phrasings that give a machine away: no fake \"Re:\" in the subject line, no \"I hope this email finds you well\"."
+  },
+  "tip": {
+   "de": "Der Skill schreibt die Mails, verschickt sie aber nicht: Für den Versand braucht es einen Dienst wie Mailchimp oder Resend, von denen er einige nennt, ohne einen zu empfehlen. Und er setzt voraus, dass die Leute auf der Liste sich angemeldet haben — für kalte Anschreiben liegt im selben Paket cold-email, das der Katalog nicht führt.",
+   "en": "The skill writes the mails but does not send them: for delivery you need a service like Mailchimp or Resend, several of which it names without recommending one. And it assumes the people on the list signed up — for cold outreach the same pack carries cold-email, which this catalogue does not carry."
+  },
+  "plans": {
+   "de": "Kostenlos, Textdatei (MIT)",
+   "en": "Free, a text file (MIT)"
+  },
+  "billing": [
+   "abo",
+   "api"
+  ],
+  "links": {
+   "home": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/emails",
+   "code": "https://github.com/coreyhaines31/marketingskills"
+  },
+  "plansChecked": "2026-12-25",
+  "contentChecked": "2026-12-25"
+ },
  "Claude Fable 5.1": {
   "name": "Claude Fable 5.2",
   "vendor": "Anthropic",
@@ -7168,26 +7233,26 @@
   "aa": {
    "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
    "intel": {
-    "v": "65",
-    "rank": "#1/111",
+    "v": "62",
+    "rank": "#1/62",
     "u": 4
    },
    "speed": {
-    "v": "42.2",
-    "rank": "#109/110",
+    "v": "50.6",
+    "rank": "#62/62",
     "u": 4
    },
    "cost": {
-    "v": "$26.54",
-    "rank": "#110/110",
+    "v": "$32.63",
+    "rank": "#62/62",
     "u": 4
    },
    "verb": {
-    "v": "274k",
-    "rank": "#109/110",
+    "v": "333k",
+    "rank": "#61/62",
     "u": 4
    },
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   "plansChecked": "2026-11-09",
   "contentChecked": "2026-10-24"
@@ -7580,5 +7645,35 @@
   },
   "plansChecked": "2026-12-13",
   "contentChecked": "2026-12-13"
+ },
+ "Gemini Agent": {
+  "name": "Gemini Agent",
+  "vendor": "Google",
+  "cat": {
+   "de": "Agent Harness · Baustein 02",
+   "en": "Agent harness · Block 02"
+  },
+  "accent": "var(--ember)",
+  "open": false,
+  "free": true,
+  "blurb": {
+   "de": "Googles persönlicher Agent, der in der Gemini-App als eigener Punkt „Agent“ in der Seitenleiste sitzt: ein fortlaufendes Gespräch, in dem kurze Fragen, laufende Pläne und Aufgaben im Hintergrund zusammenliegen. Du übergibst mehrere Aufträge auf einmal — Details aus Mails in den Kalender übernehmen, Antworten in Gmail entwerfen, Preise vergleichen — und Gemini arbeitet sie in Gmail, Google Kalender, Drive und im Web ab, während du weiterschreibst. Morgens gibt es eine kurze Übersicht aus Kalender und Postfach; tagsüber meldet sich der Agent nur, wenn etwas Wichtiges ansteht. Bevor es etwas sendet, einen Termin ändert, bucht oder bezahlt, fragt es um dein Einverständnis. Das Modell wählt Gemini selbst aus, eine eigene Wahl gibt es in diesem Chat nicht.",
+   "en": "Google's personal agent, sitting in the Gemini app as its own “Agent” entry in the sidebar: one ongoing conversation where quick questions, running plans and background tasks live together. You hand over several jobs at once — move details from emails onto your calendar, draft replies in Gmail, compare prices — and Gemini works through them in Gmail, Google Calendar, Drive and on the web while you keep chatting. In the morning you get a short rundown from your calendar and inbox; during the day the agent speaks up only when something matters. Before it sends anything, edits a calendar event, books or pays, it asks for your go-ahead. Gemini picks the model itself; there is no model choice in this chat."
+  },
+  "tip": {
+   "de": "Der Haken ist die Landkarte: Laut Google-Hilfe ist der Agent vorerst nur in den USA, Kanada, Australien und Südkorea verfügbar — ab 18, mit persönlichem Google-Konto; mit Arbeits-, Schul- oder betreuten Konten geht es nicht. Einschalten musst du ihn selbst: „Agent“ in der Seitenleiste anklicken, dann Aufgaben in Gemini und die Verbindung zu Google Workspace freigeben; ohne die Verbindung bleibt das Gespräch schreibgeschützt. Bei den Freigaben aufpassen: „Immer erlauben“ gilt auch für alle anderen Aufgaben-Threads.",
+   "en": "The catch is the map: according to Google's help the agent is available only in the US, Canada, Australia and South Korea for now — 18 or over, with a personal Google Account; work, school or supervised accounts cannot use it. You switch it on yourself: click “Agent” in the sidebar, then turn on tasks in Gemini and connect Google Workspace; without that connection the conversation stays read-only. Watch the permission prompts: “Always allow” applies to your other task threads as well."
+  },
+  "icon": "google",
+  "links": {
+   "home": "https://gemini.google/overview/agent/",
+   "docs": "https://support.google.com/gemini/answer/19051148"
+  },
+  "plans": {
+   "de": "Kostenlos · Google weist auf Limits hin („Subscription may apply“); für welche Funktionen ein Abo nötig ist, sagt die Seite nicht",
+   "en": "Free · Google points to limits (“Subscription may apply”); the page does not say which features need a subscription"
+  },
+  "plansChecked": "2026-12-21",
+  "contentChecked": "2026-12-21"
  }
 }

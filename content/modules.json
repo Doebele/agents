@@ -408,6 +408,14 @@
        "en": "cloud · autonomous"
       },
       "k": "Manus"
+     },
+     {
+      "n": "Gemini Agent",
+      "v": {
+       "de": "Google · persönlicher Agent",
+       "en": "Google · personal agent"
+      },
+      "k": "Gemini Agent"
      }
     ]
    },
@@ -834,6 +842,14 @@
        "en": "offer design"
       },
       "k": "offers"
+     },
+     {
+      "n": "emails",
+      "v": {
+       "de": "E-Mail-Serien",
+       "en": "email sequences"
+      },
+      "k": "emails"
      },
      {
       "n": "n8n Skills",

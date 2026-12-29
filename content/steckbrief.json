@@ -2391,7 +2391,7 @@
   "plansChecked": "2026-11-30",
   "contentChecked": "2026-11-10"
  },
- "GPT-6.2 Astra / 6.2 Sol": {
+ "GPT-6.3 Astra / 6.2 Sol": {
   "name": "GPT-6.3 Astra / 6.2 Sol",
   "vendor": "OpenAI",
   "cat": {
@@ -2401,16 +2401,16 @@
   "accent": "var(--cyan)",
   "open": false,
   "blurb": {
-   "de": "OpenAIs Spitzenmodell für die harten Fälle heißt jetzt GPT-6.3 Astra; GPT-6.2 Sol bleibt die Wahl für den Alltag. Astra ist ein Reasoning-Modell für komplexe Programmierung, visuelles Design und Recherche, verarbeitet neben Text und Bild auch Ton und Video und kann im Persistent Mode von Codex Stunden an einem Auftrag arbeiten, teils über einen Tag. Der Unterschied liegt weniger in der Intelligenz als im Preis: Sol kostet ein Viertel von Astra und liegt im Index von Artificial Analysis sieben Punkte dahinter (54 zu 61). Und Astra braucht Geduld: Auf der Stufe Max misst Artificial Analysis 16 Minuten je Aufgabe, für Sol 11.",
-   "en": "OpenAI's flagship for the hardest work is now GPT-6.3 Astra; GPT-6.2 Sol stays the pick for everyday jobs. Astra is a reasoning model for complex coding, visual design and research, takes audio and video as well as text and images, and in Codex's persistent mode it can work on one request for hours, sometimes more than a day. The difference is less about intelligence than about price: Sol costs a quarter of Astra and sits seven points behind it on the Artificial Analysis index (54 to 61). And Astra takes its time: at Max effort Artificial Analysis measures 16 minutes per task for it, 11 for Sol."
+   "de": "OpenAIs Spitzenmodelle, inzwischen in den Generationen 6.3 (Astra) und 6.2 (Sol): Astra für die harten Fälle, Sol für den Alltag. Beider stärkstes Feld ist die Agentenarbeit am Bildschirm, also Formulare ausfüllen, im Netz recherchieren, Software selbst installieren. Der Unterschied liegt weniger in der Intelligenz als im Preis: Sol kostet ein Viertel von Astra und liegt im Index von Artificial Analysis sieben Punkte dahinter (54 zu 61).",
+   "en": "OpenAI's frontier models, now in generations 6.3 (Astra) and 6.2 (Sol): Astra for the hard cases, Sol for everyday work. Both are at their strongest doing agent work on screen: filling in forms, researching on the web, installing software themselves. The difference is less about intelligence than about price: Sol costs a quarter of Astra and sits seven points behind it on the Artificial Analysis index (54 to 61)."
   },
   "tip": {
-   "de": "Fang mit Sol an. Astra lohnt erst, wenn eine Aufgabe daran scheitert oder über Stunden laufen soll, denn es kostet das Vierfache. Noch billiger ist 6 Luna, dafür fällt es im Index deutlich ab (24 statt 54). Ein Haken bei allen dreien: Ab 272.000 Token im Prompt kostet die Eingabe das Doppelte und die Ausgabe das 1,5-Fache. Die Stufe Fast kostet bei allen dreien das Doppelte; Ultrafast gibt es nur bei Sol und bei Astras Vorgänger GPT-6.2 Astra.",
-   "en": "Start with Sol. Astra is worth it once a task fails on Sol or has to run for hours, because it costs four times as much. Cheaper still is 6 Luna, which drops off noticeably on the index (24 instead of 54). One catch on all three: past 272,000 tokens in the prompt, input costs double and output 1.5×. The Fast tier costs double on all three; Ultrafast exists only for Sol and for Astra's predecessor, GPT-6.2 Astra."
+   "de": "Fang mit Sol an. Astra lohnt erst, wenn eine Aufgabe daran scheitert, denn es kostet das Vierfache. Noch billiger ist 6 Luna, dafür fällt es im Index deutlich ab (24 statt 54). Ein Haken bei allen drei: Ab 272.000 Token im Prompt verdoppelt sich der Satz, und die Geschwindigkeitsstufen Fast und Ultrafast kosten das Doppelte beziehungsweise das Sechsfache.",
+   "en": "Start with Sol. Astra is worth it once a task fails on Sol, because it costs four times as much. Cheaper still is 6 Luna, which drops off noticeably on the index (24 instead of 54). One catch on all three: past 272,000 tokens in the prompt the rate doubles, and the Fast and Ultrafast speed tiers cost double and six times respectively."
   },
   "links": {
    "home": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "docs": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+   "docs": "https://developers.openai.com/api/docs/models",
    "code": null
   },
   "free": false,
@@ -2418,25 +2418,25 @@
    "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
    "intel": {
     "v": "61",
-    "rank": "#2/62",
+    "rank": "#4/73",
     "u": 4
    },
    "speed": {
-    "v": "16.0",
-    "rank": "#43/62",
+    "v": "16.5",
+    "rank": "#53/73",
     "u": 3
    },
    "cost": {
-    "v": "$8.06",
-    "rank": "#54/62",
+    "v": "$8.71",
+    "rank": "#61/73",
     "u": 4
    },
    "verb": {
     "v": "52.6k",
-    "rank": "#27/62",
+    "rank": "#32/73",
     "u": 2
    },
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "plans": {
    "de": "API je 1M Token, Stufe Standard: Astra 8 $/40 $ · Sol 2 $/10 $ · 6 Luna 0,10 $/0,50 $ · ab 272k Token im Prompt doppelte Eingabe, 1,5× Ausgabe · gecachte Eingabe Astra 0,40 $, Sol 0,10 $ · Batch halbiert den Satz, Fast verdoppelt ihn, Ultrafast (nur Astra und Sol, nicht Luna) kostet bis 28.2.2027 das Dreifache, ab 1.3.2027 das Sechsfache · im ChatGPT-Abo ab Plus ohne Aufpreis in den Kontingenten enthalten (Plus 20 $/Mo., Pro 100 $/Mo.), GPT-6 Astra Pro zusätzlich in Pro, Business und Enterprise",
@@ -2449,8 +2449,8 @@
   "plansChecked": "2026-12-04",
   "contentChecked": "2026-10-06"
  },
- "Claude Opus 5.5 / Sonnet 5.5": {
-  "name": "Claude Opus 5.5 / Sonnet 5.5",
+ "Claude Opus 5.6 / Sonnet 5.6": {
+  "name": "Claude Opus 5.6 / Sonnet 5.6",
   "vendor": "Anthropic",
   "cat": {
    "de": "Frontier-Modell · Baustein 01",
@@ -2459,43 +2459,43 @@
   "accent": "var(--cyan)",
   "open": false,
   "blurb": {
-   "de": "Anthropics Modellfamilie, die bei Agentenarbeit besonders stark ist: also dann, wenn das Modell nicht nur antwortet, sondern über viele Schritte Werkzeuge benutzt und ein Ziel verfolgt. Zwei Größen auf derselben Grundlage, Opus für die harten Fälle, Sonnet für alles, was schnell gehen soll. Seit September steht auch Sonnet auf 5.5, und im Index von Artificial Analysis liegen die beiden nur vier Punkte auseinander (59 zu 55). Sonnet 5 bleibt als Vorgänger abrufbar, zum selben Preis.",
-   "en": "Anthropic's model family, particularly strong at agent work: when the model doesn't just answer but uses tools across many steps toward a goal. Two sizes on the same foundation, Opus for the hard cases, Sonnet for anything that should be quick. Since September Sonnet is on 5.5 as well, and on the Artificial Analysis index the two sit four points apart (59 to 55). Sonnet 5 remains available as the predecessor, at the same price."
+   "de": "Anthropics Modellfamilie, die bei Agentenarbeit besonders stark ist: also dann, wenn das Modell nicht nur antwortet, sondern über viele Schritte Werkzeuge benutzt und ein Ziel verfolgt. Zwei Größen auf derselben Grundlage, Opus für die harten Fälle, Sonnet für alles, was schnell gehen soll. Seit dem 21. Dezember stehen beide auf 5.6, zum Preis der Vorgänger, und im Index von Artificial Analysis liegen sie sechs Punkte auseinander (65 zu 59). Denken lässt sich bei beiden nicht abschalten.",
+   "en": "Anthropic's model family, particularly strong at agent work: when the model doesn't just answer but uses tools across many steps toward a goal. Two sizes on the same foundation, Opus for the hard cases, Sonnet for anything that should be quick. Since 21 December both are on 5.6, at the predecessors' price, and on the Artificial Analysis index they sit six points apart (65 to 59). Thinking cannot be switched off on either."
   },
   "tip": {
-   "de": "Nimm Sonnet als Standard und schalte auf Opus, wenn eine Aufgabe hakt. Bei einfachen Dingen ist der Unterschied kaum spürbar, bei kniffligen deutlich. Mehr Punkte heißt dabei nicht weniger Kosten: In den Coding-Agenten-Messungen von Artificial Analysis liegt Sonnet 5.5 im Index vor Opus 5.5, braucht dafür aber mehr Zeit und mehr Geld je Aufgabe, weil es länger arbeitet.",
-   "en": "Use Sonnet as your default and switch to Opus when a task stalls. On easy work the difference is barely noticeable, on tricky work it is clear. More points does not mean less money here: in the Artificial Analysis coding-agent measurements Sonnet 5.5 beats Opus 5.5 on the index, but takes more time and more money per task because it works longer."
+   "de": "Nimm Sonnet als Standard und schalte auf Opus, wenn eine Aufgabe hakt. Bei einfachen Dingen ist der Unterschied kaum spürbar, bei kniffligen deutlich. Mehr Punkte heißt dabei nicht weniger Kosten: In den Messungen von Artificial Analysis liegt Opus 5.6 im Index vor Sonnet 5.6 (65 zu 59), braucht dafür aber mehr Zeit und mehr Geld je Aufgabe.",
+   "en": "Use Sonnet as your default and switch to Opus when a task stalls. On easy work the difference is barely noticeable, on tricky work it is clear. More points does not mean less money here: in the Artificial Analysis measurements Opus 5.6 is ahead of Sonnet 5.6 on the index (65 to 59), but takes more time and more money per task."
   },
   "links": {
-   "home": "https://www.anthropic.com/claude-opus-5-5",
+   "home": "https://www.anthropic.com/claude-opus-5-6",
    "docs": "https://platform.claude.com/docs/en/models/overview",
    "code": null
   },
   "icon": "anthropic",
   "free": false,
   "aa": {
-   "url": "https://artificialanalysis.ai/models/claude-opus-5-5",
+   "url": "https://artificialanalysis.ai/models/claude-opus-5-6",
    "intel": {
-    "v": "55",
-    "rank": "#9/62",
+    "v": "65",
+    "rank": "#1/73",
     "u": 4
    },
    "speed": {
-    "v": "28.2",
-    "rank": "#57/62",
+    "v": "27.2",
+    "rank": "#62/73",
     "u": 4
    },
    "cost": {
-    "v": "$12.22",
-    "rank": "#58/62",
+    "v": "$11.54",
+    "rank": "#66/73",
     "u": 4
    },
    "verb": {
-    "v": "202k",
-    "rank": "#60/62",
+    "v": "200k",
+    "rank": "#69/73",
     "u": 4
    },
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "plans": {
    "de": "API je 1M Token: Opus 5.5 4 $/20 $ · Sonnet 5.5 2 $/10 $ · Haiku 4.5 1 $/5 $ · gecachte Eingabe 0,20 $ bei Opus, 0,10 $ bei Sonnet und Haiku · in den Cache schreiben 5 $ (Opus) bzw. 2,50 $ (Sonnet) für fünf Minuten, 8 $ bzw. 4 $ für eine Stunde · die Vorgänger Opus 5 (5 $/25 $) und Sonnet 5 (2 $/10 $) bleiben in der Preisliste",
@@ -2517,8 +2517,8 @@
   "accent": "var(--cyan)",
   "open": false,
   "blurb": {
-   "de": "Googles stärkstes Denkmodell, laut eigenem Datenblatt gebaut für komplexe Software-Entwicklung, tiefe mathematische und naturwissenschaftliche Probleme, eigenständige mehrstufige Agenten und lange Ausgaben bis zu einer Million Token. Im Intelligenzindex von Artificial Analysis liegt Carbon mit 60 Punkten vor allen anderen Gemini-Modellen. Es braucht seine Zeit — fast 33 Minuten je Aufgabe gehören zu den langsamsten Messungen überhaupt — und es redet viel: 205 Millionen Token je Aufgabe, mehr als das Doppelte des Medians. Mit 5,48 $ je Aufgabe bleibt es für diese Klasse günstig. Der Einführungspreis von 2 $/10 $ je Million Token gilt nur bis zum 30. November 2026 und verdoppelt sich danach; eine Gratisstufe gibt es nicht.",
-   "en": "Google’s most capable reasoning model, built — by its own spec sheet — for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents, and long generation runs of up to a million tokens. On the Artificial Analysis intelligence index Carbon scores 60, ahead of every other Gemini. It takes its time — nearly 33 minutes per task is among the slowest readings there are — and it talks: 205 million tokens per task, more than twice the median. At $5.48 per task it stays reasonably priced for its class. The introductory price of $2/$10 per million tokens holds only until 30 November 2026 and doubles after that; there is no free tier."
+   "de": "Googles stärkstes Denkmodell, laut eigenem Datenblatt gebaut für komplexe Software-Entwicklung, tiefe mathematische und naturwissenschaftliche Probleme, eigenständige mehrstufige Agenten und lange Ausgaben bis zu einer Million Token. Im Intelligenzindex von Artificial Analysis kommt Carbon auf 55 Punkte, hinter Gemini 4 Neon mit 59. Es braucht seine Zeit — fast 31 Minuten je Aufgabe gehören zu den langsamsten Messungen überhaupt — und es redet viel: 134.000 Ausgabe-Token je Aufgabe, mehr als das Doppelte des Medians. Mit 8,75 $ je Aufgabe bleibt es für diese Klasse günstig. Der Einführungspreis von 2 $/10 $ je Million Token gilt nur bis zum 30. November 2026 und verdoppelt sich danach; eine Gratisstufe gibt es nicht.",
+   "en": "Google’s most capable reasoning model, built — by its own spec sheet — for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents, and long generation runs of up to a million tokens. On the Artificial Analysis intelligence index Carbon scores 55, behind Gemini 4 Neon at 59. It takes its time — nearly 31 minutes per task is among the slowest readings there are — and it talks: 134,000 output tokens per task, more than twice the median. At $8.75 per task it stays reasonably priced for its class. The introductory price of $2/$10 per million tokens holds only until 30 November 2026 and doubles after that; there is no free tier."
   },
   "tip": {
    "de": "Wenn ein Auftrag nicht ausdrücklich Carbon verlangt, ist Gemini 4 Argon im selben Haus die schnellere Wahl — Google selbst sagt, Argon liefere Gemini-4-Intelligenz mit schnelleren Antworten und weniger Token je Runde, zum selben Preis. Wer wenig zahlen will, nimmt 3.8 Flash. Zwei Fallen: Ab dem 1. Dezember 2026 kostet Carbon 4 $/20 $ je Million Token, und es zählt jeder Token, auch das Nachdenken; eine Gratisstufe gibt es nicht.",
@@ -2535,25 +2535,25 @@
    "url": "https://artificialanalysis.ai/models/gemini-4-carbon",
    "intel": {
     "v": "55",
-    "rank": "#10/62",
+    "rank": "#17/73",
     "u": 4
    },
    "speed": {
-    "v": "23.9",
-    "rank": "#54/62",
+    "v": "30.5",
+    "rank": "#67/73",
     "u": 4
    },
    "cost": {
-    "v": "$8.80",
-    "rank": "#55/62",
+    "v": "$8.75",
+    "rank": "#62/73",
     "u": 4
    },
    "verb": {
     "v": "134k",
-    "rank": "#52/62",
+    "rank": "#61/73",
     "u": 4
    },
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "plans": {
    "de": "API je 1M Token: 3.1 Pro 2 $/12 $, ab 200k Token im Prompt 4 $/18 $ · 3.8 Flash 0,75 $/3,75 $ bis 31.12.2026, ab 1.1.2027 1,50 $/7,50 $ · Kontext-Cache 0,20 $ (Pro) bzw. 0,075 $ (Flash), Speicherung 4,50 $ (Pro) bzw. 0,50 $ (Flash, ab 1.1.2027 1 $) je 1M Token und Stunde · Gratisstufe für 3.8 Flash, für 3.1 Pro nicht · Google AI Pro 19,99 $/Mo.",
@@ -7178,12 +7178,12 @@
   "free": false,
   "icon": "anthropic",
   "blurb": {
-   "de": "Die Stufe über dem Opus: Fable 5.2 ist für anspruchsvolles Denken und Agentenläufe gebaut, die lange durchhalten — „for demanding reasoning and long-horizon agentic work“, sagt Anthropic, und rät ausdrücklich dazu, es zu nehmen, wenn die eigenen Auswertungen mit Opus 5.5 auf hoher Anstrengung nicht mehr reichen. Eine Million Token Kontext, Bilder im Eingang. Im Intelligenzindex von Artificial Analysis führt es mit 65 Punkten die gesamte Rangliste an, mit Abstand vor Opus 5.5 mit 59. Der Fang ist der Preis: 8 $ Eingang und 40 $ Ausgang je Million Token, das Doppelte von Opus, und mit 26,54 $ je gemessener Aufgabe die teuerste Konfiguration überhaupt. Das Tempo steht inzwischen dort: 41,6 Minuten je Aufgabe, auffällig langsam im ganzen Feld.",
-   "en": "The tier above the Opus: Fable 5.2 is built for demanding reasoning and agent runs that have to last — “for demanding reasoning and long-horizon agentic work”, says Anthropic, who recommend taking it when your evals on Opus 5.5 at higher effort still fall short. One million tokens of context, images on input. On the Artificial Analysis intelligence index it leads the entire leaderboard at 65 points, clear of the Opus 5.5 at 59. The catch is the price: $8 input and $40 output per million tokens, twice the Opus, and at $26.54 per measured task the most expensive configuration there is. Its speed is listed by now: 41.6 minutes per task, notably slow across the whole field."
+   "de": "Die Stufe über dem Opus: Fable 5.2 ist für anspruchsvolles Denken und Agentenläufe gebaut, die lange durchhalten — „for demanding reasoning and long-horizon agentic work“, sagt Anthropic, und rät ausdrücklich dazu, es zu nehmen, wenn die eigenen Auswertungen mit Opus 5.6 auf hoher Anstrengung nicht mehr reichen. Eine Million Token Kontext, Bilder im Eingang. Im Intelligenzindex von Artificial Analysis liegt es mit 62 Punkten auf Platz 3 der Rangliste, hinter Opus 5.6 mit 65. Der Fang ist der Preis: 8 $ Eingang und 40 $ Ausgang je Million Token, das Doppelte von Opus, und mit 32,67 $ je gemessener Aufgabe die teuerste Konfiguration überhaupt. Das Tempo steht inzwischen dort: 51,4 Minuten je Aufgabe, auffällig langsam im ganzen Feld.",
+   "en": "The tier above the Opus: Fable 5.2 is built for demanding reasoning and agent runs that have to last — “for demanding reasoning and long-horizon agentic work”, says Anthropic, who recommend taking it when your evals on Opus 5.6 at higher effort still fall short. One million tokens of context, images on input. On the Artificial Analysis intelligence index it sits at 62 points, third on the leaderboard, behind Opus 5.6 at 65. The catch is the price: $8 input and $40 output per million tokens, twice the Opus, and at $32.67 per measured task the most expensive configuration there is. Its speed is listed by now: 51.4 minutes per task, notably slow across the whole field."
   },
   "tip": {
-   "de": "Der Tagesfahrer bleibt Opus 5.5. Fable 5.2 nimmt man, wenn ein Lauf Stunden dauert und die Stufe darunter nicht mehr reicht: Migrationen, tiefe Recherchen, mehrstufige Agentenketten — genau dafür wirbt Anthropic selbst. Wer abrechnet, sollte doppelt hinsehen: das Doppelte von Opus je Token, und je Aufgabe das Teuerste, was Artificial Analysis misst.",
-   "en": "The daily driver stays Opus 5.5. Take Fable 5.2 when a run lasts hours and the tier below stops being enough: migrations, deep research, multi-step agent chains — that is precisely what Anthropic advertises it for. Anyone counting costs should look twice: twice the Opus per token, and per task the most expensive thing Artificial Analysis measures."
+   "de": "Der Tagesfahrer bleibt Opus 5.6. Fable 5.2 nimmt man, wenn ein Lauf Stunden dauert und die Stufe darunter nicht mehr reicht: Migrationen, tiefe Recherchen, mehrstufige Agentenketten — genau dafür wirbt Anthropic selbst. Wer abrechnet, sollte doppelt hinsehen: das Doppelte von Opus je Token, und je Aufgabe das Teuerste, was Artificial Analysis misst.",
+   "en": "The daily driver stays Opus 5.6. Take Fable 5.2 when a run lasts hours and the tier below stops being enough: migrations, deep research, multi-step agent chains — that is precisely what Anthropic advertises it for. Anyone counting costs should look twice: twice the Opus per token, and per task the most expensive thing Artificial Analysis measures."
   },
   "links": {
    "home": "https://claude.com/pricing",
@@ -7201,25 +7201,25 @@
    "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
    "intel": {
     "v": "62",
-    "rank": "#1/62",
+    "rank": "#3/73",
     "u": 4
    },
    "speed": {
-    "v": "50.6",
-    "rank": "#62/62",
+    "v": "51.4",
+    "rank": "#73/73",
     "u": 4
    },
    "cost": {
-    "v": "$32.63",
-    "rank": "#62/62",
+    "v": "$32.67",
+    "rank": "#73/73",
     "u": 4
    },
    "verb": {
-    "v": "333k",
-    "rank": "#61/62",
+    "v": "334k",
+    "rank": "#72/73",
     "u": 4
    },
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "plansChecked": "2026-11-09",
   "contentChecked": "2026-10-24"

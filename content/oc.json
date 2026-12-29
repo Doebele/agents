@@ -44,18 +44,18 @@
  "closed": [
   {
    "v": "Anthropic",
-   "m": "Claude Opus 5.5",
-   "key": "Claude Opus 5.5 / Sonnet 5.5"
+   "m": "Claude Opus 5.6",
+   "key": "Claude Opus 5.6 / Sonnet 5.6"
   },
   {
    "v": "Anthropic",
-   "m": "Claude Fable 5.1",
+   "m": "Claude Fable 5.2",
    "key": "Claude Fable 5.1"
   },
   {
    "v": "OpenAI",
    "m": "GPT-6.3 Astra",
-   "key": "GPT-6.2 Astra / 6.2 Sol"
+   "key": "GPT-6.3 Astra / 6.2 Sol"
   },
   {
    "v": "Meta",

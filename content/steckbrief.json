@@ -521,7 +521,7 @@
    "api"
   ],
   "plansChecked": "2026-12-21",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-26"
  },
  "ChatGPT": {
   "name": "ChatGPT",
@@ -2352,7 +2352,7 @@
    "api"
   ],
   "plansChecked": "2026-11-09",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-26"
  },
  "Anarlog": {
   "name": "Anarlog",
@@ -3548,7 +3548,7 @@
    "docs": "https://docs.pencil.dev/",
    "code": null
   },
-  "contentChecked": "2026-10-17"
+  "contentChecked": "2026-12-26"
  },
  "Penpot": {
   "name": "Penpot",
@@ -3864,7 +3864,7 @@
    "api"
   ],
   "plansChecked": "2026-12-10",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-26"
  },
  "Uizard": {
   "name": "Uizard",
@@ -4270,7 +4270,7 @@
    "en": "Free, open source (AGPL-3.0); your own instance on your own hardware or server"
   },
   "plansChecked": "2026-11-16",
-  "contentChecked": "2026-12-22"
+  "contentChecked": "2026-12-26"
  },
  "Zotero": {
   "name": "Zotero",
@@ -4566,7 +4566,7 @@
    "docs": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin"
   },
   "icon": "deepseek",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-26"
  },
  "Hostinger": {
   "name": "Hostinger",
@@ -4950,7 +4950,7 @@
   "links": {
    "home": "https://groq.com"
   },
-  "contentChecked": "2026-12-22"
+  "contentChecked": "2026-12-26"
  },
  "RunPod": {
   "name": "RunPod",
@@ -5107,7 +5107,7 @@
    "home": "https://modal.com"
   },
   "plansChecked": "2026-11-30",
-  "contentChecked": "2026-12-22"
+  "contentChecked": "2026-12-26"
  },
  "Replicate": {
   "name": "Replicate",
@@ -5139,7 +5139,7 @@
    "home": "https://replicate.com"
   },
   "plansChecked": "2026-12-07",
-  "contentChecked": "2026-12-22"
+  "contentChecked": "2026-12-26"
  },
  "OpenRouter": {
   "name": "OpenRouter",
@@ -5216,8 +5216,8 @@
   "open": true,
   "free": true,
   "blurb": {
-   "de": "„Ein Agent, den man laufen lässt“: gebaut für lange, unbeaufsichtigte Sessions — mit Prefix-Cache-Stabilität als Konstruktionsprinzip, damit auch Runde 200 noch günstig ist. Eine Engine, vier Oberflächen: Terminal, Desktop, Browser, Editor. DeepSeek ist Voreinstellung, jedes OpenAI-kompatible Ziel ein Konfigurationseintrag. Community-Bau, kein offizielles DeepSeek-Produkt.",
-   "en": "“A coding agent you can leave running”: built for long unattended sessions — prefix-cache stability as the construction principle, so round 200 is still cheap. One engine, four surfaces: terminal, desktop, browser, editor. DeepSeek ships as a preset; any OpenAI-compatible endpoint is a config entry. Community build, not an official DeepSeek product."
+   "de": "„Ein Agent, den man laufen lässt“: gebaut für lange, unbeaufsichtigte Sessions — mit Prefix-Cache-Stabilität als Konstruktionsprinzip, damit auch Runde 200 noch günstig ist. Eine Engine, vier Oberflächen: Terminal, Desktop, Browser, Editor. DeepSeek ist Voreinstellung, jedes OpenAI-kompatible Ziel ein Konfigurationseintrag. Community-Bau, kein offizielles DeepSeek-Produkt. Der Autor hat die Pflege am 12. November 2026 eingestellt; die letzte Version ist 2.61.0, der MIT-Code steht für Forks bereit.",
+   "en": "“A coding agent you can leave running”: built for long unattended sessions — prefix-cache stability as the construction principle, so round 200 is still cheap. One engine, four surfaces: terminal, desktop, browser, editor. DeepSeek ships as a preset; any OpenAI-compatible endpoint is a config entry. Community build, not an official DeepSeek product. The author stopped maintaining it on 12 November 2026; the final release is 2.61.0 and the MIT code is open for forks."
   },
   "tip": {
    "de": "MIT und kostenlos; die Modellschlüssel bringst du mit. Plan-Modus, Rechte, Sandbox und Prüfpunkte je Runde machen das lange Laufen weniger mutig.",
@@ -5236,7 +5236,7 @@
   ],
   "plansChecked": "2026-11-09",
   "icon": "deepseek",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-26"
  },
  "archify": {
   "name": "archify",
@@ -5347,8 +5347,8 @@
   "open": true,
   "free": true,
   "blurb": {
-   "de": "Ein AI-natives Vektor-Zeichenwerkzeug, das Agenten im Team beschäftigt: Ein Orchestrierer zerlegt eine Seite in örtliche Teilaufgaben, mehrere Agenten arbeiten Abschnitte gleichzeitig. Dazu unendliche Leinwand, Bezier-Stift, Komponenten, Design-Variablen, Figma-Import und Code-Export für React, HTML/CSS, Vue, Svelte, Flutter, SwiftUI. Läuft lokal als ein einzelnes Rust-Programm — 55 MB, kein Electron — auf Mac, Windows und Linux; Zusammenarbeit direkt zwischen den Geräten.",
-   "en": "An AI-native vector design tool that keeps agents busy as a team: an orchestrator splits a page into spatial sub-tasks and several agents work on sections at once. Alongside: infinite canvas, bezier pen, components, design variables, Figma import and code export to React, HTML/CSS, Vue, Svelte, Flutter, SwiftUI. Runs locally as a single Rust binary — 55 MB, no Electron — on Mac, Windows and Linux; collaboration peer-to-peer."
+   "de": "Inzwischen unter dem Namen OP Studio geführt; bestehende .op-Dateien öffnen weiter. Ein AI-natives Vektor-Zeichenwerkzeug, das Agenten im Team beschäftigt: Ein Orchestrierer zerlegt eine Seite in örtliche Teilaufgaben, mehrere Agenten arbeiten Abschnitte gleichzeitig. Dazu unendliche Leinwand, Bezier-Stift, Komponenten, Design-Variablen, Figma-Import und Code-Export für React, HTML/CSS, Vue, Svelte, Flutter, SwiftUI. Läuft lokal als ein einzelnes Rust-Programm — 55 MB, kein Electron — auf Mac, Windows und Linux; Zusammenarbeit direkt zwischen den Geräten.",
+   "en": "Now published as OP Studio; existing .op files still open. An AI-native vector design tool that keeps agents busy as a team: an orchestrator splits a page into spatial sub-tasks and several agents work on sections at once. Alongside: infinite canvas, bezier pen, components, design variables, Figma import and code export to React, HTML/CSS, Vue, Svelte, Flutter, SwiftUI. Runs locally as a single Rust binary — 55 MB, no Electron — on Mac, Windows and Linux; collaboration peer-to-peer."
   },
   "tip": {
    "de": "Die offene Antwort auf die Design-Werkzeuge der Hersteller — Entwurf als Datei (.op auf JSON-Basis) statt als Cloud-Dokument, inklusive eingebautem MCP-Server für Agenten vom Terminal aus.",
@@ -5367,7 +5367,7 @@
    "api"
   ],
   "plansChecked": "2026-12-07",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-26"
  },
  "customer-research": {
   "name": "customer-research",
@@ -5672,7 +5672,7 @@
    "api"
   ],
   "plansChecked": "2026-11-05",
-  "contentChecked": "2026-10-20"
+  "contentChecked": "2026-12-26"
  },
  "Goose": {
   "name": "Goose",
@@ -5841,7 +5841,7 @@
    "api"
   ],
   "plansChecked": "2026-11-19",
-  "contentChecked": "2026-12-22"
+  "contentChecked": "2026-12-26"
  },
  "grill-with-docs": {
   "name": "grill-with-docs",
@@ -6880,7 +6880,7 @@
    "api"
   ],
   "plansChecked": "2026-11-16",
-  "contentChecked": "2026-09-29"
+  "contentChecked": "2026-12-26"
  },
  "higgsfield-soul-id": {
   "name": "higgsfield-soul-id",

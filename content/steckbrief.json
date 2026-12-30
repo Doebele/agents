@@ -1640,6 +1640,7 @@
    "de": "Kostenlos, selbst gehostet (eigene Open-WebUI-Lizenz, Code öffentlich); Modelle lokal über Ollama oder per eigenem API-Schlüssel",
    "en": "Free, self-hosted (its own Open WebUI licence, code public); models local through Ollama or via your own API key"
   },
+  "billing": ["api"],
   "plansChecked": "2026-12-04",
   "contentChecked": "2026-12-04"
  },

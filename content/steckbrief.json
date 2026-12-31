@@ -7674,6 +7674,7 @@
    "de": "Kostenlos · Google weist auf Limits hin („Subscription may apply“); für welche Funktionen ein Abo nötig ist, sagt die Seite nicht",
    "en": "Free · Google points to limits (“Subscription may apply”); the page does not say which features need a subscription"
   },
+  "billing": ["abo"],
   "plansChecked": "2026-12-21",
   "contentChecked": "2026-12-21"
  }

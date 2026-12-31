@@ -671,7 +671,7 @@
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-11-17"
  },
  "Kimi Code": {
@@ -887,13 +887,13 @@
   "icon": "cursor",
   "free": true,
   "plans": {
-   "de": "Free kostenlos · Plus 8 $/Mo. · Premium 30 $/Mo. · Super 100 $/Mo. · Ultra 200 $/Mo. · Teams ab 30 $/Nutzer/Mo. · Enterprise individuell · Preise ohne Steuern · Jahrespreise nennt die Seite nicht",
-   "en": "Free $0 · Plus $8/mo · Premium $30/mo · Super $100/mo · Ultra $200/mo · Teams from $30/user/mo · Enterprise custom · prices exclude tax · the page prints no yearly prices"
+   "de": "Die Preisseite cursor.com/pricing leitet auf grok.com/pricing weiter und nennt Cursor nicht; eigene Cursor-Preise sind dort nicht zu lesen und derzeit nicht belegt. Die früher hier genannten Stufen (Plus 8 $ · Premium 30 $ · Super 100 $ · Ultra 200 $ je Monat) decken sich mit den Grok-Tarifen",
+   "en": "The pricing page cursor.com/pricing redirects to grok.com/pricing and does not mention Cursor; no Cursor prices can be read there and none are currently confirmed. The tiers listed here before (Plus $8 · Premium $30 · Super $100 · Ultra $200 per month) match the Grok plans"
   },
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-11-10"
  },
  "Hermes Agent": {
@@ -921,14 +921,14 @@
   },
   "free": true,
   "plans": {
-   "de": "Open Source (MIT), lokal kostenlos · wer die gehosteten Modelle will, abonniert das Nous Portal: Free 0 $ mit freien Modellen, Plus 20 $/Mo. mit 22 $ Guthaben, Super 100 $/Mo. mit 110 $, Ultra 200 $/Mo. mit 220 $",
-   "en": "Open source (MIT), free to run locally · the hosted models come with a Nous Portal subscription: Free $0 with free models, Plus $20/mo with $22 in credits, Super $100/mo with $110, Ultra $200/mo with $220"
+   "de": "Open Source (MIT), lokal kostenlos · die gehosteten Modelle gibt es über das Nous Portal: Free 0 $ nur mit freien Modellen · Plus 20 $/Mo. · Super 100 $/Mo. (5× das Kontingent von Plus) · Ultra 200 $/Mo. (10×) · die bezahlten Stufen bringen einen Cloud-Rechner mit · zusätzlich Guthaben nach Verbrauch per Karte, auch ohne Abo · Jahrespreise nennt die Seite nicht",
+   "en": "Open source (MIT), free to run locally · the hosted models come with a Nous Portal subscription: Free $0 with free models only · Plus $20/mo · Super $100/mo (5× Plus usage) · Ultra $200/mo (10×) · the paid tiers include a cloud machine · pay-as-you-go credits by card on top, no subscription needed · the page prints no yearly prices"
   },
   "billing": [
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-09"
+  "plansChecked": "2026-12-31"
  },
  "Odysseus": {
   "name": "Odysseus",
@@ -1165,7 +1165,7 @@
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-10-13"
  },
  "Google ADK": {
@@ -1199,7 +1199,7 @@
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-11-17"
  },
  "Qwen 3.6 / 3.8": {
@@ -1771,8 +1771,8 @@
   },
   "free": true,
   "plans": {
-   "de": "In der Gemini-App und in Google AI Studio kostenlos testbar · API je 1K-Bild: Nano Banana 2.1 0,034 $ (4K 0,113 $) · Nano Banana 2 Lite 0,034 $ · Nano Banana 2 0,067 $ (0,5K 0,045 $, 4K 0,151 $) · Nano Banana Pro 0,134 $ (4K 0,24 $) · keine Gratisstufe in der API",
-   "en": "Free to try in the Gemini app and in Google AI Studio · API per 1K image: Nano Banana 2.1 $0.034 (4K $0.113) · Nano Banana 2 Lite $0.034 · Nano Banana 2 $0.067 (0.5K $0.045, 4K $0.151) · Nano Banana Pro $0.134 (4K $0.24) · no free tier in the API"
+   "de": "In der Gemini-App und in Google AI Studio kostenlos testbar · API je 1K-Bild: Nano Banana 3 0,034 $ (4K 0,113 $, 8K 0,34 $) · Nano Banana 2.1 0,034 $ (4K 0,113 $) · Nano Banana 2 Lite 0,034 $ · Nano Banana 2 0,067 $ (0,5K 0,045 $, 4K 0,151 $) · Nano Banana Pro 0,134 $ (4K 0,24 $) · keine Gratisstufe in der API",
+   "en": "Free to try in the Gemini app and in Google AI Studio · API per 1K image: Nano Banana 3 $0.034 (4K $0.113, 8K $0.34) · Nano Banana 2.1 $0.034 (4K $0.113) · Nano Banana 2 Lite $0.034 · Nano Banana 2 $0.067 (0.5K $0.045, 4K $0.151) · Nano Banana Pro $0.134 (4K $0.24) · no free tier in the API"
   },
   "billing": [
    "api"
@@ -1783,7 +1783,7 @@
    "code": null
   },
   "icon": "google",
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-10-24"
  },
  "Ideogram": {
@@ -2100,7 +2100,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-12-19"
  },
  "ElevenLabs Eleven v3": {
@@ -2279,7 +2279,7 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "plansJahr": {
    "de": "Kostenlos 2.000 Wörter/Woche am Desktop, 1.000 am iPhone, Android unbegrenzt · Pro 12 $/Mo. · Growth/Enterprise ab 18 $/Nutzer/Mo.",
    "en": "Free 2,000 words/week on desktop, 1,000 on iPhone, Android unlimited · Pro $12/mo · Growth/Enterprise from $18/user/mo"
@@ -2352,7 +2352,7 @@
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-12-19"
  },
  "Anarlog": {
@@ -4141,14 +4141,14 @@
    "code": "https://github.com/e2b-dev/E2B"
   },
   "plans": {
-   "de": "Hobby 0 $ mit einmalig 100 $ Nutzungsguthaben (Sitzungen bis 1 Std., 20 Kapseln parallel) · Pro 150 $/Mo. Grundgebühr (Sitzungen bis 24 Std., 100 parallel, erweiterbar) · Enterprise individuell (ab 3.000 $/Mo.) · Nutzung zusätzlich, sekundengenau: 0,000028 $/s bei 2 vCPU",
-   "en": "Hobby $0 with a one-time $100 usage credit (sessions up to 1 h, 20 concurrent sandboxes) · Pro $150/mo base fee (sessions up to 24 h, 100 concurrent, expandable) · Enterprise custom (from $3,000/mo) · usage on top, billed per second: $0.000028/s at 2 vCPU"
+   "de": "Hobby 0 $ mit einmalig 100 $ Nutzungsguthaben (Sitzungen bis 1 Std., 10 Kapseln parallel) · Pro 150 $/Mo. Grundgebühr (Sitzungen bis 24 Std., 100 parallel, erweiterbar) · Enterprise individuell (ab 2.000 $/Mo. Abnahmezusage) · Nutzung zusätzlich, sekundengenau: bei 2 vCPU 0,000028 $/s für die CPU, dazu Arbeitsspeicher (0,0000045 $ je GiB und Sekunde) · Festplatte kostenlos",
+   "en": "Hobby $0 with a one-time $100 usage credit (sessions up to 1 h, 10 concurrent sandboxes) · Pro $150/mo base fee (sessions up to 24 h, 100 concurrent, expandable) · Enterprise custom (from a $2,000/mo commitment) · usage on top, billed per second: at 2 vCPU $0.000028/s for the CPU, plus memory ($0.0000045 per GiB-second) · disk is free"
   },
   "billing": [
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-10-14"
  },
  "FFmpeg": {
@@ -4303,7 +4303,7 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-12-12"
  },
  "iMovie": {
@@ -4560,7 +4560,7 @@
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "links": {
    "home": "https://deepseek.com/harness/en/",
    "code": "https://github.com/deepseek-ai/deepseek-harness",
@@ -4851,7 +4851,7 @@
   "billing": [
    "abo"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "links": {
    "home": "https://coolify.io",
    "docs": "https://coolify.io/docs",
@@ -4879,8 +4879,8 @@
    "en": "The convenient middle way when open models should run but no hardware is around. Billed per million tokens."
   },
   "plans": {
-   "de": "Serverless nach Token, je 1M Token etwa qwen3.8-flash 0,15 $/0,47 $ · gpt-oss-120B 0,15 $/0,60 $ · GLM-5.2 1,40 $/4,40 $ · Kimi K3 3 $/15 $ · dedizierte GPUs je Stunde (Dedicated Inference): H100 5,49 $, B200 8,99 $ · als eigener GPU-Cluster günstiger: H100 ab 3,99 $/Std., B200 ab 8,19 $/Std. · Vorauskasse ab 5 $ Guthaben, keine Testphase",
-   "en": "Serverless billed by token, per 1M tokens roughly qwen3.8-flash $0.15/$0.47 · gpt-oss-120B $0.15/$0.60 · GLM-5.2 $1.40/$4.40 · Kimi K3 $3/$15 · dedicated GPUs by the hour (Dedicated Inference): H100 $5.49, B200 $8.99 · cheaper as your own GPU Cluster: H100 from $3.99/hr, B200 from $8.19/hr · prepaid from $5 of credit, no trial"
+   "de": "Serverless nach Token, je 1M Token etwa GLM-5.3-Flash 0,15 $/0,50 $ · GLM-5.2 1,40 $/4,40 $ · Kimi K3 3 $/15 $ · ein Modell (Ternary Bonsai 27B) steht als kostenlos da · dedizierte GPUs je Stunde (Dedicated Inference): H100 5,49 $, B200 9,29 $ · als eigener GPU-Cluster günstiger: H100 ab 3,99 $/Std. (unterbrechbar 2 $), B200 9,29 $/Std. (unterbrechbar 4,65 $)",
+   "en": "Serverless billed by token, per 1M tokens roughly GLM-5.3-Flash $0.15/$0.50 · GLM-5.2 $1.40/$4.40 · Kimi K3 $3/$15 · one model (Ternary Bonsai 27B) is listed as free · dedicated GPUs by the hour (Dedicated Inference): H100 $5.49, B200 $9.29 · cheaper as your own GPU Cluster: H100 from $3.99/hr ($2 preemptible), B200 $9.29/hr ($4.65 preemptible)"
   },
   "billing": [
    "api"
@@ -4888,7 +4888,7 @@
   "links": {
    "home": "https://www.together.ai"
   },
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-10-20"
  },
  "Fireworks AI": {
@@ -4900,7 +4900,7 @@
   },
   "accent": "var(--amber)",
   "open": false,
-  "free": true,
+  "free": false,
   "blurb": {
    "de": "Auf Geschwindigkeit optimiertes Hosting offener Modelle: schnelle Antworten über eine API, ebenfalls mit Feintuning. Wie bei allen verwalteten Diensten bestimmt der Anbieter, welche Modelle im Angebot stehen.",
    "en": "Hosting of open models optimised for speed: fast answers through an API, fine-tuning included. As with every managed service, the provider decides which models are on offer."
@@ -4910,13 +4910,14 @@
    "en": "When response time matters — chats, automation — worth comparing against Together AI. Billed per million tokens."
   },
   "plans": {
-   "de": "Abrechnung je 1M Tokens (GPT-OSS-120B z. B. 0,15 $/0,60 $, gecachte Eingabe 0,015 $) · wer eine GPU für sich allein will, zahlt nach Stunde, seit dem 1. September teurer (H100 und H200 je 8 $/Std., vorher 7 $) · 1 $ Startguthaben bei Registrierung, keine laufende Gratisstufe",
-   "en": "Billed per 1M tokens (GPT-OSS-120B e.g. $0.15/$0.60, cached input $0.015) · a GPU to yourself is billed by the hour and went up on 1 September (H100 and H200 $8/h each, previously $7) · $1 signup credit at registration, no ongoing free tier"
+   "de": "Abrechnung je 1M Tokens, ab 0,05 $ Eingabe (GPT-OSS-120B z. B. 0,15 $/0,60 $, gecachte Eingabe 0,015 $) · wer eine GPU für sich allein will, zahlt nach Stunde, seit dem 1. September teurer (H100 und H200 je 8 $/Std., vorher 7 $) · Guthaben wird vorab aufgeladen, weder Gratisstufe noch Startguthaben ausgewiesen · Nexus (Code-Abo): Pro 8 $/Mo., Team 10 $/Platz/Mo.",
+   "en": "Billed per 1M tokens, from $0.05 input (GPT-OSS-120B e.g. $0.15/$0.60, cached input $0.015) · a GPU to yourself is billed by the hour and went up on 1 September (H100 and H200 $8/h each, previously $7) · usage draws down prepaid credits, no free tier or signup credit listed · Nexus (coding subscription): Pro $8/mo, Team $10/seat/mo"
   },
   "billing": [
+   "abo",
    "api"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "links": {
    "home": "https://fireworks.ai"
   },
@@ -5042,7 +5043,7 @@
   "links": {
    "home": "https://vast.ai"
   },
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-10-20"
  },
  "Hetzner": {
@@ -5229,13 +5230,13 @@
    "code": "https://github.com/esengine/DeepSeek-Reasonix"
   },
   "plans": {
-   "de": "Kostenlos (MIT) · Modellkosten nach eigenem Anbieter",
-   "en": "Free (MIT) · model costs per your own provider"
+   "de": "Kostenlos (MIT) · Modellkosten nach eigenem Anbieter · nicht mehr gepflegt: das Repository ist seit dem 12.11.2026 archiviert, letzte Version 2.61.0, keine Updates mehr",
+   "en": "Free (MIT) · model costs per your own provider · no longer maintained: the repository was archived on 12 Nov 2026, final release v2.61.0, no further updates"
   },
   "billing": [
    "api"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "icon": "deepseek",
   "contentChecked": "2026-12-19"
  },
@@ -5706,7 +5707,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-12-19"
  },
  "Pi": {
@@ -5800,14 +5801,13 @@
    "guide": "https://block.xyz/inside/introducing-buzz-where-humans-and-agents-work-together"
   },
   "plans": {
-   "de": "Kostenlos (Apache-2.0) · selbst hostbar, frühe Instanz auf buzz.xyz",
-   "en": "Free (Apache-2.0) · self-hostable, early instance at buzz.xyz"
+   "de": "Kostenlos (Apache-2.0) · selbst hostbar · frühe Instanz auf buzz.xyz, dort zahlst du nur nach Verbrauch (Beträge nennt die Seite nicht)",
+   "en": "Free (Apache-2.0) · self-hostable · early instance at buzz.xyz where you pay only for what you use (the page names no amounts)"
   },
   "billing": [
-   "abo",
    "api"
   ],
-  "plansChecked": "2026-11-05",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-10-20"
  },
  "Browserbase": {
@@ -5973,7 +5973,7 @@
    "abo",
    "api"
   ],
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-10-24"
  },
  "Conductor": {
@@ -7222,7 +7222,7 @@
    },
    "checked": "2026-12-28"
   },
-  "plansChecked": "2026-11-09",
+  "plansChecked": "2026-12-31",
   "contentChecked": "2026-10-24"
  },
  "Augment Code": {

@@ -2423,13 +2423,13 @@
     "u": 4
    },
    "speed": {
-    "v": "16.5",
+    "v": "17.7",
     "rank": "#53/73",
     "u": 3
    },
    "cost": {
-    "v": "$8.71",
-    "rank": "#61/73",
+    "v": "$9.33",
+    "rank": "#63/73",
     "u": 4
    },
    "verb": {
@@ -2437,7 +2437,7 @@
     "rank": "#32/73",
     "u": 2
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-31"
   },
   "plans": {
    "de": "API je 1M Token, Stufe Standard: Astra 8 $/40 $ · Sol 2 $/10 $ · 6 Luna 0,10 $/0,50 $ · ab 272k Token im Prompt doppelte Eingabe, 1,5× Ausgabe · gecachte Eingabe Astra 0,40 $, Sol 0,10 $ · Batch halbiert den Satz, Fast verdoppelt ihn, Ultrafast (nur Astra und Sol, nicht Luna) kostet bis 28.2.2027 das Dreifache, ab 1.3.2027 das Sechsfache · im ChatGPT-Abo ab Plus ohne Aufpreis in den Kontingenten enthalten (Plus 20 $/Mo., Pro 100 $/Mo.), GPT-6 Astra Pro zusätzlich in Pro, Business und Enterprise",
@@ -2482,7 +2482,7 @@
     "u": 4
    },
    "speed": {
-    "v": "27.2",
+    "v": "27.1",
     "rank": "#62/73",
     "u": 4
    },
@@ -2496,7 +2496,7 @@
     "rank": "#69/73",
     "u": 4
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-31"
   },
   "plans": {
    "de": "API je 1M Token: Opus 5.5 4 $/20 $ · Sonnet 5.5 2 $/10 $ · Haiku 4.5 1 $/5 $ · gecachte Eingabe 0,20 $ bei Opus, 0,10 $ bei Sonnet und Haiku · in den Cache schreiben 5 $ (Opus) bzw. 2,50 $ (Sonnet) für fünf Minuten, 8 $ bzw. 4 $ für eine Stunde · die Vorgänger Opus 5 (5 $/25 $) und Sonnet 5 (2 $/10 $) bleiben in der Preisliste",
@@ -2540,13 +2540,13 @@
     "u": 4
    },
    "speed": {
-    "v": "30.5",
-    "rank": "#67/73",
+    "v": "31.8",
+    "rank": "#69/73",
     "u": 4
    },
    "cost": {
-    "v": "$8.75",
-    "rank": "#62/73",
+    "v": "$8.74",
+    "rank": "#61/73",
     "u": 4
    },
    "verb": {
@@ -2554,7 +2554,7 @@
     "rank": "#61/73",
     "u": 4
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-31"
   },
   "plans": {
    "de": "API je 1M Token: 3.1 Pro 2 $/12 $, ab 200k Token im Prompt 4 $/18 $ · 3.8 Flash 0,75 $/3,75 $ bis 31.12.2026, ab 1.1.2027 1,50 $/7,50 $ · Kontext-Cache 0,20 $ (Pro) bzw. 0,075 $ (Flash), Speicherung 4,50 $ (Pro) bzw. 0,50 $ (Flash, ab 1.1.2027 1 $) je 1M Token und Stunde · Gratisstufe für 3.8 Flash, für 3.1 Pro nicht · Google AI Pro 19,99 $/Mo.",
@@ -7206,7 +7206,7 @@
     "u": 4
    },
    "speed": {
-    "v": "51.4",
+    "v": "52.1",
     "rank": "#73/73",
     "u": 4
    },
@@ -7220,7 +7220,7 @@
     "rank": "#72/73",
     "u": 4
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-31"
   },
   "plansChecked": "2026-11-09",
   "contentChecked": "2026-10-24"

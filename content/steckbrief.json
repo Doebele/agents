@@ -2103,6 +2103,40 @@
   "plansChecked": "2026-11-09",
   "contentChecked": "2026-12-19"
  },
+ "Cinetic Studio": {
+  "name": "Cinetic Studio",
+  "vendor": "Leonxlnx",
+  "cat": {
+   "de": "Video-Werkzeug · Baustein 06",
+   "en": "Video tool · Block 06"
+  },
+  "accent": "var(--sky)",
+  "open": true,
+  "free": true,
+  "blurb": {
+   "de": "Launchfilm aus einem Briefing: Cinetic Studio ist ein Motion-Design-Skill für Coding-Agenten. Du beschreibst, was der Film zeigen soll — Produktstart, Feature-Demo, Update, Erklärstück —, und der Agent schreibt das Skript, animiert die Grafik, legt den Schnitt auf die Musik und prüft den Export. Heraus kommt ein MP4 zusammen mit dem Code, um ihn umzubauen. Bei HyperFrames schreibst du selbst HTML mit Zeitangaben; hier folgt der Agent einer Regieanleitung und zeichnet mit Python-Werkzeugen. Die Regieanleitungen funktionieren auch mit deinem eigenen Renderer.",
+   "en": "A launch film from a brief: Cinetic Studio is a motion design skill for coding agents. You describe what the film should show — product launch, feature demo, update, explainer — and the agent writes the script, animates the artwork, cuts to music and checks the export. You get an MP4 along with the code to change it. HyperFrames has you write HTML with timing attributes yourself; here the agent follows direction guides and draws with Python tools. The direction guides work with your own renderer too."
+  },
+  "tip": {
+   "de": "Kostenlos (MIT) — bezahlt wird der Agent, der den Skill ausführt. Die mitgelieferten Werkzeuge brauchen Python 3.10+ und FFmpeg mit libx264 und ffprobe, für Zeichnen, Ton und Sichtung fünf Python-Pakete, für den Canvas-Export Bild für Bild zusätzlich Playwright und Chromium. Der Sound-Katalog verlinkt Aufnahmen zu eigenen Bedingungen: jede Lizenz prüfen, Credits setzen. Die Plugins für Codex und Claude Code enthalten noch das alte Cinetic-2-Remotion-Kit — für neue Filme ausdrücklich Studio verlangen.",
+   "en": "Free (MIT) — the agent that runs the skill is what costs money. The bundled tools need Python 3.10+ and FFmpeg with libx264 and ffprobe, five Python packages for drawing, audio and review, plus Playwright and Chromium for frame-by-frame Canvas export. The sound catalogue links to recordings under their own terms: check each licence and give credits. The Codex and Claude Code plugins still include the old Cinetic 2 Remotion kit — for new films, ask for Studio explicitly."
+  },
+  "links": {
+   "home": "https://github.com/Leonxlnx/cinetic",
+   "docs": "https://github.com/Leonxlnx/cinetic/blob/main/docs/studio.md",
+   "code": "https://github.com/Leonxlnx/cinetic"
+  },
+  "plans": {
+   "de": "Kostenlos (MIT) · rendert lokal mit Python und FFmpeg · optionales GitHub-Sponsoring",
+   "en": "Free (MIT) · renders locally with Python and FFmpeg · optional GitHub Sponsors"
+  },
+  "billing": [
+   "abo",
+   "api"
+  ],
+  "plansChecked": "2027-01-02",
+  "contentChecked": "2027-01-02"
+ },
  "ElevenLabs Eleven v3": {
   "name": "ElevenLabs Eleven v3",
   "vendor": "ElevenLabs",
